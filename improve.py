@@ -4,7 +4,8 @@
   Pinedo (1997) for identical parallel machines with sequence-dependent setups:
       mu = n/m, eta = s/p, beta = 0.4 + 10/mu^2 - eta/7, C = (p + beta*s) * mu,
       tau = 1 - mean(d)/C, R = (max d - min d)/C,
-      k1 = 1.2 ln(mu) - R,  k2 = tau / (A2 sqrt(eta)), A2 = 1.8 if tau < 0.8 else 2.0.
+      k1 = 1.2 ln(mu) - R, less 0.5 if tau < 0.5 and 0.5 more if eta < 0.5 and mu > 5,
+      k2 = tau / (A2 sqrt(eta)), A2 = 1.8 if tau < 0.8 else 2.0.
   No training data are used: every statistic comes from the instance itself.
 * iterated_greedy(): an improvement phase seeded by a tournament schedule. Each iteration removes d
   orders at random and re-inserts each one, in random order, at the line and position that gives the
