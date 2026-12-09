@@ -37,6 +37,11 @@ def lee_pinedo_k(inst, jobs=None):
     tau = 1.0 - (sum(dues) / len(dues)) / cmax
     R = (max(dues) - min(dues)) / cmax
     k1 = 1.2 * math.log(mu) - R
+    # Lee and Pinedo's two corrections to k1 for loose due dates and for small setups with many jobs per line.
+    if tau < 0.5:
+        k1 -= 0.5
+    if eta < 0.5 and mu > 5:
+        k1 -= 0.5
     k2 = tau / ((1.8 if tau < 0.8 else 2.0) * math.sqrt(eta))
     # Guards for loose or degenerate instances (k must be positive); reported with the results.
     return max(k1, 0.2), max(k2, 0.05), dict(mu=mu, eta=eta, tau=tau, R=R, beta=beta, cmax=cmax)

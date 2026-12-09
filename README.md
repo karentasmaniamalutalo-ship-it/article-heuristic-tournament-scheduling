@@ -87,3 +87,7 @@ python make_tables.py                      # also writes results/tables/moser.te
 `real-life.xlsx` comes from the authors' results record, https://doi.org/10.5281/zenodo.4284100; its sheet `Tardiness - Makespan` lists every simulated-annealing run, and the comparison takes the best run per instance.
 
 `moser.py` reads the instance files. Times stay in seconds; each material becomes a product; the per-machine setup matrices (index 0 is the dummy job: initial setups and clearing times) become `Instance.setup_by_line`; machines with a processing time of -1 are not eligible; orders without a due date are never late; every order has weight 1. The instance files are not included here: download them from Zenodo.
+
+## Changes
+
+- **v1.0.1 (December 2026):** the adaptive ATCS in `improve.py` now applies Lee and Pinedo's two corrections to k1 (subtract 0.5 if the due-date tightness estimate is below 0.5, and 0.5 more if the setup severity is below 0.5 with more than five orders per line), which v1.0.0 left out. Its results were recomputed: `results/review_static.json`, `review_exact.json`, `review_moser.json` and `review_summary.json`. No other result changed.
