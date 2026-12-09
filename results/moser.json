@@ -1,0 +1,1034 @@
+[
+ {
+  "instance": "A",
+  "m": 3,
+  "n": 29,
+  "seconds": 0.0018948510000029728,
+  "winner": "Balanced",
+  "rules": {
+   "Balanced": {
+    "weighted_tardiness": 76593,
+    "late_orders": 2,
+    "changeover_minutes": 456900,
+    "quantity_flow": 245649.2,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 1091223,
+    "score": 27.7,
+    "total_tardiness": 76593
+   },
+   "Priority, then due date": {
+    "weighted_tardiness": 76593,
+    "late_orders": 2,
+    "changeover_minutes": 456900,
+    "quantity_flow": 278849.2,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 1091223,
+    "score": 33.4,
+    "total_tardiness": 76593
+   },
+   "EDD": {
+    "weighted_tardiness": 76593,
+    "late_orders": 2,
+    "changeover_minutes": 456900,
+    "quantity_flow": 278849.2,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 1091223,
+    "score": 33.4,
+    "total_tardiness": 76593
+   },
+   "SPT": {
+    "weighted_tardiness": 594453,
+    "late_orders": 2,
+    "changeover_minutes": 363080,
+    "quantity_flow": 181978.7,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 1091223,
+    "score": 33.3,
+    "total_tardiness": 594453
+   },
+   "Minimum changeover": {
+    "weighted_tardiness": 76593,
+    "late_orders": 2,
+    "changeover_minutes": 456900,
+    "quantity_flow": 245649.2,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 1091223,
+    "score": 27.7,
+    "total_tardiness": 76593
+   },
+   "ATCS (k1=2, k2=1)": {
+    "weighted_tardiness": 76593,
+    "late_orders": 2,
+    "changeover_minutes": 456900,
+    "quantity_flow": 278849.2,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 1091223,
+    "score": 33.4,
+    "total_tardiness": 76593
+   },
+   "ATCS (k1=1, k2=2)": {
+    "weighted_tardiness": 76593,
+    "late_orders": 2,
+    "changeover_minutes": 456900,
+    "quantity_flow": 278849.2,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 1091223,
+    "score": 33.4,
+    "total_tardiness": 76593
+   }
+  }
+ },
+ {
+  "instance": "B",
+  "m": 3,
+  "n": 187,
+  "seconds": 0.020156976000009763,
+  "winner": "SPT",
+  "rules": {
+   "Balanced": {
+    "weighted_tardiness": 17060910,
+    "late_orders": 35,
+    "changeover_minutes": 9900,
+    "quantity_flow": 2311734.2,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 3128548,
+    "score": 50.0,
+    "total_tardiness": 17060910
+   },
+   "Priority, then due date": {
+    "weighted_tardiness": 17060910,
+    "late_orders": 35,
+    "changeover_minutes": 9900,
+    "quantity_flow": 2311734.2,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 3128548,
+    "score": 50.0,
+    "total_tardiness": 17060910
+   },
+   "EDD": {
+    "weighted_tardiness": 17060910,
+    "late_orders": 35,
+    "changeover_minutes": 9900,
+    "quantity_flow": 2311734.2,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 3128548,
+    "score": 50.0,
+    "total_tardiness": 17060910
+   },
+   "SPT": {
+    "weighted_tardiness": 13657760,
+    "late_orders": 31,
+    "changeover_minutes": 9900,
+    "quantity_flow": 1249263.2,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 3128548,
+    "score": 12.4,
+    "total_tardiness": 13657760
+   },
+   "Minimum changeover": {
+    "weighted_tardiness": 17060910,
+    "late_orders": 35,
+    "changeover_minutes": 9900,
+    "quantity_flow": 2311734.2,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 3128548,
+    "score": 50.0,
+    "total_tardiness": 17060910
+   },
+   "ATCS (k1=2, k2=1)": {
+    "weighted_tardiness": 11640368,
+    "late_orders": 29,
+    "changeover_minutes": 9900,
+    "quantity_flow": 2136098.7,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 3128548,
+    "score": 13.9,
+    "total_tardiness": 11640368
+   },
+   "ATCS (k1=1, k2=2)": {
+    "weighted_tardiness": 11971116,
+    "late_orders": 29,
+    "changeover_minutes": 9900,
+    "quantity_flow": 2209774.2,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 3128548,
+    "score": 17.1,
+    "total_tardiness": 11971116
+   }
+  }
+ },
+ {
+  "instance": "C",
+  "m": 13,
+  "n": 172,
+  "seconds": 0.23025716000000784,
+  "winner": "Balanced",
+  "rules": {
+   "Balanced": {
+    "weighted_tardiness": 12884400,
+    "late_orders": 1,
+    "changeover_minutes": 1166400,
+    "quantity_flow": 3107100.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 2523600,
+    "score": 10.2,
+    "total_tardiness": 12884400
+   },
+   "Priority, then due date": {
+    "weighted_tardiness": 12884400,
+    "late_orders": 1,
+    "changeover_minutes": 2656800,
+    "quantity_flow": 3501960.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 2602800,
+    "score": 32.9,
+    "total_tardiness": 12884400
+   },
+   "EDD": {
+    "weighted_tardiness": 12884400,
+    "late_orders": 1,
+    "changeover_minutes": 2656800,
+    "quantity_flow": 3501960.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 2602800,
+    "score": 32.9,
+    "total_tardiness": 12884400
+   },
+   "SPT": {
+    "weighted_tardiness": 14007600,
+    "late_orders": 1,
+    "changeover_minutes": 2700000,
+    "quantity_flow": 2482380.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 2761200,
+    "score": 50.0,
+    "total_tardiness": 14007600
+   },
+   "Minimum changeover": {
+    "weighted_tardiness": 12884400,
+    "late_orders": 1,
+    "changeover_minutes": 1166400,
+    "quantity_flow": 3107100.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 2523600,
+    "score": 10.2,
+    "total_tardiness": 12884400
+   },
+   "ATCS (k1=2, k2=1)": {
+    "weighted_tardiness": 12884400,
+    "late_orders": 1,
+    "changeover_minutes": 2484000,
+    "quantity_flow": 3448980.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 2584800,
+    "score": 30.1,
+    "total_tardiness": 12884400
+   },
+   "ATCS (k1=1, k2=2)": {
+    "weighted_tardiness": 12884400,
+    "late_orders": 1,
+    "changeover_minutes": 2505600,
+    "quantity_flow": 3473700.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 2588400,
+    "score": 30.8,
+    "total_tardiness": 12884400
+   }
+  }
+ },
+ {
+  "instance": "C-assigned",
+  "m": 13,
+  "n": 172,
+  "seconds": 0.015903076999990162,
+  "winner": "Balanced",
+  "rules": {
+   "Balanced": {
+    "weighted_tardiness": 12884400,
+    "late_orders": 1,
+    "changeover_minutes": 864000,
+    "quantity_flow": 3920700.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 5094000,
+    "score": 10.2,
+    "total_tardiness": 12884400
+   },
+   "Priority, then due date": {
+    "weighted_tardiness": 12884400,
+    "late_orders": 1,
+    "changeover_minutes": 1620000,
+    "quantity_flow": 4344660.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 5223600,
+    "score": 33.4,
+    "total_tardiness": 12884400
+   },
+   "EDD": {
+    "weighted_tardiness": 12884400,
+    "late_orders": 1,
+    "changeover_minutes": 1620000,
+    "quantity_flow": 4344660.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 5223600,
+    "score": 33.4,
+    "total_tardiness": 12884400
+   },
+   "SPT": {
+    "weighted_tardiness": 14454000,
+    "late_orders": 1,
+    "changeover_minutes": 1490400,
+    "quantity_flow": 3248700.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 5158800,
+    "score": 47.1,
+    "total_tardiness": 14454000
+   },
+   "Minimum changeover": {
+    "weighted_tardiness": 12884400,
+    "late_orders": 1,
+    "changeover_minutes": 864000,
+    "quantity_flow": 3920700.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 5094000,
+    "score": 10.2,
+    "total_tardiness": 12884400
+   },
+   "ATCS (k1=2, k2=1)": {
+    "weighted_tardiness": 12884400,
+    "late_orders": 1,
+    "changeover_minutes": 1576800,
+    "quantity_flow": 4326780.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 5202000,
+    "score": 32.1,
+    "total_tardiness": 12884400
+   },
+   "ATCS (k1=1, k2=2)": {
+    "weighted_tardiness": 12884400,
+    "late_orders": 1,
+    "changeover_minutes": 1598400,
+    "quantity_flow": 4335780.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 5223600,
+    "score": 32.7,
+    "total_tardiness": 12884400
+   }
+  }
+ },
+ {
+  "instance": "C-assigned-x2",
+  "m": 13,
+  "n": 344,
+  "seconds": 0.03587773900000002,
+  "winner": "Balanced",
+  "rules": {
+   "Balanced": {
+    "weighted_tardiness": 25952400,
+    "late_orders": 2,
+    "changeover_minutes": 864000,
+    "quantity_flow": 15055140.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 9907200,
+    "score": 11.2,
+    "total_tardiness": 25952400
+   },
+   "Priority, then due date": {
+    "weighted_tardiness": 25952400,
+    "late_orders": 2,
+    "changeover_minutes": 2332800,
+    "quantity_flow": 16498740.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 10166400,
+    "score": 33.4,
+    "total_tardiness": 25952400
+   },
+   "EDD": {
+    "weighted_tardiness": 25952400,
+    "late_orders": 2,
+    "changeover_minutes": 2332800,
+    "quantity_flow": 16498740.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 10166400,
+    "score": 33.4,
+    "total_tardiness": 25952400
+   },
+   "SPT": {
+    "weighted_tardiness": 72763200,
+    "late_orders": 29,
+    "changeover_minutes": 1749600,
+    "quantity_flow": 12113940.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 10058400,
+    "score": 43.3,
+    "total_tardiness": 72763200
+   },
+   "Minimum changeover": {
+    "weighted_tardiness": 25952400,
+    "late_orders": 2,
+    "changeover_minutes": 864000,
+    "quantity_flow": 15055140.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 9907200,
+    "score": 11.2,
+    "total_tardiness": 25952400
+   },
+   "ATCS (k1=2, k2=1)": {
+    "weighted_tardiness": 25952400,
+    "late_orders": 2,
+    "changeover_minutes": 2203200,
+    "quantity_flow": 16415340.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 10144800,
+    "score": 31.5,
+    "total_tardiness": 25952400
+   },
+   "ATCS (k1=1, k2=2)": {
+    "weighted_tardiness": 25952400,
+    "late_orders": 2,
+    "changeover_minutes": 2224800,
+    "quantity_flow": 16436940.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 10166400,
+    "score": 31.8,
+    "total_tardiness": 25952400
+   }
+  }
+ },
+ {
+  "instance": "C-x2",
+  "m": 13,
+  "n": 344,
+  "seconds": 0.933280706000005,
+  "winner": "Balanced",
+  "rules": {
+   "Balanced": {
+    "weighted_tardiness": 25768800,
+    "late_orders": 2,
+    "changeover_minutes": 1836000,
+    "quantity_flow": 12307200.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 5025600,
+    "score": 11.1,
+    "total_tardiness": 25768800
+   },
+   "Priority, then due date": {
+    "weighted_tardiness": 25768800,
+    "late_orders": 2,
+    "changeover_minutes": 5486400,
+    "quantity_flow": 13766700.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 5184000,
+    "score": 33.4,
+    "total_tardiness": 25768800
+   },
+   "EDD": {
+    "weighted_tardiness": 25768800,
+    "late_orders": 2,
+    "changeover_minutes": 5486400,
+    "quantity_flow": 13766700.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 5184000,
+    "score": 33.4,
+    "total_tardiness": 25768800
+   },
+   "SPT": {
+    "weighted_tardiness": 39196800,
+    "late_orders": 13,
+    "changeover_minutes": 5227200,
+    "quantity_flow": 9430140.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 5270400,
+    "score": 48.8,
+    "total_tardiness": 39196800
+   },
+   "Minimum changeover": {
+    "weighted_tardiness": 25768800,
+    "late_orders": 2,
+    "changeover_minutes": 1836000,
+    "quantity_flow": 12307200.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 5025600,
+    "score": 11.1,
+    "total_tardiness": 25768800
+   },
+   "ATCS (k1=2, k2=1)": {
+    "weighted_tardiness": 25768800,
+    "late_orders": 2,
+    "changeover_minutes": 5205600,
+    "quantity_flow": 13639980.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 5158800,
+    "score": 31.6,
+    "total_tardiness": 25768800
+   },
+   "ATCS (k1=1, k2=2)": {
+    "weighted_tardiness": 25768800,
+    "late_orders": 2,
+    "changeover_minutes": 5464800,
+    "quantity_flow": 13757760.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 5180400,
+    "score": 33.2,
+    "total_tardiness": 25768800
+   }
+  }
+ },
+ {
+  "instance": "C-assigned-x4",
+  "m": 13,
+  "n": 688,
+  "seconds": 0.09760799399998632,
+  "winner": "Balanced",
+  "rules": {
+   "Balanced": {
+    "weighted_tardiness": 250750800,
+    "late_orders": 97,
+    "changeover_minutes": 864000,
+    "quantity_flow": 58974600.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 19533600,
+    "score": 20.2,
+    "total_tardiness": 250750800
+   },
+   "Priority, then due date": {
+    "weighted_tardiness": 99417600,
+    "late_orders": 62,
+    "changeover_minutes": 3715200,
+    "quantity_flow": 64287120.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 20030400,
+    "score": 33.5,
+    "total_tardiness": 99417600
+   },
+   "EDD": {
+    "weighted_tardiness": 99417600,
+    "late_orders": 62,
+    "changeover_minutes": 3715200,
+    "quantity_flow": 64287120.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 20030400,
+    "score": 33.5,
+    "total_tardiness": 99417600
+   },
+   "SPT": {
+    "weighted_tardiness": 690609600,
+    "late_orders": 139,
+    "changeover_minutes": 2268000,
+    "quantity_flow": 46694040.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 19857600,
+    "score": 41.5,
+    "total_tardiness": 690609600
+   },
+   "Minimum changeover": {
+    "weighted_tardiness": 250750800,
+    "late_orders": 97,
+    "changeover_minutes": 864000,
+    "quantity_flow": 58974600.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 19533600,
+    "score": 20.2,
+    "total_tardiness": 250750800
+   },
+   "ATCS (k1=2, k2=1)": {
+    "weighted_tardiness": 97066800,
+    "late_orders": 60,
+    "changeover_minutes": 3412800,
+    "quantity_flow": 63884760.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 20008800,
+    "score": 31.2,
+    "total_tardiness": 97066800
+   },
+   "ATCS (k1=1, k2=2)": {
+    "weighted_tardiness": 97228800,
+    "late_orders": 61,
+    "changeover_minutes": 3434400,
+    "quantity_flow": 63950040.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 20030400,
+    "score": 31.3,
+    "total_tardiness": 97228800
+   }
+  }
+ },
+ {
+  "instance": "C-x4",
+  "m": 13,
+  "n": 688,
+  "seconds": 4.128425394999994,
+  "winner": "Balanced",
+  "rules": {
+   "Balanced": {
+    "weighted_tardiness": 57679200,
+    "late_orders": 26,
+    "changeover_minutes": 2700000,
+    "quantity_flow": 48492780.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 9727200,
+    "score": 11.8,
+    "total_tardiness": 57679200
+   },
+   "Priority, then due date": {
+    "weighted_tardiness": 51537600,
+    "late_orders": 4,
+    "changeover_minutes": 10864800,
+    "quantity_flow": 54408120.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 10303200,
+    "score": 33.4,
+    "total_tardiness": 51537600
+   },
+   "EDD": {
+    "weighted_tardiness": 51537600,
+    "late_orders": 4,
+    "changeover_minutes": 10864800,
+    "quantity_flow": 54408120.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 10303200,
+    "score": 33.4,
+    "total_tardiness": 51537600
+   },
+   "SPT": {
+    "weighted_tardiness": 329889600,
+    "late_orders": 119,
+    "changeover_minutes": 9741600,
+    "quantity_flow": 36690120.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 10375200,
+    "score": 47.7,
+    "total_tardiness": 329889600
+   },
+   "Minimum changeover": {
+    "weighted_tardiness": 57679200,
+    "late_orders": 26,
+    "changeover_minutes": 2700000,
+    "quantity_flow": 48492780.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 9727200,
+    "score": 11.8,
+    "total_tardiness": 57679200
+   },
+   "ATCS (k1=2, k2=1)": {
+    "weighted_tardiness": 51537600,
+    "late_orders": 4,
+    "changeover_minutes": 10130400,
+    "quantity_flow": 53783520.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 10227600,
+    "score": 31.3,
+    "total_tardiness": 51537600
+   },
+   "ATCS (k1=1, k2=2)": {
+    "weighted_tardiness": 51537600,
+    "late_orders": 4,
+    "changeover_minutes": 10627200,
+    "quantity_flow": 54216120.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 10278000,
+    "score": 32.7,
+    "total_tardiness": 51537600
+   }
+  }
+ },
+ {
+  "instance": "C-assigned-x8",
+  "m": 13,
+  "n": 1376,
+  "seconds": 0.33121399300000576,
+  "winner": "Balanced",
+  "rules": {
+   "Balanced": {
+    "weighted_tardiness": 2457777600,
+    "late_orders": 403,
+    "changeover_minutes": 864000,
+    "quantity_flow": 233419020.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 38786400,
+    "score": 22.3,
+    "total_tardiness": 2457777600
+   },
+   "Priority, then due date": {
+    "weighted_tardiness": 1767747600,
+    "late_orders": 342,
+    "changeover_minutes": 6501600,
+    "quantity_flow": 253660440.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 39736800,
+    "score": 35.2,
+    "total_tardiness": 1767747600
+   },
+   "EDD": {
+    "weighted_tardiness": 1767747600,
+    "late_orders": 342,
+    "changeover_minutes": 6501600,
+    "quantity_flow": 253660440.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 39736800,
+    "score": 35.2,
+    "total_tardiness": 1767747600
+   },
+   "SPT": {
+    "weighted_tardiness": 4298155200,
+    "late_orders": 382,
+    "changeover_minutes": 3240000,
+    "quantity_flow": 183076680.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 39412800,
+    "score": 40.3,
+    "total_tardiness": 4298155200
+   },
+   "Minimum changeover": {
+    "weighted_tardiness": 2457777600,
+    "late_orders": 403,
+    "changeover_minutes": 864000,
+    "quantity_flow": 233419020.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 38786400,
+    "score": 22.3,
+    "total_tardiness": 2457777600
+   },
+   "ATCS (k1=2, k2=1)": {
+    "weighted_tardiness": 1619467200,
+    "late_orders": 321,
+    "changeover_minutes": 5853600,
+    "quantity_flow": 249923280.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 39693600,
+    "score": 30.6,
+    "total_tardiness": 1619467200
+   },
+   "ATCS (k1=1, k2=2)": {
+    "weighted_tardiness": 1626480000,
+    "late_orders": 326,
+    "changeover_minutes": 5896800,
+    "quantity_flow": 250258080.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 39715200,
+    "score": 30.9,
+    "total_tardiness": 1626480000
+   }
+  }
+ },
+ {
+  "instance": "C-x8",
+  "m": 13,
+  "n": 1376,
+  "seconds": 16.26465123599999,
+  "winner": "Balanced",
+  "rules": {
+   "Balanced": {
+    "weighted_tardiness": 1343480400,
+    "late_orders": 410,
+    "changeover_minutes": 4276800,
+    "quantity_flow": 190883820.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 19270800,
+    "score": 25.2,
+    "total_tardiness": 1343480400
+   },
+   "Priority, then due date": {
+    "weighted_tardiness": 756565200,
+    "late_orders": 387,
+    "changeover_minutes": 20174400,
+    "quantity_flow": 214548780.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 20383200,
+    "score": 38.4,
+    "total_tardiness": 756565200
+   },
+   "EDD": {
+    "weighted_tardiness": 756565200,
+    "late_orders": 387,
+    "changeover_minutes": 20174400,
+    "quantity_flow": 214548780.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 20383200,
+    "score": 38.4,
+    "total_tardiness": 756565200
+   },
+   "SPT": {
+    "weighted_tardiness": 2593566000,
+    "late_orders": 392,
+    "changeover_minutes": 16308000,
+    "quantity_flow": 142241220.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 20232000,
+    "score": 45.9,
+    "total_tardiness": 2593566000
+   },
+   "Minimum changeover": {
+    "weighted_tardiness": 1343480400,
+    "late_orders": 410,
+    "changeover_minutes": 4276800,
+    "quantity_flow": 190883820.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 19270800,
+    "score": 25.2,
+    "total_tardiness": 1343480400
+   },
+   "ATCS (k1=2, k2=1)": {
+    "weighted_tardiness": 436176000,
+    "late_orders": 263,
+    "changeover_minutes": 17992800,
+    "quantity_flow": 206472420.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 20163600,
+    "score": 29.2,
+    "total_tardiness": 436176000
+   },
+   "ATCS (k1=1, k2=2)": {
+    "weighted_tardiness": 490986000,
+    "late_orders": 328,
+    "changeover_minutes": 19137600,
+    "quantity_flow": 209176800.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 20282400,
+    "score": 31.8,
+    "total_tardiness": 490986000
+   }
+  }
+ },
+ {
+  "instance": "C-assigned-x16",
+  "m": 13,
+  "n": 2752,
+  "seconds": 1.4232668230000058,
+  "winner": "Balanced",
+  "rules": {
+   "Balanced": {
+    "weighted_tardiness": 16963002000,
+    "late_orders": 1168,
+    "changeover_minutes": 864000,
+    "quantity_flow": 928414980.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 77292000,
+    "score": 28.9,
+    "total_tardiness": 16963002000
+   },
+   "Priority, then due date": {
+    "weighted_tardiness": 13866973200,
+    "late_orders": 1143,
+    "changeover_minutes": 12117600,
+    "quantity_flow": 1007189160.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 79192800,
+    "score": 39.5,
+    "total_tardiness": 13866973200
+   },
+   "EDD": {
+    "weighted_tardiness": 13866973200,
+    "late_orders": 1143,
+    "changeover_minutes": 12117600,
+    "quantity_flow": 1007189160.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 79192800,
+    "score": 39.5,
+    "total_tardiness": 13866973200
+   },
+   "SPT": {
+    "weighted_tardiness": 21694791600,
+    "late_orders": 964,
+    "changeover_minutes": 5140800,
+    "quantity_flow": 724811280.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 78480000,
+    "score": 39.6,
+    "total_tardiness": 21694791600
+   },
+   "Minimum changeover": {
+    "weighted_tardiness": 16963002000,
+    "late_orders": 1168,
+    "changeover_minutes": 864000,
+    "quantity_flow": 928414980.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 77292000,
+    "score": 28.9,
+    "total_tardiness": 16963002000
+   },
+   "ATCS (k1=2, k2=1)": {
+    "weighted_tardiness": 12578558400,
+    "late_orders": 1071,
+    "changeover_minutes": 10843200,
+    "quantity_flow": 982754760.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 79149600,
+    "score": 31.7,
+    "total_tardiness": 12578558400
+   },
+   "ATCS (k1=1, k2=2)": {
+    "weighted_tardiness": 12103074000,
+    "late_orders": 1089,
+    "changeover_minutes": 10994400,
+    "quantity_flow": 975374040.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 79171200,
+    "score": 29.8,
+    "total_tardiness": 12103074000
+   }
+  }
+ },
+ {
+  "instance": "C-x16",
+  "m": 13,
+  "n": 2752,
+  "seconds": 68.093027559,
+  "winner": "ATCS (k1=2, k2=1)",
+  "rules": {
+   "Balanced": {
+    "weighted_tardiness": 11488208400,
+    "late_orders": 1280,
+    "changeover_minutes": 5594400,
+    "quantity_flow": 757953300.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 38239200,
+    "score": 34.7,
+    "total_tardiness": 11488208400
+   },
+   "Priority, then due date": {
+    "weighted_tardiness": 8710488000,
+    "late_orders": 1134,
+    "changeover_minutes": 35618400,
+    "quantity_flow": 843830580.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 40233600,
+    "score": 46.4,
+    "total_tardiness": 8710488000
+   },
+   "EDD": {
+    "weighted_tardiness": 8710488000,
+    "late_orders": 1134,
+    "changeover_minutes": 35618400,
+    "quantity_flow": 843830580.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 40233600,
+    "score": 46.4,
+    "total_tardiness": 8710488000
+   },
+   "SPT": {
+    "weighted_tardiness": 14392976400,
+    "late_orders": 976,
+    "changeover_minutes": 25099200,
+    "quantity_flow": 551324220.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 39445200,
+    "score": 44.1,
+    "total_tardiness": 14392976400
+   },
+   "Minimum changeover": {
+    "weighted_tardiness": 11488208400,
+    "late_orders": 1280,
+    "changeover_minutes": 5594400,
+    "quantity_flow": 757953300.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 38239200,
+    "score": 34.7,
+    "total_tardiness": 11488208400
+   },
+   "ATCS (k1=2, k2=1)": {
+    "weighted_tardiness": 5091004800,
+    "late_orders": 979,
+    "changeover_minutes": 27216000,
+    "quantity_flow": 769051980.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 39391200,
+    "score": 24.4,
+    "total_tardiness": 5091004800
+   },
+   "ATCS (k1=1, k2=2)": {
+    "weighted_tardiness": 5353088400,
+    "late_orders": 1048,
+    "changeover_minutes": 29030400,
+    "quantity_flow": 776919420.0,
+    "forced_services": 0,
+    "moved_from_active": 0,
+    "makespan": 39574800,
+    "score": 26.8,
+    "total_tardiness": 5353088400
+   }
+  }
+ }
+]

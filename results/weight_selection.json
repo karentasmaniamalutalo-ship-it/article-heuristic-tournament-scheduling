@@ -1,0 +1,105 @@
+{
+ "rule": "smallest w1 in {1,2,4,8,16} with tuning total weighted tardiness <= single best rule's",
+ "n_tuning": 216,
+ "single_best_rule": "ATCS (k1=2, k2=1)",
+ "sbr_wt_total": 15643096,
+ "sbr_co_total": 580239,
+ "grid": [
+  {
+   "w1": 1,
+   "wt_total": 18704311,
+   "co_total": 364252,
+   "wt_vs_sbr_pct": 19.569112150177943,
+   "co_vs_sbr_pct": -37.22379915862257,
+   "wt_better": 6,
+   "wt_worse": 83,
+   "qualifies": false
+  },
+  {
+   "w1": 2,
+   "wt_total": 17861748,
+   "co_total": 413904,
+   "wt_vs_sbr_pct": 14.182946905139493,
+   "co_vs_sbr_pct": -28.666635644966988,
+   "wt_better": 14,
+   "wt_worse": 48,
+   "qualifies": false
+  },
+  {
+   "w1": 4,
+   "wt_total": 16083151,
+   "co_total": 513332,
+   "wt_vs_sbr_pct": 2.813094032025374,
+   "co_vs_sbr_pct": -11.530938113432569,
+   "wt_better": 30,
+   "wt_worse": 18,
+   "qualifies": false
+  },
+  {
+   "w1": 8,
+   "wt_total": 15636031,
+   "co_total": 546496,
+   "wt_vs_sbr_pct": -0.04516369393884689,
+   "co_vs_sbr_pct": -5.815362290366556,
+   "wt_better": 40,
+   "wt_worse": 9,
+   "qualifies": true
+  },
+  {
+   "w1": 16,
+   "wt_total": 15554585,
+   "co_total": 577782,
+   "wt_vs_sbr_pct": -0.5658151046314617,
+   "co_vs_sbr_pct": -0.42344620061733185,
+   "wt_better": 53,
+   "wt_worse": 3,
+   "qualifies": true
+  }
+ ],
+ "selected_w1": 8,
+ "bootstrap_B": 2000,
+ "bootstrap_selection_share": {
+  "4": 0.001,
+  "8": 0.6035,
+  "16": 0.3955
+ },
+ "test_vs_sbr": {
+  "weighted_tardiness": {
+   "better": 187,
+   "worse": 39,
+   "equal": 854,
+   "total_change_pct": -0.30227679983860806,
+   "wilcoxon_p": 8.403285416994902e-17
+  },
+  "changeover_minutes": {
+   "better": 79,
+   "worse": 161,
+   "equal": 840,
+   "total_change_pct": -4.417060906786115,
+   "wilcoxon_p": 0.20470103139297646
+  },
+  "quantity_flow": {
+   "better": 106,
+   "worse": 136,
+   "equal": 838,
+   "total_change_pct": -0.5972675141717199,
+   "wilcoxon_p": 0.47457123790206635
+  },
+  "late_orders": {
+   "better": 35,
+   "worse": 133,
+   "equal": 912,
+   "total_change_pct": 0.8335170893054025,
+   "wilcoxon_p": 1.5637958856975462e-16
+  },
+  "forced_services": {
+   "better": 19,
+   "worse": 0,
+   "equal": 1061,
+   "total_change_pct": -9.35960591133005,
+   "wilcoxon_p": 0.00012733922253407002
+  }
+ },
+ "test_same_as_sbr": 835,
+ "n_test": 1080
+}

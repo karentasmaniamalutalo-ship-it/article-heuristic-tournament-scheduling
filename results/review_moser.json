@@ -1,0 +1,818 @@
+[
+ {
+  "instance": "C-x16",
+  "n": 2752,
+  "m": 13,
+  "lp": {
+   "k1": 4.913417854313226,
+   "k2": 1.1402329538017526,
+   "mu": 211.69230769230768,
+   "eta": 0.1399769765557345,
+   "tau": 0.7678818416707861,
+   "R": 1.5127427555968105,
+   "beta": 0.3802264354432664,
+   "cmax": 32726780.423726648
+  },
+  "rules": {
+   "ATCS (Lee-Pinedo)": {
+    "total_tardiness": 4968061200,
+    "makespan": 39333600,
+    "changeover": 26611200
+   },
+   "ATCS (1, 0.5)": {
+    "total_tardiness": 5454410400,
+    "makespan": 39243600,
+    "changeover": 25704000
+   },
+   "ATCS (1, 1)": {
+    "total_tardiness": 5317844400,
+    "makespan": 39420000,
+    "changeover": 27475200
+   },
+   "ATCS (1, 2)": {
+    "total_tardiness": 5353088400,
+    "makespan": 39574800,
+    "changeover": 29030400
+   },
+   "ATCS (2, 0.5)": {
+    "total_tardiness": 5049896400,
+    "makespan": 39391200,
+    "changeover": 27194400
+   },
+   "ATCS (2, 1)": {
+    "total_tardiness": 5091004800,
+    "makespan": 39391200,
+    "changeover": 27216000
+   },
+   "ATCS (2, 2)": {
+    "total_tardiness": 5088744000,
+    "makespan": 39499200,
+    "changeover": 28274400
+   },
+   "ATCS (4, 0.5)": {
+    "total_tardiness": 5382248400,
+    "makespan": 39124800,
+    "changeover": 24516000
+   },
+   "ATCS (4, 1)": {
+    "total_tardiness": 5106384000,
+    "makespan": 39398400,
+    "changeover": 27237600
+   },
+   "ATCS (4, 2)": {
+    "total_tardiness": 5072587200,
+    "makespan": 39463200,
+    "changeover": 27907200
+   }
+  },
+  "seconds": 141.60305308099998
+ },
+ {
+  "instance": "C-assigned-x16",
+  "n": 2752,
+  "m": 13,
+  "lp": {
+   "k1": 4.913417854313226,
+   "k2": 1.1402329538017526,
+   "mu": 211.69230769230768,
+   "eta": 0.1399769765557345,
+   "tau": 0.7678818416707861,
+   "R": 1.5127427555968105,
+   "beta": 0.3802264354432664,
+   "cmax": 32726780.423726648
+  },
+  "rules": {
+   "ATCS (Lee-Pinedo)": {
+    "total_tardiness": 12498696000,
+    "makespan": 79149600,
+    "changeover": 10843200
+   },
+   "ATCS (1, 0.5)": {
+    "total_tardiness": 12877945200,
+    "makespan": 79128000,
+    "changeover": 10821600
+   },
+   "ATCS (1, 1)": {
+    "total_tardiness": 12596140800,
+    "makespan": 79149600,
+    "changeover": 10843200
+   },
+   "ATCS (1, 2)": {
+    "total_tardiness": 12103074000,
+    "makespan": 79171200,
+    "changeover": 10994400
+   },
+   "ATCS (2, 0.5)": {
+    "total_tardiness": 12871350000,
+    "makespan": 79128000,
+    "changeover": 10821600
+   },
+   "ATCS (2, 1)": {
+    "total_tardiness": 12578558400,
+    "makespan": 79149600,
+    "changeover": 10843200
+   },
+   "ATCS (2, 2)": {
+    "total_tardiness": 12074785200,
+    "makespan": 79171200,
+    "changeover": 10994400
+   },
+   "ATCS (4, 0.5)": {
+    "total_tardiness": 12875904000,
+    "makespan": 79128000,
+    "changeover": 10778400
+   },
+   "ATCS (4, 1)": {
+    "total_tardiness": 12534343200,
+    "makespan": 79149600,
+    "changeover": 10821600
+   },
+   "ATCS (4, 2)": {
+    "total_tardiness": 12038828400,
+    "makespan": 79171200,
+    "changeover": 10972800
+   }
+  },
+  "seconds": 2.9861970909998945
+ },
+ {
+  "instance": "C-x8",
+  "n": 1376,
+  "m": 13,
+  "lp": {
+   "k1": 2.569167637902213,
+   "k2": 0.7956204528178662,
+   "mu": 105.84615384615384,
+   "eta": 0.1399769765557345,
+   "tau": 0.5358049831341305,
+   "R": 3.025216355335889,
+   "beta": 0.3808958745826661,
+   "cmax": 16364846.075448124
+  },
+  "rules": {
+   "ATCS (Lee-Pinedo)": {
+    "total_tardiness": 420199200,
+    "makespan": 20095200,
+    "changeover": 17280000
+   },
+   "ATCS (1, 0.5)": {
+    "total_tardiness": 462128400,
+    "makespan": 20109600,
+    "changeover": 17431200
+   },
+   "ATCS (1, 1)": {
+    "total_tardiness": 464493600,
+    "makespan": 20134800,
+    "changeover": 17690400
+   },
+   "ATCS (1, 2)": {
+    "total_tardiness": 490986000,
+    "makespan": 20282400,
+    "changeover": 19137600
+   },
+   "ATCS (2, 0.5)": {
+    "total_tardiness": 468561600,
+    "makespan": 20055600,
+    "changeover": 16891200
+   },
+   "ATCS (2, 1)": {
+    "total_tardiness": 436176000,
+    "makespan": 20163600,
+    "changeover": 17992800
+   },
+   "ATCS (2, 2)": {
+    "total_tardiness": 435045600,
+    "makespan": 20239200,
+    "changeover": 18748800
+   },
+   "ATCS (4, 0.5)": {
+    "total_tardiness": 477421200,
+    "makespan": 19954800,
+    "changeover": 15876000
+   },
+   "ATCS (4, 1)": {
+    "total_tardiness": 415234800,
+    "makespan": 20048400,
+    "changeover": 16804800
+   },
+   "ATCS (4, 2)": {
+    "total_tardiness": 429642000,
+    "makespan": 20228400,
+    "changeover": 18619200
+   }
+  },
+  "seconds": 34.654477841000016
+ },
+ {
+  "instance": "C-assigned-x8",
+  "n": 1376,
+  "m": 13,
+  "lp": {
+   "k1": 2.569167637902213,
+   "k2": 0.7956204528178662,
+   "mu": 105.84615384615384,
+   "eta": 0.1399769765557345,
+   "tau": 0.5358049831341305,
+   "R": 3.025216355335889,
+   "beta": 0.3808958745826661,
+   "cmax": 16364846.075448124
+  },
+  "rules": {
+   "ATCS (Lee-Pinedo)": {
+    "total_tardiness": 1619110800,
+    "makespan": 39693600,
+    "changeover": 5832000
+   },
+   "ATCS (1, 0.5)": {
+    "total_tardiness": 1619316000,
+    "makespan": 39693600,
+    "changeover": 5832000
+   },
+   "ATCS (1, 1)": {
+    "total_tardiness": 1628730000,
+    "makespan": 39693600,
+    "changeover": 5853600
+   },
+   "ATCS (1, 2)": {
+    "total_tardiness": 1626480000,
+    "makespan": 39715200,
+    "changeover": 5896800
+   },
+   "ATCS (2, 0.5)": {
+    "total_tardiness": 1618819200,
+    "makespan": 39693600,
+    "changeover": 5810400
+   },
+   "ATCS (2, 1)": {
+    "total_tardiness": 1619467200,
+    "makespan": 39693600,
+    "changeover": 5853600
+   },
+   "ATCS (2, 2)": {
+    "total_tardiness": 1626307200,
+    "makespan": 39715200,
+    "changeover": 5896800
+   },
+   "ATCS (4, 0.5)": {
+    "total_tardiness": 1737399600,
+    "makespan": 39672000,
+    "changeover": 5745600
+   },
+   "ATCS (4, 1)": {
+    "total_tardiness": 1619636400,
+    "makespan": 39693600,
+    "changeover": 5810400
+   },
+   "ATCS (4, 2)": {
+    "total_tardiness": 1617494400,
+    "makespan": 39715200,
+    "changeover": 5875200
+   }
+  },
+  "seconds": 0.7198862080000481
+ },
+ {
+  "instance": "C-x4",
+  "n": 688,
+  "m": 13,
+  "lp": {
+   "k1": 0.2,
+   "k2": 0.1068245170912437,
+   "mu": 52.92307692307692,
+   "eta": 0.1399769765557345,
+   "tau": 0.07194021769509262,
+   "R": 6.048280421264258,
+   "beta": 0.3835736311402648,
+   "cmax": 8185334.764893659
+  },
+  "rules": {
+   "ATCS (Lee-Pinedo)": {
+    "total_tardiness": 51537600,
+    "makespan": 10206000,
+    "changeover": 9849600
+   },
+   "ATCS (1, 0.5)": {
+    "total_tardiness": 51537600,
+    "makespan": 10184400,
+    "changeover": 9698400
+   },
+   "ATCS (1, 1)": {
+    "total_tardiness": 51537600,
+    "makespan": 10252800,
+    "changeover": 10389600
+   },
+   "ATCS (1, 2)": {
+    "total_tardiness": 51537600,
+    "makespan": 10278000,
+    "changeover": 10627200
+   },
+   "ATCS (2, 0.5)": {
+    "total_tardiness": 51537600,
+    "makespan": 10170000,
+    "changeover": 9547200
+   },
+   "ATCS (2, 1)": {
+    "total_tardiness": 51537600,
+    "makespan": 10227600,
+    "changeover": 10130400
+   },
+   "ATCS (2, 2)": {
+    "total_tardiness": 51537600,
+    "makespan": 10260000,
+    "changeover": 10432800
+   },
+   "ATCS (4, 0.5)": {
+    "total_tardiness": 51537600,
+    "makespan": 10126800,
+    "changeover": 9115200
+   },
+   "ATCS (4, 1)": {
+    "total_tardiness": 51537600,
+    "makespan": 10202400,
+    "changeover": 9871200
+   },
+   "ATCS (4, 2)": {
+    "total_tardiness": 51537600,
+    "makespan": 10234800,
+    "changeover": 10195200
+   }
+  },
+  "seconds": 8.392359593000037
+ },
+ {
+  "instance": "C-assigned-x4",
+  "n": 688,
+  "m": 13,
+  "lp": {
+   "k1": 0.2,
+   "k2": 0.1068245170912437,
+   "mu": 52.92307692307692,
+   "eta": 0.1399769765557345,
+   "tau": 0.07194021769509262,
+   "R": 6.048280421264258,
+   "beta": 0.3835736311402648,
+   "cmax": 8185334.764893659
+  },
+  "rules": {
+   "ATCS (Lee-Pinedo)": {
+    "total_tardiness": 97470000,
+    "makespan": 20008800,
+    "changeover": 3434400
+   },
+   "ATCS (1, 0.5)": {
+    "total_tardiness": 97470000,
+    "makespan": 20008800,
+    "changeover": 3391200
+   },
+   "ATCS (1, 1)": {
+    "total_tardiness": 97228800,
+    "makespan": 20030400,
+    "changeover": 3412800
+   },
+   "ATCS (1, 2)": {
+    "total_tardiness": 97228800,
+    "makespan": 20030400,
+    "changeover": 3434400
+   },
+   "ATCS (2, 0.5)": {
+    "total_tardiness": 96850800,
+    "makespan": 20008800,
+    "changeover": 3348000
+   },
+   "ATCS (2, 1)": {
+    "total_tardiness": 97066800,
+    "makespan": 20008800,
+    "changeover": 3412800
+   },
+   "ATCS (2, 2)": {
+    "total_tardiness": 96825600,
+    "makespan": 20030400,
+    "changeover": 3434400
+   },
+   "ATCS (4, 0.5)": {
+    "total_tardiness": 96940800,
+    "makespan": 19987200,
+    "changeover": 3283200
+   },
+   "ATCS (4, 1)": {
+    "total_tardiness": 97167600,
+    "makespan": 20008800,
+    "changeover": 3348000
+   },
+   "ATCS (4, 2)": {
+    "total_tardiness": 97167600,
+    "makespan": 20008800,
+    "changeover": 3391200
+   }
+  },
+  "seconds": 0.18301026699998602
+ },
+ {
+  "instance": "C-x2",
+  "n": 344,
+  "m": 13,
+  "lp": {
+   "k1": 0.2,
+   "k2": 0.05,
+   "mu": 26.46153846153846,
+   "eta": 0.1399769765557345,
+   "tau": -0.8534822456641251,
+   "R": 12.079373108669143,
+   "beta": 0.3942846573706596,
+   "cmax": 4098490.8367860243
+  },
+  "rules": {
+   "ATCS (Lee-Pinedo)": {
+    "total_tardiness": 25768800,
+    "makespan": 5108400,
+    "changeover": 4687200
+   },
+   "ATCS (1, 0.5)": {
+    "total_tardiness": 25768800,
+    "makespan": 5144400,
+    "changeover": 5119200
+   },
+   "ATCS (1, 1)": {
+    "total_tardiness": 25768800,
+    "makespan": 5166000,
+    "changeover": 5356800
+   },
+   "ATCS (1, 2)": {
+    "total_tardiness": 25768800,
+    "makespan": 5180400,
+    "changeover": 5464800
+   },
+   "ATCS (2, 0.5)": {
+    "total_tardiness": 25768800,
+    "makespan": 5108400,
+    "changeover": 4752000
+   },
+   "ATCS (2, 1)": {
+    "total_tardiness": 25768800,
+    "makespan": 5158800,
+    "changeover": 5205600
+   },
+   "ATCS (2, 2)": {
+    "total_tardiness": 25768800,
+    "makespan": 5176800,
+    "changeover": 5443200
+   },
+   "ATCS (4, 0.5)": {
+    "total_tardiness": 25768800,
+    "makespan": 5076000,
+    "changeover": 4363200
+   },
+   "ATCS (4, 1)": {
+    "total_tardiness": 25768800,
+    "makespan": 5119200,
+    "changeover": 4838400
+   },
+   "ATCS (4, 2)": {
+    "total_tardiness": 25768800,
+    "makespan": 5180400,
+    "changeover": 5464800
+   }
+  },
+  "seconds": 2.095661727999982
+ },
+ {
+  "instance": "C-assigned-x2",
+  "n": 344,
+  "m": 13,
+  "lp": {
+   "k1": 0.2,
+   "k2": 0.05,
+   "mu": 26.46153846153846,
+   "eta": 0.1399769765557345,
+   "tau": -0.8534822456641251,
+   "R": 12.079373108669143,
+   "beta": 0.3942846573706596,
+   "cmax": 4098490.8367860243
+  },
+  "rules": {
+   "ATCS (Lee-Pinedo)": {
+    "total_tardiness": 25952400,
+    "makespan": 10166400,
+    "changeover": 2116800
+   },
+   "ATCS (1, 0.5)": {
+    "total_tardiness": 25952400,
+    "makespan": 10144800,
+    "changeover": 2181600
+   },
+   "ATCS (1, 1)": {
+    "total_tardiness": 25952400,
+    "makespan": 10166400,
+    "changeover": 2203200
+   },
+   "ATCS (1, 2)": {
+    "total_tardiness": 25952400,
+    "makespan": 10166400,
+    "changeover": 2224800
+   },
+   "ATCS (2, 0.5)": {
+    "total_tardiness": 25952400,
+    "makespan": 10144800,
+    "changeover": 2138400
+   },
+   "ATCS (2, 1)": {
+    "total_tardiness": 25952400,
+    "makespan": 10144800,
+    "changeover": 2203200
+   },
+   "ATCS (2, 2)": {
+    "total_tardiness": 25952400,
+    "makespan": 10166400,
+    "changeover": 2224800
+   },
+   "ATCS (4, 0.5)": {
+    "total_tardiness": 25952400,
+    "makespan": 10123200,
+    "changeover": 2073600
+   },
+   "ATCS (4, 1)": {
+    "total_tardiness": 25952400,
+    "makespan": 10144800,
+    "changeover": 2138400
+   },
+   "ATCS (4, 2)": {
+    "total_tardiness": 25952400,
+    "makespan": 10144800,
+    "changeover": 2181600
+   }
+  },
+  "seconds": 0.05984054499992908
+ },
+ {
+  "instance": "C",
+  "n": 172,
+  "m": 13,
+  "lp": {
+   "k1": 0.2,
+   "k2": 0.05,
+   "mu": 13.23076923076923,
+   "eta": 0.1399769765557345,
+   "tau": -2.686014984972485,
+   "R": 24.0222156925352,
+   "beta": 0.43712876229223885,
+   "cmax": 2060892.327071401
+  },
+  "rules": {
+   "ATCS (Lee-Pinedo)": {
+    "total_tardiness": 12884400,
+    "makespan": 2581200,
+    "changeover": 2376000
+   },
+   "ATCS (1, 0.5)": {
+    "total_tardiness": 12884400,
+    "makespan": 2584800,
+    "changeover": 2440800
+   },
+   "ATCS (1, 1)": {
+    "total_tardiness": 12884400,
+    "makespan": 2592000,
+    "changeover": 2527200
+   },
+   "ATCS (1, 2)": {
+    "total_tardiness": 12884400,
+    "makespan": 2588400,
+    "changeover": 2505600
+   },
+   "ATCS (2, 0.5)": {
+    "total_tardiness": 12884400,
+    "makespan": 2577600,
+    "changeover": 2354400
+   },
+   "ATCS (2, 1)": {
+    "total_tardiness": 12884400,
+    "makespan": 2584800,
+    "changeover": 2484000
+   },
+   "ATCS (2, 2)": {
+    "total_tardiness": 12884400,
+    "makespan": 2595600,
+    "changeover": 2527200
+   },
+   "ATCS (4, 0.5)": {
+    "total_tardiness": 12884400,
+    "makespan": 2570400,
+    "changeover": 2203200
+   },
+   "ATCS (4, 1)": {
+    "total_tardiness": 12884400,
+    "makespan": 2577600,
+    "changeover": 2354400
+   },
+   "ATCS (4, 2)": {
+    "total_tardiness": 12884400,
+    "makespan": 2592000,
+    "changeover": 2527200
+   }
+  },
+  "seconds": 0.5101705539999557
+ },
+ {
+  "instance": "C-assigned",
+  "n": 172,
+  "m": 13,
+  "lp": {
+   "k1": 0.2,
+   "k2": 0.05,
+   "mu": 13.23076923076923,
+   "eta": 0.1399769765557345,
+   "tau": -2.686014984972485,
+   "R": 24.0222156925352,
+   "beta": 0.43712876229223885,
+   "cmax": 2060892.327071401
+  },
+  "rules": {
+   "ATCS (Lee-Pinedo)": {
+    "total_tardiness": 12884400,
+    "makespan": 5180400,
+    "changeover": 1425600
+   },
+   "ATCS (1, 0.5)": {
+    "total_tardiness": 12884400,
+    "makespan": 5202000,
+    "changeover": 1555200
+   },
+   "ATCS (1, 1)": {
+    "total_tardiness": 12884400,
+    "makespan": 5223600,
+    "changeover": 1576800
+   },
+   "ATCS (1, 2)": {
+    "total_tardiness": 12884400,
+    "makespan": 5223600,
+    "changeover": 1598400
+   },
+   "ATCS (2, 0.5)": {
+    "total_tardiness": 12884400,
+    "makespan": 5202000,
+    "changeover": 1512000
+   },
+   "ATCS (2, 1)": {
+    "total_tardiness": 12884400,
+    "makespan": 5202000,
+    "changeover": 1576800
+   },
+   "ATCS (2, 2)": {
+    "total_tardiness": 12884400,
+    "makespan": 5223600,
+    "changeover": 1598400
+   },
+   "ATCS (4, 0.5)": {
+    "total_tardiness": 12884400,
+    "makespan": 5180400,
+    "changeover": 1447200
+   },
+   "ATCS (4, 1)": {
+    "total_tardiness": 12884400,
+    "makespan": 5202000,
+    "changeover": 1512000
+   },
+   "ATCS (4, 2)": {
+    "total_tardiness": 12884400,
+    "makespan": 5202000,
+    "changeover": 1555200
+   }
+  },
+  "seconds": 0.024877615000036712
+ },
+ {
+  "instance": "A",
+  "n": 29,
+  "m": 3,
+  "lp": {
+   "k1": 0.2,
+   "k2": 0.05,
+   "mu": 9.666666666666666,
+   "eta": 0.08538537405738646,
+   "tau": -1035.3321048025566,
+   "R": 1133.8385471687038,
+   "beta": 0.49481754720872057,
+   "cmax": 512682.51679355593
+  },
+  "rules": {
+   "ATCS (Lee-Pinedo)": {
+    "total_tardiness": 76593,
+    "makespan": 1091223,
+    "changeover": 456900
+   },
+   "ATCS (1, 0.5)": {
+    "total_tardiness": 76593,
+    "makespan": 1091223,
+    "changeover": 456900
+   },
+   "ATCS (1, 1)": {
+    "total_tardiness": 76593,
+    "makespan": 1091223,
+    "changeover": 456900
+   },
+   "ATCS (1, 2)": {
+    "total_tardiness": 76593,
+    "makespan": 1091223,
+    "changeover": 456900
+   },
+   "ATCS (2, 0.5)": {
+    "total_tardiness": 76593,
+    "makespan": 1091223,
+    "changeover": 456900
+   },
+   "ATCS (2, 1)": {
+    "total_tardiness": 76593,
+    "makespan": 1091223,
+    "changeover": 456900
+   },
+   "ATCS (2, 2)": {
+    "total_tardiness": 76593,
+    "makespan": 1091223,
+    "changeover": 456900
+   },
+   "ATCS (4, 0.5)": {
+    "total_tardiness": 76593,
+    "makespan": 1091223,
+    "changeover": 456900
+   },
+   "ATCS (4, 1)": {
+    "total_tardiness": 76593,
+    "makespan": 1091223,
+    "changeover": 456900
+   },
+   "ATCS (4, 2)": {
+    "total_tardiness": 76593,
+    "makespan": 1091223,
+    "changeover": 456900
+   }
+  },
+  "seconds": 0.0029749850000371225
+ },
+ {
+  "instance": "B",
+  "n": 187,
+  "m": 3,
+  "lp": {
+   "k1": 0.2,
+   "k2": 0.05,
+   "mu": 62.333333333333336,
+   "eta": 0.011940812394129054,
+   "tau": -3.0914646662271448,
+   "R": 11.925921853064946,
+   "beta": 0.40086787779947836,
+   "cmax": 1311294.8577623751
+  },
+  "rules": {
+   "ATCS (Lee-Pinedo)": {
+    "total_tardiness": 11975982,
+    "makespan": 3128548,
+    "changeover": 9900
+   },
+   "ATCS (1, 0.5)": {
+    "total_tardiness": 11971116,
+    "makespan": 3128548,
+    "changeover": 9900
+   },
+   "ATCS (1, 1)": {
+    "total_tardiness": 11971116,
+    "makespan": 3128548,
+    "changeover": 9900
+   },
+   "ATCS (1, 2)": {
+    "total_tardiness": 11971116,
+    "makespan": 3128548,
+    "changeover": 9900
+   },
+   "ATCS (2, 0.5)": {
+    "total_tardiness": 11640368,
+    "makespan": 3128548,
+    "changeover": 9900
+   },
+   "ATCS (2, 1)": {
+    "total_tardiness": 11640368,
+    "makespan": 3128548,
+    "changeover": 9900
+   },
+   "ATCS (2, 2)": {
+    "total_tardiness": 11640368,
+    "makespan": 3128548,
+    "changeover": 9900
+   },
+   "ATCS (4, 0.5)": {
+    "total_tardiness": 11642048,
+    "makespan": 3128548,
+    "changeover": 9900
+   },
+   "ATCS (4, 1)": {
+    "total_tardiness": 11642048,
+    "makespan": 3128548,
+    "changeover": 9900
+   },
+   "ATCS (4, 2)": {
+    "total_tardiness": 11642048,
+    "makespan": 3128548,
+    "changeover": 9900
+   }
+  },
+  "seconds": 0.04308295100008763
+ }
+]

@@ -1,0 +1,164 @@
+{
+ "n_test": 1080,
+ "n_diff": 317,
+ "diff_winners": {
+  "Balanced": 20,
+  "ATCS (k1=1, k2=2)": 64,
+  "Minimum changeover": 233
+ },
+ "all": {
+  "weighted_tardiness": {
+   "n": 954,
+   "median": 0.0,
+   "q1": 0.0,
+   "q3": 0.0,
+   "mean": 121.42934439008347
+  },
+  "changeover_minutes": {
+   "n": 1080,
+   "median": 0.0,
+   "q1": 0.0,
+   "q3": 0.0,
+   "mean": -12.09283099087975
+  },
+  "quantity_flow": {
+   "n": 1080,
+   "median": 0.0,
+   "q1": -0.5229734777736187,
+   "q3": 0.0,
+   "mean": -2.3690307143565876
+  },
+  "late_orders": {
+   "n": 954,
+   "median": 0.0,
+   "q1": 0.0,
+   "q3": 0.0,
+   "mean": 10.716527954992886
+  },
+  "forced_services_sum": [
+   386,
+   812
+  ],
+  "wt_better_worse_equal": [
+   65,
+   243,
+   772
+  ],
+  "co_better": 266,
+  "late_orders_mean": [
+   42.86851851851852,
+   41.99074074074074
+  ]
+ },
+ "diff": {
+  "weighted_tardiness": {
+   "n": 244,
+   "median": 38.497350418746834,
+   "q1": -2.005420054200542,
+   "q3": 227.85466358134568,
+   "mean": 474.76883011532635
+  },
+  "changeover_minutes": {
+   "n": 317,
+   "median": -53.49017080244924,
+   "q1": -65.96296296296296,
+   "q3": -24.365155898424945,
+   "mean": -41.1995503790225
+  },
+  "quantity_flow": {
+   "n": 317,
+   "median": -8.563876651982381,
+   "q1": -12.411236966988817,
+   "q3": -3.4823820317329557,
+   "mean": -8.071145651435693
+  },
+  "late_orders": {
+   "n": 244,
+   "median": 1.8957771787960467,
+   "q1": -5.714285714285714,
+   "q3": 26.666666666666668,
+   "mean": 41.89986749616071
+  },
+  "forced_services_sum": [
+   251,
+   677
+  ],
+  "wt_better_worse_equal": [
+   65,
+   243,
+   9
+  ],
+  "co_better": 266,
+  "late_orders_mean": [
+   35.93059936908517,
+   32.94006309148265
+  ]
+ },
+ "f1_direction": {
+  "Balanced": {
+   "tournament_better": 890,
+   "tournament_worse": 167
+  },
+  "Priority, then due date": {
+   "tournament_better": 1033,
+   "tournament_worse": 47
+  },
+  "EDD": {
+   "tournament_better": 994,
+   "tournament_worse": 67
+  },
+  "SPT": {
+   "tournament_better": 1078,
+   "tournament_worse": 1
+  },
+  "Minimum changeover": {
+   "tournament_better": 846,
+   "tournament_worse": 0
+  },
+  "ATCS (k1=2, k2=1)": {
+   "tournament_better": 65,
+   "tournament_worse": 243
+  },
+  "ATCS (k1=1, k2=2)": {
+   "tournament_better": 458,
+   "tournament_worse": 510
+  }
+ },
+ "wins_sev_load": {
+  "high/10": {
+   "ATCS (k1=1, k2=2)": 16,
+   "Minimum changeover": 35,
+   "ATCS (k1=2, k2=1)": 124,
+   "Balanced": 5
+  },
+  "high/20": {
+   "Minimum changeover": 52,
+   "ATCS (k1=2, k2=1)": 119,
+   "Balanced": 7,
+   "ATCS (k1=1, k2=2)": 2
+  },
+  "high/30": {
+   "Minimum changeover": 141,
+   "ATCS (k1=2, k2=1)": 37,
+   "Balanced": 1,
+   "ATCS (k1=1, k2=2)": 1
+  },
+  "low/10": {
+   "ATCS (k1=2, k2=1)": 143,
+   "Balanced": 6,
+   "ATCS (k1=1, k2=2)": 30,
+   "Minimum changeover": 1
+  },
+  "low/20": {
+   "ATCS (k1=2, k2=1)": 164,
+   "ATCS (k1=1, k2=2)": 12,
+   "Balanced": 1,
+   "Minimum changeover": 3
+  },
+  "low/30": {
+   "ATCS (k1=2, k2=1)": 176,
+   "ATCS (k1=1, k2=2)": 3,
+   "Minimum changeover": 1
+  }
+ }
+}

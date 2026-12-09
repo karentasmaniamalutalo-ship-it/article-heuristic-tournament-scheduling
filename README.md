@@ -1,0 +1,87 @@
+# Heuristic tournament for multi-line production scheduling
+
+Research code and results for the article *A Heuristic Tournament of Dispatching Rules for Interactive, Dynamic Scheduling of Multi-Line Food Production* by Karen Tasmania Malu Talo, Nikhil Lal, Vaibhavi Kapadia, Sachinandan Sen and Dr. Ravneil Nand (The University of the South Pacific). If you use this code, please cite the article; to cite the code itself, use **Cite this repository** on GitHub (from `CITATION.cff`).
+
+This folder reproduces every number in Sections VI–VII of the article, including the experiments added in revision (see *Additional experiments* below). It contains no company data: all instances are generated from fixed random seeds.
+
+## Files
+
+| File | What it does |
+|---|---|
+| `engine.py` | The system's scheduling engine as a standalone module (no database): the seven ranking rules, greedy list scheduling (Algorithm 1), the weekly-service check and choice of slot, the five criteria, and the normalised score with the system's rounding and tie-breaking |
+| `system_check/` | The check that `engine.py` gives the same results as the deployed system's own code (see below) |
+| `generate.py` | Synthetic instance generator (Table 4) |
+| `exact.py` | Exhaustive search for the optimal weighted tardiness on small instances (RQ3) |
+| `dynamic.py` | Repair policies: fit-in insertion, fit-in reallocation, full rebuild (RQ4) |
+| `run_experiments.py` | Runs the experiments and writes raw results to `results/` |
+| `analyze.py`, `analyze_paired.py`, `analyze_weights.py` | Summaries, statistical tests, paired comparisons, weight sensitivity |
+| `analyze_portfolio.py` | Portfolio and trade-off analysis (RQ6): conflict between criteria, Pareto structure, the deciding criterion, each rule's contribution, smaller portfolios, and a logistic model of departures from the single best rule |
+| `select_weight.py` | Selects the punctuality weight on the tuning batches only, checks the choice by resampling, and tests it on the test batches |
+| `make_tables.py`, `make_figure_wins.py` | Table rows and Figure 5 used in the article |
+| `moser.py`, `run_moser.py`, `time_moser.py`, `analyze_moser.py`, `compare_published.py` | Reader, runs, summary and comparison with the published best solutions for the real-life instances of Moser et al. (Table 12) |
+| `improve.py` | ATCS with k1, k2 set from instance statistics (Lee and Pinedo, 1997), the 3 x 3 ATCS grid, and the iterated-greedy improvement phase seeded by the tournament |
+| `review_experiments.py` | Runs the additional experiments: stronger baselines and urgent-first switched off (static), the improvement phase (static and small instances), repair times on a grid, match-up rescheduling and eight urgent orders (disruptions), and adaptive ATCS on the real-life instances |
+| `analyze_review.py`, `dyn_review_summary.py`, `review_tables.py` | Effect sizes, the single best rule chosen three ways, larger portfolios, fixed-reference and lexicographic scores with rank reversals, the improvement phase against selection, displaced services against lines working on the week's last day, the disruption summary, and the rows of Tables 5 and 6 |
+| `results/` | Raw and summarised results from the runs reported in the article |
+
+## Running it
+
+Needs Python 3.10 or later with `numpy`, `scipy` and `matplotlib`.
+
+```
+python run_experiments.py all      # static, timing, exact, dynamic (about 3 minutes on 2 cores)
+python run_experiments.py ties     # tie-breaking check
+python analyze.py                  # writes results/summary.json and single_best_rule.json
+python analyze_paired.py           # writes results/paired.json
+python analyze_weights.py          # writes results/weights.json
+python select_weight.py            # writes results/weight_selection.json (tuned punctuality weight)
+python analyze_portfolio.py        # writes results/portfolio.json (RQ6)
+python make_tables.py              # writes results/tables/*.tex
+python make_figure_wins.py         # writes ../figures/fig_wins.pdf
+```
+
+Run times depend on the machine; every other result is deterministic.
+
+## Additional experiments
+
+```
+python review_experiments.py static    # results/review_static.json   (about 1.5 minutes on 2 cores)
+python review_experiments.py exact     # results/review_exact.json    (about 1 minute)
+python review_experiments.py improve   # results/review_improve.json  (about 5 minutes)
+python review_experiments.py dynamic   # results/review_dynamic.json
+python review_experiments.py moser     # results/review_moser.json    (needs the real-life instances; about 2.5 minutes)
+python analyze_review.py               # results/review_summary.json
+python dyn_review_summary.py           # results/review_dynamic_summary.json
+python review_tables.py                # prints the rows of Table 5
+```
+
+These methods are research additions built on `engine.py`; they are not part of the deployed system. The improvement phase sequences orders freely (urgent orders are not forced to the front), as the formal model and the exact optimum do, and its final schedule is laid out again by the engine, so its criteria are computed exactly as for the tournament. The fixed-reference score divides each criterion by a reference computed from the instance before scheduling (see the article, Section VI-D); because each candidate's score then depends only on its own schedule, removing a rule cannot change the order of the others, which `analyze_review.py` confirms by leave-one-rule-out.
+
+## Same engine as the deployed system
+
+`engine.py` runs the system's scheduling logic without its database and user interface, so that thousands of instances can be solved quickly and with no company data. `system_check/` confirms that it is the same engine:
+
+```
+python system_check/cross_check.py PATH/TO/SYSTEM_REPOSITORY all     # results/system_check_all.json
+python system_check/service_slot_check.py PATH/TO/SYSTEM_REPOSITORY  # results/system_check_service_slots.json
+```
+
+`cross_check.py` runs the deployed system's own code (`backend/scheduling.py` and `backend/maintenance.py`, unmodified) on a temporary in-memory SQLite database that holds one synthetic instance at a time (`sysdb.py` supplies the database; the system's queries are written for SQLite and the MySQL driver is not used). For each of the 1296 static instances it compares, for all seven rules, every order's line, changeover, start and finish, the weekly services, and the five criteria, and then runs the system's full plan-building action and compares the scores and the winner. The plan start, the due cut-off and the calendar are read from the system's own configuration. Result: identical in every instance. No line is ever idle in these instances, so `service_slot_check.py` also compares the choice of an idle slot for a service directly, on 2000 random layouts with idle time: identical in every case. Running the check needs the system's code, which is not public.
+
+Not covered by the check: the overtime window (used only when a planner sets an end date) and overdue services, which the experiments do not use, and the repair policies in `dynamic.py`, which follow the system's code for urgent orders and offline lines but were not run against it. For public benchmark instances `engine.py` also accepts line-dependent processing times (a list per line in `Job.p`), order-level eligibility (`Job.lines`), line-dependent setup matrices (`Instance.setup_by_line`) and a starting state per line, which the system does not need. A line's choice is cached and recomputed only when that line was used or its chosen job was taken, which gives exactly the same schedules as recomputing every step.
+
+## Public benchmark instances
+
+Download `real-life.zip` from the instances of Moser et al. (2022), https://doi.org/10.5281/zenodo.4118241, unzip it, and run:
+
+```
+python run_moser.py path/to/real-life      # writes results/moser.json
+python time_moser.py path/to/real-life     # single-process run times, results/moser_timing.json
+python analyze_moser.py                    # writes results/moser_summary.json
+python compare_published.py path/to/real-life.xlsx   # best published runs, results/moser_published.json (needs openpyxl)
+python make_tables.py                      # also writes results/tables/moser.tex
+```
+
+`real-life.xlsx` comes from the authors' results record, https://doi.org/10.5281/zenodo.4284100; its sheet `Tardiness - Makespan` lists every simulated-annealing run, and the comparison takes the best run per instance.
+
+`moser.py` reads the instance files. Times stay in seconds; each material becomes a product; the per-machine setup matrices (index 0 is the dummy job: initial setups and clearing times) become `Instance.setup_by_line`; machines with a processing time of -1 are not eligible; orders without a due date are never late; every order has weight 1. The instance files are not included here: download them from Zenodo.

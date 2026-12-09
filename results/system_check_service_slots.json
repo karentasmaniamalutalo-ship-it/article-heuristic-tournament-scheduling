@@ -1,0 +1,8 @@
+{
+ "cases": 2000,
+ "equal": 2000,
+ "found": 1751,
+ "clashing_choice": 7,
+ "beside_choice": 1551,
+ "mismatches": []
+}

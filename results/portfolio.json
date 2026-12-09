@@ -1,0 +1,272 @@
+{
+ "N": 1080,
+ "single_best_rule": "ATCS (k1=2, k2=1)",
+ "conflict": {
+  "instances_with_tau": 1080,
+  "median_tau_wt_co": 0.33333333333333337,
+  "q1": 0.14285714285714288,
+  "q3": 0.5238095238095238,
+  "share_negative": 0.07592592592592592,
+  "no_candidate_best_on_all": 1050
+ },
+ "pareto": {
+  "median_nondominated": 3.0,
+  "share_two_or_more": 0.9722222222222222,
+  "distribution": {
+   "1": 30,
+   "2": 496,
+   "3": 452,
+   "4": 102
+  },
+  "sbr_dominated": 44,
+  "sbr_dominated_but_chosen": 0,
+  "tournament_dominated": 0,
+  "departures": 317,
+  "departures_dominating_sbr": 26
+ },
+ "exchange": {
+  "departures_saving_changeover": 266,
+  "median": 3.795634240411399,
+  "q1": 1.2331841295665293,
+  "q3": 15.865038615352153
+ },
+ "explanation": {
+  "kinds": {
+   "named": 974,
+   "near tie": 106
+  },
+  "named_factor": {
+   "changeover": 398,
+   "throughput": 196,
+   "tardiness": 251,
+   "maintenance": 129
+  },
+  "named_and_gives_something_up": 654
+ },
+ "leave_one_out": [
+  {
+   "rule": "Balanced",
+   "won": 20,
+   "choice_changed": 20,
+   "rank_reversals": 0,
+   "weighted_tardiness_change_pct": 0.00852036130284669,
+   "changeover_minutes_change_pct": 0.00761460730524522,
+   "quantity_flow_change_pct": 0.004156640752412909,
+   "forced_services_change_pct": 0.0
+  },
+  {
+   "rule": "Priority, then due date",
+   "won": 0,
+   "choice_changed": 3,
+   "rank_reversals": 3,
+   "weighted_tardiness_change_pct": 0.021958596094797802,
+   "changeover_minutes_change_pct": -0.09680007325948989,
+   "quantity_flow_change_pct": -0.006997732499959622,
+   "forced_services_change_pct": 0.0
+  },
+  {
+   "rule": "EDD",
+   "won": 0,
+   "choice_changed": 22,
+   "rank_reversals": 22,
+   "weighted_tardiness_change_pct": -1.0897575045882035,
+   "changeover_minutes_change_pct": 1.158913370653204,
+   "quantity_flow_change_pct": 0.1234824941499788,
+   "forced_services_change_pct": 4.1450777202072535
+  },
+  {
+   "rule": "SPT",
+   "won": 0,
+   "choice_changed": 80,
+   "rank_reversals": 80,
+   "weighted_tardiness_change_pct": -0.6372922818812211,
+   "changeover_minutes_change_pct": 9.721016714311878,
+   "quantity_flow_change_pct": 0.7043498782252549,
+   "forced_services_change_pct": 12.953367875647668
+  },
+  {
+   "rule": "Minimum changeover",
+   "won": 233,
+   "choice_changed": 242,
+   "rank_reversals": 9,
+   "weighted_tardiness_change_pct": -12.0865662120461,
+   "changeover_minutes_change_pct": 42.029895047817746,
+   "quantity_flow_change_pct": 3.91897725144014,
+   "forced_services_change_pct": 109.58549222797927
+  },
+  {
+   "rule": "ATCS (k1=2, k2=1)",
+   "won": 763,
+   "choice_changed": 763,
+   "rank_reversals": 0,
+   "weighted_tardiness_change_pct": 6.723223858768423,
+   "changeover_minutes_change_pct": 1.517944593529276,
+   "quantity_flow_change_pct": -0.07396102973270453,
+   "forced_services_change_pct": 0.0
+  },
+  {
+   "rule": "ATCS (k1=1, k2=2)",
+   "won": 64,
+   "choice_changed": 66,
+   "rank_reversals": 2,
+   "weighted_tardiness_change_pct": 0.13329204910846387,
+   "changeover_minutes_change_pct": -0.2657149568804198,
+   "quantity_flow_change_pct": -0.015533360315469888,
+   "forced_services_change_pct": 0.0
+  }
+ ],
+ "smallest_portfolios": {
+  "1": {
+   "rules": [
+    "ATCS (k1=2, k2=1)"
+   ],
+   "same_choice": 763,
+   "wt_change_pct": -12.320118538428641,
+   "co_change_pct": 44.617866158097165,
+   "forced_change_pct": 110.36269430051813
+  },
+  "2": {
+   "rules": [
+    "ATCS (k1=2, k2=1)",
+    "ATCS (k1=1, k2=2)"
+   ],
+   "same_choice": 800,
+   "wt_change_pct": -12.379940039055317,
+   "co_change_pct": 44.42471392965496,
+   "forced_change_pct": 110.62176165803109
+  },
+  "3": {
+   "rules": [
+    "SPT",
+    "Minimum changeover",
+    "ATCS (k1=2, k2=1)"
+   ],
+   "same_choice": 977,
+   "wt_change_pct": -0.95812560835215,
+   "co_change_pct": 0.5882159721613939,
+   "forced_change_pct": 4.922279792746114
+  },
+  "4": {
+   "rules": [
+    "SPT",
+    "Minimum changeover",
+    "ATCS (k1=2, k2=1)",
+    "ATCS (k1=1, k2=2)"
+   ],
+   "same_choice": 1032,
+   "wt_change_pct": -1.095734933316644,
+   "co_change_pct": 1.0284199042848838,
+   "forced_change_pct": 4.66321243523316
+  },
+  "5": {
+   "rules": [
+    "EDD",
+    "SPT",
+    "Minimum changeover",
+    "ATCS (k1=2, k2=1)",
+    "ATCS (k1=1, k2=2)"
+   ],
+   "same_choice": 1057,
+   "wt_change_pct": 0.03896967311348386,
+   "co_change_pct": -0.15552710999275368,
+   "forced_change_pct": 0.0
+  },
+  "6": {
+   "rules": [
+    "Balanced",
+    "EDD",
+    "SPT",
+    "Minimum changeover",
+    "ATCS (k1=2, k2=1)",
+    "ATCS (k1=1, k2=2)"
+   ],
+   "same_choice": 1077,
+   "wt_change_pct": 0.021958596094797802,
+   "co_change_pct": -0.09680007325948989,
+   "forced_change_pct": 0.0
+  },
+  "7": {
+   "rules": [
+    "Balanced",
+    "Priority, then due date",
+    "EDD",
+    "SPT",
+    "Minimum changeover",
+    "ATCS (k1=2, k2=1)",
+    "ATCS (k1=1, k2=2)"
+   ],
+   "same_choice": 1080,
+   "wt_change_pct": 0.0,
+   "co_change_pct": 0.0,
+   "forced_change_pct": 0.0
+  }
+ },
+ "winning_rules_only": {
+  "rules": [
+   "Balanced",
+   "Minimum changeover",
+   "ATCS (k1=2, k2=1)",
+   "ATCS (k1=1, k2=2)"
+  ],
+  "same_choice": 945,
+  "wt_change_pct": -2.6197036649082444,
+  "co_change_pct": 11.330585438880085,
+  "flow_change_pct": 0.8730921991711663,
+  "forced_change_pct": 9.067357512953368
+ },
+ "departure_model": {
+  "note": "ordinal factors coded -1, 0, 1 from lowest to highest level, so their odds ratios are per one-level step; binary factors coded 0/1",
+  "departures": 317,
+  "terms": [
+   {
+    "term": "intercept",
+    "odds_ratio": 0.0825970315104911,
+    "ci_low": 0.056541793958327764,
+    "ci_high": 0.1206588814527743,
+    "p": 4.6907640671835746e-38
+   },
+   {
+    "term": "lines (2 to 8)",
+    "odds_ratio": 0.8058149945080135,
+    "ci_low": 0.6658506251266927,
+    "ci_high": 0.9752004141325228,
+    "p": 0.02655606711550308
+   },
+   {
+    "term": "orders per line (10 to 30)",
+    "odds_ratio": 1.6562425692119338,
+    "ci_low": 1.363804431736824,
+    "ci_high": 2.0113876918381335,
+    "p": 3.5738746503463075e-07
+   },
+   {
+    "term": "tardiness factor (0.3 to 0.9)",
+    "odds_ratio": 0.37314525165521434,
+    "ci_low": 0.30403268855039284,
+    "ci_high": 0.4579684490398304,
+    "p": 3.9929983325404475e-21
+   },
+   {
+    "term": "due-date range R=0.75",
+    "odds_ratio": 0.8712819214449334,
+    "ci_low": 0.6387605708724058,
+    "ci_high": 1.1884455948806738,
+    "p": 0.38432059713043654
+   },
+   {
+    "term": "high setup severity",
+    "odds_ratio": 10.668402030334367,
+    "ci_low": 7.47056616323687,
+    "ci_high": 15.235097232781674,
+    "p": 9.193660506919565e-39
+   },
+   {
+    "term": "partial eligibility",
+    "odds_ratio": 1.23724292913197,
+    "ci_low": 0.9068382317002956,
+    "ci_high": 1.6880299177692444,
+    "p": 0.17925451987059338
+   }
+  ]
+ }
+}

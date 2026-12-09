@@ -1,0 +1,1256 @@
+{
+ "sbr_selection": {
+  "by_score": "ATCS (k1=2, k2=1)",
+  "by_total_wt": "ATCS (k1=2, k2=1)",
+  "by_mean_rpd": "ATCS (k1=2, k2=1)",
+  "tuning_total_wt": {
+   "Balanced": 20681468,
+   "Priority, then due date": 26478010,
+   "EDD": 30769522,
+   "SPT": 28757426,
+   "Minimum changeover": 25947756,
+   "ATCS (k1=2, k2=1)": 15643096,
+   "ATCS (k1=1, k2=2)": 16395575
+  }
+ },
+ "tuning_total_wt_all_rules": {
+  "ATCS (k1=2, k2=1)": 15643096,
+  "ATCS (2, 1)": 15643096,
+  "ATCS (4, 1)": 15716564,
+  "ATCS (Lee-Pinedo)": 15783760,
+  "ATCS (1, 1)": 15895548,
+  "ATCS (2, 2)": 16168282,
+  "ATCS (4, 2)": 16223003,
+  "ATCS (k1=1, k2=2)": 16395575,
+  "ATCS (1, 2)": 16395575,
+  "ATCS (2, 0.5)": 16452778,
+  "ATCS (1, 0.5)": 16578602,
+  "ATCS (4, 0.5)": 16651992,
+  "Balanced": 20681468,
+  "Minimum changeover": 25947756,
+  "Priority, then due date": 26478010,
+  "SPT": 28757426,
+  "EDD": 30769522
+ },
+ "variants": {
+  "T7 w1=2": {
+   "label": "T7 min-max w1=2",
+   "same_as_sbr": 763,
+   "weighted_tardiness": {
+    "lower": 65,
+    "higher": 243,
+    "ties": 772,
+    "total_change_pct": 14.051249081385158,
+    "mean_rel_change_pct": 121.42934439008349,
+    "gm_ratio": 1.1887770358909657,
+    "n_gm": 952,
+    "rank_biserial": 0.7996889841550036,
+    "wilcoxon_p": 4.829334034594191e-34
+   },
+   "changeover_minutes": {
+    "lower": 266,
+    "higher": 45,
+    "ties": 769,
+    "total_change_pct": -30.852250377778795,
+    "mean_rel_change_pct": -12.09283099087975,
+    "gm_ratio": 0.820778708584755,
+    "n_gm": 1080,
+    "rank_biserial": -0.9331972957374887,
+    "wilcoxon_p": 3.683039588330607e-46
+   },
+   "forced_services": {
+    "lower": 121,
+    "higher": 0,
+    "ties": 959,
+    "total_change_pct": -52.46305418719212,
+    "mean_rel_change_pct": -37.842793367346935,
+    "gm_ratio": 0.7340938279454077,
+    "n_gm": 174,
+    "rank_biserial": -1.0,
+    "wilcoxon_p": 9.6828944449974e-22
+   },
+   "quantity_flow": {
+    "lower": 290,
+    "higher": 24,
+    "ties": 766,
+    "total_change_pct": -3.965064809065211,
+    "mean_rel_change_pct": -2.3690307143565876,
+    "gm_ratio": 0.9750826320411807,
+    "n_gm": 1080,
+    "rank_biserial": -0.9629764432312203,
+    "wilcoxon_p": 1.7095784106173353e-49
+   },
+   "late_orders": {
+    "lower": 80,
+    "higher": 193,
+    "ties": 807,
+    "total_change_pct": 2.0904079382579934,
+    "mean_rel_change_pct": 10.716527954992886,
+    "gm_ratio": 1.0481862868567238,
+    "n_gm": 952,
+    "rank_biserial": 0.433036549824871,
+    "wilcoxon_p": 5.228155117536421e-10
+   },
+   "best_on_f1_pct": 51.20370370370371,
+   "w1_selected": 8
+  },
+  "T7 w1=8": {
+   "label": "T7 min-max w1=8",
+   "same_as_sbr": 835,
+   "weighted_tardiness": {
+    "lower": 187,
+    "higher": 39,
+    "ties": 854,
+    "total_change_pct": -0.30227679983860806,
+    "mean_rel_change_pct": 13.456870522826444,
+    "gm_ratio": 1.0016574600733106,
+    "n_gm": 951,
+    "rank_biserial": -0.6387665198237885,
+    "wilcoxon_p": 8.403285416994902e-17
+   },
+   "changeover_minutes": {
+    "lower": 79,
+    "higher": 161,
+    "ties": 840,
+    "total_change_pct": -4.417060906786115,
+    "mean_rel_change_pct": 2.976621475749497,
+    "gm_ratio": 1.0047873545573334,
+    "n_gm": 1080,
+    "rank_biserial": 0.094432918395574,
+    "wilcoxon_p": 0.20470103139297646
+   },
+   "forced_services": {
+    "lower": 19,
+    "higher": 0,
+    "ties": 1061,
+    "total_change_pct": -9.35960591133005,
+    "mean_rel_change_pct": -6.138392857142857,
+    "gm_ratio": 0.9572921743546119,
+    "n_gm": 216,
+    "rank_biserial": -1.0,
+    "wilcoxon_p": 0.00012733922253407002
+   },
+   "quantity_flow": {
+    "lower": 106,
+    "higher": 136,
+    "ties": 838,
+    "total_change_pct": -0.5972675141717199,
+    "mean_rel_change_pct": -0.34851286729008485,
+    "gm_ratio": 0.9962702206685955,
+    "n_gm": 1080,
+    "rank_biserial": -0.05302180049654797,
+    "wilcoxon_p": 0.47457123790206635
+   },
+   "late_orders": {
+    "lower": 35,
+    "higher": 133,
+    "ties": 912,
+    "total_change_pct": 0.8335170893054025,
+    "mean_rel_change_pct": 2.5638367797980224,
+    "gm_ratio": 1.016543105842251,
+    "n_gm": 951,
+    "rank_biserial": 0.725556494787264,
+    "wilcoxon_p": 1.5637958856975462e-16
+   },
+   "best_on_f1_pct": 79.16666666666666,
+   "w1_selected": 8
+  },
+  "T7+LP w1=2": {
+   "label": "T7+LP min-max w1=2",
+   "same_as_sbr": 299,
+   "weighted_tardiness": {
+    "lower": 300,
+    "higher": 468,
+    "ties": 312,
+    "total_change_pct": 3.9108081575314646,
+    "mean_rel_change_pct": 147.43596019015212,
+    "gm_ratio": 1.2052458560002788,
+    "n_gm": 953,
+    "rank_biserial": 0.22174021998266147,
+    "wilcoxon_p": 1.0179122160717857e-07
+   },
+   "changeover_minutes": {
+    "lower": 712,
+    "higher": 55,
+    "ties": 313,
+    "total_change_pct": -41.23974766338094,
+    "mean_rel_change_pct": -24.192275094984574,
+    "gm_ratio": 0.7063514640880881,
+    "n_gm": 1080,
+    "rank_biserial": -0.9709297588005215,
+    "wilcoxon_p": 5.0129146902635156e-120
+   },
+   "forced_services": {
+    "lower": 146,
+    "higher": 0,
+    "ties": 934,
+    "total_change_pct": -57.01970443349754,
+    "mean_rel_change_pct": -45.20248724489795,
+    "gm_ratio": 0.6764325057188958,
+    "n_gm": 164,
+    "rank_biserial": -1.0,
+    "wilcoxon_p": 5.492969591109926e-26
+   },
+   "quantity_flow": {
+    "lower": 728,
+    "higher": 49,
+    "ties": 303,
+    "total_change_pct": -4.745096324926906,
+    "mean_rel_change_pct": -3.582187345223753,
+    "gm_ratio": 0.9630642001204092,
+    "n_gm": 1080,
+    "rank_biserial": -0.9737967861361178,
+    "wilcoxon_p": 2.849414265802449e-122
+   },
+   "late_orders": {
+    "lower": 366,
+    "higher": 288,
+    "ties": 426,
+    "total_change_pct": -2.1058434399117973,
+    "mean_rel_change_pct": 9.22401022433723,
+    "gm_ratio": 1.0184749550173833,
+    "n_gm": 953,
+    "rank_biserial": -0.20952447650395686,
+    "wilcoxon_p": 3.13406641701648e-06
+   },
+   "best_on_f1_pct": 37.31481481481482,
+   "w1_selected": 4
+  },
+  "T7+LP w1=4": {
+   "label": "T7+LP min-max w1=4",
+   "same_as_sbr": 365,
+   "weighted_tardiness": {
+    "lower": 374,
+    "higher": 326,
+    "ties": 380,
+    "total_change_pct": -0.5086238186990379,
+    "mean_rel_change_pct": 99.45794424039136,
+    "gm_ratio": 1.1019051988259716,
+    "n_gm": 951,
+    "rank_biserial": -0.13564703484817608,
+    "wilcoxon_p": 0.0018761149224170554
+   },
+   "changeover_minutes": {
+    "lower": 597,
+    "higher": 105,
+    "ties": 378,
+    "total_change_pct": -36.34254375987894,
+    "mean_rel_change_pct": -18.150377103660865,
+    "gm_ratio": 0.7645051782831552,
+    "n_gm": 1080,
+    "rank_biserial": -0.9087143823985929,
+    "wilcoxon_p": 1.2784200285406824e-96
+   },
+   "forced_services": {
+    "lower": 131,
+    "higher": 0,
+    "ties": 949,
+    "total_change_pct": -49.38423645320197,
+    "mean_rel_change_pct": -40.25457057823129,
+    "gm_ratio": 0.7350918456010713,
+    "n_gm": 168,
+    "rank_biserial": -1.0,
+    "wilcoxon_p": 1.6219696360254565e-23
+   },
+   "quantity_flow": {
+    "lower": 615,
+    "higher": 96,
+    "ties": 369,
+    "total_change_pct": -4.24465879574817,
+    "mean_rel_change_pct": -3.0416275508464876,
+    "gm_ratio": 0.9685683563471812,
+    "n_gm": 1080,
+    "rank_biserial": -0.9123247838935508,
+    "wilcoxon_p": 1.348878312569649e-98
+   },
+   "late_orders": {
+    "lower": 341,
+    "higher": 248,
+    "ties": 491,
+    "total_change_pct": -2.471885336273429,
+    "mean_rel_change_pct": 4.764754766246412,
+    "gm_ratio": 1.0033254148927624,
+    "n_gm": 951,
+    "rank_biserial": -0.2663405369629651,
+    "wilcoxon_p": 1.83960551509295e-08
+   },
+   "best_on_f1_pct": 51.20370370370371,
+   "w1_selected": 4
+  },
+  "T14 grid w1=2": {
+   "label": "T14 grid min-max w1=2",
+   "same_as_sbr": 0,
+   "weighted_tardiness": {
+    "lower": 379,
+    "higher": 538,
+    "ties": 163,
+    "total_change_pct": 5.7099176341302895,
+    "mean_rel_change_pct": 177.31810477461855,
+    "gm_ratio": 1.1001533530755077,
+    "n_gm": 947,
+    "rank_biserial": 0.25874607688707374,
+    "wilcoxon_p": 1.1412314845282629e-11
+   },
+   "changeover_minutes": {
+    "lower": 905,
+    "higher": 48,
+    "ties": 127,
+    "total_change_pct": -40.0743891271288,
+    "mean_rel_change_pct": -28.26264927803927,
+    "gm_ratio": 0.6845121211586339,
+    "n_gm": 1080,
+    "rank_biserial": -0.9819658102736366,
+    "wilcoxon_p": 5.558763512318147e-152
+   },
+   "forced_services": {
+    "lower": 147,
+    "higher": 0,
+    "ties": 933,
+    "total_change_pct": -59.23645320197044,
+    "mean_rel_change_pct": -47.48990221088435,
+    "gm_ratio": 0.6587316477113063,
+    "n_gm": 160,
+    "rank_biserial": -1.0,
+    "wilcoxon_p": 4.452053107268214e-26
+   },
+   "quantity_flow": {
+    "lower": 929,
+    "higher": 33,
+    "ties": 118,
+    "total_change_pct": -4.6682076820194585,
+    "mean_rel_change_pct": -3.5017966829103844,
+    "gm_ratio": 0.9641844164381679,
+    "n_gm": 1080,
+    "rank_biserial": -0.9857967241144812,
+    "wilcoxon_p": 1.4001416651214567e-154
+   },
+   "late_orders": {
+    "lower": 403,
+    "higher": 370,
+    "ties": 307,
+    "total_change_pct": -0.2954796030871003,
+    "mean_rel_change_pct": 4.985514591686453,
+    "gm_ratio": 1.000519265877595,
+    "n_gm": 947,
+    "rank_biserial": -0.06386741144104482,
+    "wilcoxon_p": 0.12229370267388423
+   },
+   "best_on_f1_pct": 36.851851851851855,
+   "w1_selected": 4
+  },
+  "T14 grid w1=4": {
+   "label": "T14 grid min-max w1=4",
+   "same_as_sbr": 0,
+   "weighted_tardiness": {
+    "lower": 530,
+    "higher": 313,
+    "ties": 237,
+    "total_change_pct": -0.4569290561044269,
+    "mean_rel_change_pct": 38.242294907303766,
+    "gm_ratio": 0.9904606288189096,
+    "n_gm": 938,
+    "rank_biserial": -0.2997953596105086,
+    "wilcoxon_p": 4.6830169914027176e-14
+   },
+   "changeover_minutes": {
+    "lower": 782,
+    "higher": 111,
+    "ties": 187,
+    "total_change_pct": -33.09280298272318,
+    "mean_rel_change_pct": -20.329437959768754,
+    "gm_ratio": 0.7607797563762435,
+    "n_gm": 1080,
+    "rank_biserial": -0.9244634505011636,
+    "wilcoxon_p": 1.4439250235280763e-126
+   },
+   "forced_services": {
+    "lower": 129,
+    "higher": 0,
+    "ties": 951,
+    "total_change_pct": -47.41379310344828,
+    "mean_rel_change_pct": -40.3656462585034,
+    "gm_ratio": 0.717959823930336,
+    "n_gm": 170,
+    "rank_biserial": -1.0,
+    "wilcoxon_p": 3.873662451333961e-23
+   },
+   "quantity_flow": {
+    "lower": 815,
+    "higher": 88,
+    "ties": 177,
+    "total_change_pct": -3.8141464545070867,
+    "mean_rel_change_pct": -2.899204188656191,
+    "gm_ratio": 0.9703678678504751,
+    "n_gm": 1080,
+    "rank_biserial": -0.9364899695214575,
+    "wilcoxon_p": 2.926269217286425e-131
+   },
+   "late_orders": {
+    "lower": 399,
+    "higher": 304,
+    "ties": 377,
+    "total_change_pct": -1.8831312017640573,
+    "mean_rel_change_pct": -0.3479077758546553,
+    "gm_ratio": 0.9783641867667241,
+    "n_gm": 938,
+    "rank_biserial": -0.19656019656019655,
+    "wilcoxon_p": 5.731787979825321e-06
+   },
+   "best_on_f1_pct": 54.72222222222223,
+   "w1_selected": 4
+  },
+  "T15 grid+LP w1=2": {
+   "label": "T15 grid+LP min-max w1=2",
+   "same_as_sbr": 0,
+   "weighted_tardiness": {
+    "lower": 404,
+    "higher": 552,
+    "ties": 124,
+    "total_change_pct": 3.6771054038564888,
+    "mean_rel_change_pct": 94.72487011173256,
+    "gm_ratio": 1.1163509472719717,
+    "n_gm": 950,
+    "rank_biserial": 0.21756666360619614,
+    "wilcoxon_p": 5.633999842874022e-09
+   },
+   "changeover_minutes": {
+    "lower": 921,
+    "higher": 46,
+    "ties": 113,
+    "total_change_pct": -43.62587114533996,
+    "mean_rel_change_pct": -30.479327189934892,
+    "gm_ratio": 0.657019165431063,
+    "n_gm": 1080,
+    "rank_biserial": -0.9838449836334578,
+    "wilcoxon_p": 9.127897081529234e-155
+   },
+   "forced_services": {
+    "lower": 153,
+    "higher": 0,
+    "ties": 927,
+    "total_change_pct": -62.06896551724138,
+    "mean_rel_change_pct": -49.953231292517,
+    "gm_ratio": 0.6632805176912091,
+    "n_gm": 152,
+    "rank_biserial": -1.0,
+    "wilcoxon_p": 4.1744652564706456e-27
+   },
+   "quantity_flow": {
+    "lower": 942,
+    "higher": 37,
+    "ties": 101,
+    "total_change_pct": -4.990584803878786,
+    "mean_rel_change_pct": -3.828796131158855,
+    "gm_ratio": 0.960758132093688,
+    "n_gm": 1080,
+    "rank_biserial": -0.9859644368472619,
+    "wilcoxon_p": 2.5061791057399425e-157
+   },
+   "late_orders": {
+    "lower": 420,
+    "higher": 385,
+    "ties": 275,
+    "total_change_pct": -1.1223814773980154,
+    "mean_rel_change_pct": 5.755750256392589,
+    "gm_ratio": 1.0073403008042723,
+    "n_gm": 950,
+    "rank_biserial": -0.0695898771635097,
+    "wilcoxon_p": 0.08575622798530082
+   },
+   "best_on_f1_pct": 35.55555555555556,
+   "w1_selected": 4
+  },
+  "T15 grid+LP w1=4": {
+   "label": "T15 grid+LP min-max w1=4",
+   "same_as_sbr": 0,
+   "weighted_tardiness": {
+    "lower": 545,
+    "higher": 340,
+    "ties": 195,
+    "total_change_pct": -1.0051958364433864,
+    "mean_rel_change_pct": 67.65072668136315,
+    "gm_ratio": 1.015211375531341,
+    "n_gm": 945,
+    "rank_biserial": -0.28288632972414585,
+    "wilcoxon_p": 3.095943793312128e-13
+   },
+   "changeover_minutes": {
+    "lower": 800,
+    "higher": 114,
+    "ties": 166,
+    "total_change_pct": -37.91653316933954,
+    "mean_rel_change_pct": -22.755966336157382,
+    "gm_ratio": 0.730438423636583,
+    "n_gm": 1080,
+    "rank_biserial": -0.9275747031603113,
+    "wilcoxon_p": 2.3549211722465418e-130
+   },
+   "forced_services": {
+    "lower": 141,
+    "higher": 0,
+    "ties": 939,
+    "total_change_pct": -56.1576354679803,
+    "mean_rel_change_pct": -45.78656462585034,
+    "gm_ratio": 0.703704068097713,
+    "n_gm": 157,
+    "rank_biserial": -1.0,
+    "wilcoxon_p": 3.9591754951984123e-25
+   },
+   "quantity_flow": {
+    "lower": 832,
+    "higher": 94,
+    "ties": 154,
+    "total_change_pct": -4.372041384275532,
+    "mean_rel_change_pct": -3.256214545691937,
+    "gm_ratio": 0.9666242251703723,
+    "n_gm": 1080,
+    "rank_biserial": -0.9360789000957593,
+    "wilcoxon_p": 1.959709900512464e-134
+   },
+   "late_orders": {
+    "lower": 428,
+    "higher": 310,
+    "ties": 342,
+    "total_change_pct": -2.5248070562293274,
+    "mean_rel_change_pct": 1.3834842549216153,
+    "gm_ratio": 0.9825308170128954,
+    "n_gm": 945,
+    "rank_biserial": -0.22343238317362876,
+    "wilcoxon_p": 1.256632748258691e-07
+   },
+   "best_on_f1_pct": 53.05555555555556,
+   "w1_selected": 4
+  },
+  "ATCS (Lee-Pinedo) alone": {
+   "weighted_tardiness": {
+    "lower": 402,
+    "higher": 644,
+    "ties": 34,
+    "total_change_pct": 0.5446615086277633,
+    "mean_rel_change_pct": 160.65103913945345,
+    "gm_ratio": 1.2470595536850508,
+    "n_gm": 954,
+    "rank_biserial": 0.21345517832065028,
+    "wilcoxon_p": 2.230293204132162e-09
+   },
+   "changeover_minutes": {
+    "lower": 804,
+    "higher": 228,
+    "ties": 48,
+    "total_change_pct": -39.61861118500544,
+    "mean_rel_change_pct": -22.43325872360215,
+    "gm_ratio": 0.7174792462391435,
+    "n_gm": 1080,
+    "rank_biserial": -0.8048507770698725,
+    "wilcoxon_p": 4.203118426796371e-111
+   },
+   "forced_services": {
+    "lower": 125,
+    "higher": 3,
+    "ties": 952,
+    "total_change_pct": -47.783251231527096,
+    "mean_rel_change_pct": -37.91082057823129,
+    "gm_ratio": 0.7529357183411414,
+    "n_gm": 171,
+    "rank_biserial": -0.9840116279069767,
+    "wilcoxon_p": 2.408789162582444e-22
+   }
+  },
+  "oracle7": {
+   "weighted_tardiness": {
+    "lower": 374,
+    "higher": 0,
+    "ties": 706,
+    "total_change_pct": -0.8699273942858009,
+    "mean_rel_change_pct": -4.044923677282417,
+    "gm_ratio": 0.9537349732048361,
+    "n_gm": 948,
+    "rank_biserial": -1.0,
+    "wilcoxon_p": 4.8412438604515103e-63
+   }
+  },
+  "oracle15": {
+   "weighted_tardiness": {
+    "lower": 819,
+    "higher": 0,
+    "ties": 261,
+    "total_change_pct": -3.1669688487117664,
+    "mean_rel_change_pct": -12.424079867239895,
+    "gm_ratio": 0.877392794155282,
+    "n_gm": 916,
+    "rank_biserial": -1.0,
+    "wilcoxon_p": 1.1036306330491402e-135
+   }
+  }
+ },
+ "scoring": {
+  "fixed w1=2": {
+   "label": "fixed-reference w1=2",
+   "same_as_sbr": 794,
+   "weighted_tardiness": {
+    "lower": 204,
+    "higher": 66,
+    "ties": 810,
+    "total_change_pct": -0.08932909074208426,
+    "mean_rel_change_pct": 30.281493744128067,
+    "gm_ratio": 1.0302683388121752,
+    "n_gm": 951,
+    "rank_biserial": -0.4905015716823835,
+    "wilcoxon_p": 2.820099992063572e-12
+   },
+   "changeover_minutes": {
+    "lower": 106,
+    "higher": 174,
+    "ties": 800,
+    "total_change_pct": -7.4039137573426395,
+    "mean_rel_change_pct": 1.6946296748988146,
+    "gm_ratio": 0.9852869548613449,
+    "n_gm": 1080,
+    "rank_biserial": -0.017234367056431114,
+    "wilcoxon_p": 0.8026083677233438
+   },
+   "forced_services": {
+    "lower": 29,
+    "higher": 1,
+    "ties": 1050,
+    "total_change_pct": -14.655172413793103,
+    "mean_rel_change_pct": -10.044642857142858,
+    "gm_ratio": 0.9432966587423416,
+    "n_gm": 209,
+    "rank_biserial": -0.9913978494623656,
+    "wilcoxon_p": 1.9550445127374574e-06
+   },
+   "quantity_flow": {
+    "lower": 122,
+    "higher": 161,
+    "ties": 797,
+    "total_change_pct": -0.9087486677350824,
+    "mean_rel_change_pct": -0.5339022193739704,
+    "gm_ratio": 0.9942623009256943,
+    "n_gm": 1080,
+    "rank_biserial": -0.034091474642910465,
+    "wilcoxon_p": 0.6191103720802055
+   },
+   "late_orders": {
+    "lower": 36,
+    "higher": 173,
+    "ties": 871,
+    "total_change_pct": 1.547960308710033,
+    "mean_rel_change_pct": 4.437518524175116,
+    "gm_ratio": 1.0263406963633634,
+    "n_gm": 951,
+    "rank_biserial": 0.8125768967874231,
+    "wilcoxon_p": 1.0037512208538611e-24
+   },
+   "best_on_f1_pct": 78.61111111111111,
+   "w1_selected": 2,
+   "reversals": {
+    "Balanced": 0,
+    "Priority, then due date": 0,
+    "EDD": 0,
+    "SPT": 0,
+    "Minimum changeover": 0,
+    "ATCS (k1=2, k2=1)": 0,
+    "ATCS (k1=1, k2=2)": 0
+   }
+  },
+  "lexi eps=0.0": {
+   "label": "lexicographic eps=0.0",
+   "same_as_sbr": 684,
+   "weighted_tardiness": {
+    "lower": 374,
+    "higher": 0,
+    "ties": 706,
+    "total_change_pct": -0.8699273942858009,
+    "mean_rel_change_pct": -4.044923677282417,
+    "gm_ratio": 0.9537349732048361,
+    "n_gm": 948,
+    "rank_biserial": -1.0,
+    "wilcoxon_p": 4.8412438604515103e-63
+   },
+   "changeover_minutes": {
+    "lower": 47,
+    "higher": 343,
+    "ties": 690,
+    "total_change_pct": 2.5058495058677455,
+    "mean_rel_change_pct": 12.217034910098484,
+    "gm_ratio": 1.0968565074476513,
+    "n_gm": 1080,
+    "rank_biserial": 0.7624631123352351,
+    "wilcoxon_p": 6.481103788994158e-39
+   },
+   "forced_services": {
+    "lower": 0,
+    "higher": 5,
+    "ties": 1075,
+    "total_change_pct": 0.7389162561576355,
+    "mean_rel_change_pct": 0.3720238095238095,
+    "gm_ratio": 1.0030991996757492,
+    "n_gm": 224,
+    "rank_biserial": 1.0,
+    "wilcoxon_p": 0.0625
+   },
+   "quantity_flow": {
+    "lower": 70,
+    "higher": 323,
+    "ties": 687,
+    "total_change_pct": 0.23245127790964912,
+    "mean_rel_change_pct": 0.22992689146511752,
+    "gm_ratio": 1.0022197343085688,
+    "n_gm": 1080,
+    "rank_biserial": 0.6809392800402991,
+    "wilcoxon_p": 1.3046282842642815e-31
+   },
+   "late_orders": {
+    "lower": 53,
+    "higher": 234,
+    "ties": 793,
+    "total_change_pct": 1.8478500551267916,
+    "mean_rel_change_pct": 1.9507244888660589,
+    "gm_ratio": 1.018160795833652,
+    "n_gm": 948,
+    "rank_biserial": 0.7941589237320945,
+    "wilcoxon_p": 6.638213453981506e-32
+   },
+   "best_on_f1_pct": 100.0,
+   "reversals": {
+    "Balanced": 0,
+    "Priority, then due date": 0,
+    "EDD": 0,
+    "SPT": 0,
+    "Minimum changeover": 0,
+    "ATCS (k1=2, k2=1)": 0,
+    "ATCS (k1=1, k2=2)": 0
+   }
+  },
+  "lexi eps=0.01": {
+   "label": "lexicographic eps=0.01",
+   "same_as_sbr": 749,
+   "weighted_tardiness": {
+    "lower": 305,
+    "higher": 4,
+    "ties": 771,
+    "total_change_pct": -0.8010502999269241,
+    "mean_rel_change_pct": -4.002487620895334,
+    "gm_ratio": 0.9541442446898442,
+    "n_gm": 948,
+    "rank_biserial": -0.9973901242300867,
+    "wilcoxon_p": 3.766174218431524e-52
+   },
+   "changeover_minutes": {
+    "lower": 51,
+    "higher": 276,
+    "ties": 753,
+    "total_change_pct": 1.532004428383086,
+    "mean_rel_change_pct": 9.320700190807237,
+    "gm_ratio": 1.0711137849696606,
+    "n_gm": 1080,
+    "rank_biserial": 0.6785447900350563,
+    "wilcoxon_p": 2.0600633599414308e-26
+   },
+   "forced_services": {
+    "lower": 0,
+    "higher": 5,
+    "ties": 1075,
+    "total_change_pct": 0.7389162561576355,
+    "mean_rel_change_pct": 0.3720238095238095,
+    "gm_ratio": 1.0030991996757492,
+    "n_gm": 224,
+    "rank_biserial": 1.0,
+    "wilcoxon_p": 0.0625
+   },
+   "quantity_flow": {
+    "lower": 74,
+    "higher": 255,
+    "ties": 751,
+    "total_change_pct": 0.12674199812129347,
+    "mean_rel_change_pct": 0.11281887187535365,
+    "gm_ratio": 1.001049328845529,
+    "n_gm": 1080,
+    "rank_biserial": 0.5708575112830432,
+    "wilcoxon_p": 2.858568624572292e-19
+   },
+   "late_orders": {
+    "lower": 49,
+    "higher": 181,
+    "ties": 850,
+    "total_change_pct": 1.237045203969129,
+    "mean_rel_change_pct": 1.428562965978085,
+    "gm_ratio": 1.0132966950821005,
+    "n_gm": 948,
+    "rank_biserial": 0.7340862036514211,
+    "wilcoxon_p": 1.7000513941244086e-22
+   },
+   "best_on_f1_pct": 93.14814814814815,
+   "reversals": {
+    "Balanced": 0,
+    "Priority, then due date": 0,
+    "EDD": 0,
+    "SPT": 0,
+    "Minimum changeover": 0,
+    "ATCS (k1=2, k2=1)": 0,
+    "ATCS (k1=1, k2=2)": 0
+   }
+  },
+  "lexi eps=0.05": {
+   "label": "lexicographic eps=0.05",
+   "same_as_sbr": 889,
+   "weighted_tardiness": {
+    "lower": 159,
+    "higher": 10,
+    "ties": 911,
+    "total_change_pct": -0.3299769076022958,
+    "mean_rel_change_pct": -3.579804480642749,
+    "gm_ratio": 0.9582714221051608,
+    "n_gm": 948,
+    "rank_biserial": -0.958649495301079,
+    "wilcoxon_p": 3.1304295123549915e-27
+   },
+   "changeover_minutes": {
+    "lower": 57,
+    "higher": 130,
+    "ties": 893,
+    "total_change_pct": 0.1586137522837937,
+    "mean_rel_change_pct": 3.796340757938234,
+    "gm_ratio": 1.022583131964827,
+    "n_gm": 1080,
+    "rank_biserial": 0.3397997496871089,
+    "wilcoxon_p": 5.5886923490520484e-05
+   },
+   "forced_services": {
+    "lower": 0,
+    "higher": 1,
+    "ties": 1079,
+    "total_change_pct": 0.12315270935960591,
+    "mean_rel_change_pct": 0.1488095238095238,
+    "gm_ratio": 1.0012851200262518,
+    "n_gm": 224,
+    "rank_biserial": 1.0,
+    "wilcoxon_p": 1.0
+   },
+   "quantity_flow": {
+    "lower": 73,
+    "higher": 116,
+    "ties": 891,
+    "total_change_pct": -0.02045144185334469,
+    "mean_rel_change_pct": -0.05880444767027091,
+    "gm_ratio": 0.9993393056204494,
+    "n_gm": 1080,
+    "rank_biserial": 0.13990531885268728,
+    "wilcoxon_p": 0.09533353407411507
+   },
+   "late_orders": {
+    "lower": 38,
+    "higher": 80,
+    "ties": 962,
+    "total_change_pct": 0.3219404630650496,
+    "mean_rel_change_pct": 0.510258202165898,
+    "gm_ratio": 1.0046726708184162,
+    "n_gm": 948,
+    "rank_biserial": 0.5465033471015525,
+    "wilcoxon_p": 1.48035641059024e-07
+   },
+   "best_on_f1_pct": 79.07407407407408,
+   "reversals": {
+    "Balanced": 0,
+    "Priority, then due date": 0,
+    "EDD": 0,
+    "SPT": 0,
+    "Minimum changeover": 0,
+    "ATCS (k1=2, k2=1)": 0,
+    "ATCS (k1=1, k2=2)": 1
+   }
+  },
+  "minmax w1=2 reversals": {
+   "Balanced": 0,
+   "Priority, then due date": 3,
+   "EDD": 22,
+   "SPT": 80,
+   "Minimum changeover": 9,
+   "ATCS (k1=2, k2=1)": 0,
+   "ATCS (k1=1, k2=2)": 2
+  },
+  "minmax w1=8 reversals": {
+   "Balanced": 0,
+   "Priority, then due date": 2,
+   "EDD": 18,
+   "SPT": 23,
+   "Minimum changeover": 17,
+   "ATCS (k1=2, k2=1)": 0,
+   "ATCS (k1=1, k2=2)": 0
+  }
+ },
+ "no_urgent_first": {
+  "wins": {
+   "ATCS (k1=2, k2=1)": 771,
+   "Balanced": 17,
+   "ATCS (k1=1, k2=2)": 54,
+   "Minimum changeover": 237,
+   "EDD": 1
+  },
+  "priority_rule_wt_change_pct": 0.0,
+  "all_rules_wt_change_pct": {
+   "Balanced": -0.2711034959371639,
+   "Priority, then due date": 0.0,
+   "EDD": 10.401913436771505,
+   "SPT": 11.354647778692705,
+   "Minimum changeover": 9.823691951559121,
+   "ATCS (k1=2, k2=1)": -3.427288500692216,
+   "ATCS (k1=1, k2=2)": -3.006170848075762
+  },
+  "urgent_late_with": {
+   "Balanced": 55363,
+   "Priority, then due date": 59723,
+   "EDD": 60042,
+   "SPT": 48838,
+   "Minimum changeover": 51147,
+   "ATCS (k1=2, k2=1)": 45350,
+   "ATCS (k1=1, k2=2)": 50021
+  }
+ },
+ "services_vs_last_day": {
+  "candidates": 7560,
+  "identical": 7551
+ },
+ "tuned_effects": {
+  "w1=2": {
+   "weighted_tardiness": {
+    "lower": 65,
+    "higher": 243,
+    "ties": 772,
+    "total_change_pct": 14.051249081385158,
+    "mean_rel_change_pct": 121.42934439008349,
+    "gm_ratio": 1.1887770358909657,
+    "n_gm": 952,
+    "rank_biserial": 0.7996889841550036,
+    "wilcoxon_p": 4.829334034594191e-34
+   },
+   "changeover_minutes": {
+    "lower": 266,
+    "higher": 45,
+    "ties": 769,
+    "total_change_pct": -30.852250377778795,
+    "mean_rel_change_pct": -12.09283099087975,
+    "gm_ratio": 0.820778708584755,
+    "n_gm": 1080,
+    "rank_biserial": -0.9331972957374887,
+    "wilcoxon_p": 3.683039588330607e-46
+   },
+   "forced_services": {
+    "lower": 121,
+    "higher": 0,
+    "ties": 959,
+    "total_change_pct": -52.46305418719212,
+    "mean_rel_change_pct": -37.842793367346935,
+    "gm_ratio": 0.7340938279454077,
+    "n_gm": 174,
+    "rank_biserial": -1.0,
+    "wilcoxon_p": 9.6828944449974e-22
+   },
+   "quantity_flow": {
+    "lower": 290,
+    "higher": 24,
+    "ties": 766,
+    "total_change_pct": -3.965064809065211,
+    "mean_rel_change_pct": -2.3690307143565876,
+    "gm_ratio": 0.9750826320411807,
+    "n_gm": 1080,
+    "rank_biserial": -0.9629764432312203,
+    "wilcoxon_p": 1.7095784106173353e-49
+   },
+   "late_orders": {
+    "lower": 80,
+    "higher": 193,
+    "ties": 807,
+    "total_change_pct": 2.0904079382579934,
+    "mean_rel_change_pct": 10.716527954992886,
+    "gm_ratio": 1.0481862868567238,
+    "n_gm": 952,
+    "rank_biserial": 0.433036549824871,
+    "wilcoxon_p": 5.228155117536421e-10
+   }
+  },
+  "w1=8": {
+   "weighted_tardiness": {
+    "lower": 187,
+    "higher": 39,
+    "ties": 854,
+    "total_change_pct": -0.30227679983860806,
+    "mean_rel_change_pct": 13.456870522826444,
+    "gm_ratio": 1.0016574600733106,
+    "n_gm": 951,
+    "rank_biserial": -0.6387665198237885,
+    "wilcoxon_p": 8.403285416994902e-17
+   },
+   "changeover_minutes": {
+    "lower": 79,
+    "higher": 161,
+    "ties": 840,
+    "total_change_pct": -4.417060906786115,
+    "mean_rel_change_pct": 2.976621475749497,
+    "gm_ratio": 1.0047873545573334,
+    "n_gm": 1080,
+    "rank_biserial": 0.094432918395574,
+    "wilcoxon_p": 0.20470103139297646
+   },
+   "forced_services": {
+    "lower": 19,
+    "higher": 0,
+    "ties": 1061,
+    "total_change_pct": -9.35960591133005,
+    "mean_rel_change_pct": -6.138392857142857,
+    "gm_ratio": 0.9572921743546119,
+    "n_gm": 216,
+    "rank_biserial": -1.0,
+    "wilcoxon_p": 0.00012733922253407002
+   },
+   "quantity_flow": {
+    "lower": 106,
+    "higher": 136,
+    "ties": 838,
+    "total_change_pct": -0.5972675141717199,
+    "mean_rel_change_pct": -0.34851286729008485,
+    "gm_ratio": 0.9962702206685955,
+    "n_gm": 1080,
+    "rank_biserial": -0.05302180049654797,
+    "wilcoxon_p": 0.47457123790206635
+   },
+   "late_orders": {
+    "lower": 35,
+    "higher": 133,
+    "ties": 912,
+    "total_change_pct": 0.8335170893054025,
+    "mean_rel_change_pct": 2.5638367797980224,
+    "gm_ratio": 1.016543105842251,
+    "n_gm": 951,
+    "rank_biserial": 0.725556494787264,
+    "wilcoxon_p": 1.5637958856975462e-16
+   }
+  }
+ },
+ "rq1_rpd": {
+  "Balanced": {
+   "mean_rpd": 1196.7725761587508,
+   "within5": 1.4767932489451476,
+   "n": 948
+  },
+  "Priority, then due date": {
+   "mean_rpd": 2344.724598954166,
+   "within5": 0.10548523206751054,
+   "n": 948
+  },
+  "EDD": {
+   "mean_rpd": 913.0266377958583,
+   "within5": 0.10548523206751054,
+   "n": 948
+  },
+  "SPT": {
+   "mean_rpd": 6606.01252005636,
+   "within5": 0.10548523206751054,
+   "n": 948
+  },
+  "Minimum changeover": {
+   "mean_rpd": 4442.903040398725,
+   "within5": 1.0548523206751055,
+   "n": 948
+  },
+  "ATCS (k1=2, k2=1)": {
+   "mean_rpd": 10.911839823854505,
+   "within5": 84.07172995780591,
+   "n": 948
+  },
+  "ATCS (k1=1, k2=2)": {
+   "mean_rpd": 24.27065354304126,
+   "within5": 55.907172995780584,
+   "n": 948
+  },
+  "tournament": {
+   "mean_rpd": 545.3362666347807,
+   "within5": 73.62869198312237,
+   "n": 948
+  }
+ },
+ "improve": {
+  "vs SBR": {
+   "weighted_tardiness": {
+    "lower": 937,
+    "higher": 0,
+    "ties": 143,
+    "total_change_pct": -10.168819759393507,
+    "mean_rel_change_pct": -22.82119913515568,
+    "gm_ratio": 0.7887369476886199,
+    "n_gm": 893,
+    "rank_biserial": -1.0,
+    "wilcoxon_p": 6.254401526106446e-155
+   },
+   "changeover_minutes": {
+    "lower": 628,
+    "higher": 424,
+    "ties": 28,
+    "total_change_pct": -24.159431426997237,
+    "mean_rel_change_pct": -1.2691841286717191,
+    "gm_ratio": 0.9011463894449383,
+    "n_gm": 1080,
+    "rank_biserial": -0.4405645286507137,
+    "wilcoxon_p": 3.436978696227998e-35
+   },
+   "forced_services": {
+    "lower": 109,
+    "higher": 18,
+    "ties": 953,
+    "total_change_pct": -24.137931034482758,
+    "mean_rel_change_pct": -23.40561224489796,
+    "gm_ratio": 0.7544086312561995,
+    "n_gm": 211,
+    "rank_biserial": -0.8147145669291339,
+    "wilcoxon_p": 4.2815713525239093e-16
+   },
+   "quantity_flow": {
+    "lower": 665,
+    "higher": 391,
+    "ties": 24,
+    "total_change_pct": -3.095196420143544,
+    "mean_rel_change_pct": -2.346667650809013,
+    "gm_ratio": 0.9757984052106731,
+    "n_gm": 1080,
+    "rank_biserial": -0.5242538918035606,
+    "wilcoxon_p": 2.760739558930282e-49
+   }
+  },
+  "vs tournament default": {
+   "weighted_tardiness": {
+    "lower": 996,
+    "higher": 0,
+    "ties": 84,
+    "total_change_pct": -21.236127649505715,
+    "mean_rel_change_pct": -30.022512015223864,
+    "gm_ratio": 0.7356195925512047,
+    "n_gm": 893,
+    "rank_biserial": -1.0,
+    "wilcoxon_p": 1.4934973434832027e-164
+   },
+   "changeover_minutes": {
+    "lower": 429,
+    "higher": 616,
+    "ties": 35,
+    "total_change_pct": 9.679011952445036,
+    "mean_rel_change_pct": 18.698246537075168,
+    "gm_ratio": 1.0979163811385397,
+    "n_gm": 1080,
+    "rank_biserial": 0.16689324562928265,
+    "wilcoxon_p": 2.962750568487219e-06
+   },
+   "forced_services": {
+    "lower": 27,
+    "higher": 111,
+    "ties": 942,
+    "total_change_pct": 59.58549222797927,
+    "mean_rel_change_pct": 25.158045977011493,
+    "gm_ratio": 1.1419386244017526,
+    "n_gm": 168,
+    "rank_biserial": 0.7454905640704828,
+    "wilcoxon_p": 8.605411568283806e-15
+   },
+   "quantity_flow": {
+    "lower": 453,
+    "higher": 596,
+    "ties": 31,
+    "total_change_pct": 0.9057832831273449,
+    "mean_rel_change_pct": 0.1324002823405017,
+    "gm_ratio": 1.000734064115155,
+    "n_gm": 1080,
+    "rank_biserial": 0.11338326751100822,
+    "wilcoxon_p": 0.0014674046018473572
+   }
+  },
+  "vs tournament w1=8": {
+   "weighted_tardiness": {
+    "lower": 933,
+    "higher": 10,
+    "ties": 137,
+    "total_change_pct": -9.896457655051973,
+    "mean_rel_change_pct": -22.333384050538445,
+    "gm_ratio": 0.8024045731442199,
+    "n_gm": 893,
+    "rank_biserial": -0.9972320578032604,
+    "wilcoxon_p": 4.659100027415886e-155
+   },
+   "changeover_minutes": {
+    "lower": 642,
+    "higher": 401,
+    "ties": 37,
+    "total_change_pct": -20.654701254748062,
+    "mean_rel_change_pct": -3.4531806590730194,
+    "gm_ratio": 0.8968528369288099,
+    "n_gm": 1080,
+    "rank_biserial": -0.4110600500325101,
+    "wilcoxon_p": 1.3254434128746141e-30
+   },
+   "forced_services": {
+    "lower": 93,
+    "higher": 33,
+    "ties": 954,
+    "total_change_pct": -16.304347826086957,
+    "mean_rel_change_pct": -17.20458553791887,
+    "gm_ratio": 0.8057707138021452,
+    "n_gm": 203,
+    "rank_biserial": -0.5125609298837646,
+    "wilcoxon_p": 3.4582091271489034e-07
+   },
+   "quantity_flow": {
+    "lower": 673,
+    "higher": 375,
+    "ties": 32,
+    "total_change_pct": -2.5129378675057557,
+    "mean_rel_change_pct": -1.9913181060592775,
+    "gm_ratio": 0.9794515433331091,
+    "n_gm": 1080,
+    "rank_biserial": -0.49366353997627693,
+    "wilcoxon_p": 1.3924689896335443e-43
+   }
+  },
+  "vs oracle7": {
+   "weighted_tardiness": {
+    "lower": 908,
+    "higher": 17,
+    "ties": 155,
+    "total_change_pct": -9.38049586838665,
+    "mean_rel_change_pct": -20.583665816202164,
+    "gm_ratio": 0.8140456724503731,
+    "n_gm": 892,
+    "rank_biserial": -0.9942186679119724,
+    "wilcoxon_p": 3.1158559011009816e-151
+   }
+  },
+  "oracle7 vs SBR": {
+   "weighted_tardiness": {
+    "lower": 374,
+    "higher": 0,
+    "ties": 706,
+    "total_change_pct": -0.8699273942858009,
+    "mean_rel_change_pct": -4.044923677282417,
+    "gm_ratio": 0.9537349732048361,
+    "n_gm": 948,
+    "rank_biserial": -1.0,
+    "wilcoxon_p": 4.8412438604515103e-63
+   }
+  },
+  "oracle15 vs SBR": {
+   "weighted_tardiness": {
+    "lower": 819,
+    "higher": 0,
+    "ties": 261,
+    "total_change_pct": -3.1669688487117664,
+    "mean_rel_change_pct": -12.424079867239895,
+    "gm_ratio": 0.877392794155282,
+    "n_gm": 916,
+    "rank_biserial": -1.0,
+    "wilcoxon_p": 1.1036306330491402e-135
+   }
+  },
+  "seconds": {
+   "median": 0.2945415434999745,
+   "max": 2.8522730759999604
+  }
+ }
+}

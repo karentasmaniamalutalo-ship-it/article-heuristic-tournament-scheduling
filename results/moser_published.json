@@ -1,0 +1,210 @@
+{
+ "published": {
+  "A": {
+   "best_T": 76593,
+   "best_Cmax": 1091223,
+   "best_run": "SA-C (CH) #1",
+   "runs": 120
+  },
+  "B": {
+   "best_T": 11634212,
+   "best_Cmax": 3128548,
+   "best_run": "SA-C (CH) #1",
+   "runs": 120
+  },
+  "C": {
+   "best_T": 12884400,
+   "best_Cmax": 2390400,
+   "best_run": "SA-I (R) #12",
+   "runs": 120
+  },
+  "C-x2": {
+   "best_T": 25768800,
+   "best_Cmax": 4734000,
+   "best_run": "SA-I (R) #1",
+   "runs": 120
+  },
+  "C-x4": {
+   "best_T": 51537600,
+   "best_Cmax": 9482400,
+   "best_run": "SA-I (R) #3",
+   "runs": 120
+  },
+  "C-x8": {
+   "best_T": 342025200,
+   "best_Cmax": 19206000,
+   "best_run": "SA-R (R) #1",
+   "runs": 120
+  },
+  "C-x16": {
+   "best_T": 4849797600,
+   "best_Cmax": 38984400,
+   "best_run": "SA-R (CH) #17",
+   "runs": 120
+  },
+  "C-assigned": {
+   "best_T": 12884400,
+   "best_Cmax": 5094000,
+   "best_run": "SA-C (CH) #1",
+   "runs": 120
+  },
+  "C-assigned-x2": {
+   "best_T": 25952400,
+   "best_Cmax": 9907200,
+   "best_run": "SA-C (CH) #1",
+   "runs": 120
+  },
+  "C-assigned-x4": {
+   "best_T": 96084000,
+   "best_Cmax": 19598400,
+   "best_run": "SA-C (R) #8",
+   "runs": 120
+  },
+  "C-assigned-x8": {
+   "best_T": 1600095600,
+   "best_Cmax": 38829600,
+   "best_run": "SA-C (R) #13",
+   "runs": 120
+  },
+  "C-assigned-x16": {
+   "best_T": 11799320400,
+   "best_Cmax": 77443200,
+   "best_run": "SA-R (R) #20",
+   "runs": 120
+  }
+ },
+ "comparison": {
+  "A": {
+   "pub_T_days": 0.8864930555555556,
+   "pub_Cmax_days": 12.629895833333334,
+   "pub_runs": 120,
+   "gap_tournament": 0.0,
+   "gap_w8": 0.0,
+   "gap_atcs21": 0.0,
+   "gap_best_rule": 0.0,
+   "cmax_best_rule_vs_pub": 0.0,
+   "cmax_w8_vs_pub": 0.0
+  },
+  "B": {
+   "pub_T_days": 134.65523148148148,
+   "pub_Cmax_days": 36.2100462962963,
+   "pub_runs": 120,
+   "gap_tournament": 17.393081714515773,
+   "gap_w8": 0.052912908927566386,
+   "gap_atcs21": 0.052912908927566386,
+   "gap_best_rule": 0.052912908927566386,
+   "cmax_best_rule_vs_pub": 0.0,
+   "cmax_w8_vs_pub": 0.0
+  },
+  "C": {
+   "pub_T_days": 149.125,
+   "pub_Cmax_days": 27.666666666666668,
+   "pub_runs": 120,
+   "gap_tournament": 0.0,
+   "gap_w8": 0.0,
+   "gap_atcs21": 0.0,
+   "gap_best_rule": 0.0,
+   "cmax_best_rule_vs_pub": 5.572289156626506,
+   "cmax_w8_vs_pub": 5.572289156626506
+  },
+  "C-x2": {
+   "pub_T_days": 298.25,
+   "pub_Cmax_days": 54.791666666666664,
+   "pub_runs": 120,
+   "gap_tournament": 0.0,
+   "gap_w8": 0.0,
+   "gap_atcs21": 0.0,
+   "gap_best_rule": 0.0,
+   "cmax_best_rule_vs_pub": 6.159695817490494,
+   "cmax_w8_vs_pub": 6.159695817490494
+  },
+  "C-x4": {
+   "pub_T_days": 596.5,
+   "pub_Cmax_days": 109.75,
+   "pub_runs": 120,
+   "gap_tournament": 11.91673651858061,
+   "gap_w8": 11.91673651858061,
+   "gap_atcs21": 0.0,
+   "gap_best_rule": 0.0,
+   "cmax_best_rule_vs_pub": 7.85876993166287,
+   "cmax_w8_vs_pub": 2.5816249050873195
+  },
+  "C-x8": {
+   "pub_T_days": 3958.625,
+   "pub_Cmax_days": 222.29166666666666,
+   "pub_runs": 120,
+   "gap_tournament": 292.8015830412496,
+   "gap_w8": 27.52744534613239,
+   "gap_atcs21": 27.52744534613239,
+   "gap_best_rule": 27.52744534613239,
+   "cmax_best_rule_vs_pub": 4.985941893158388,
+   "cmax_w8_vs_pub": 4.985941893158388
+  },
+  "C-x16": {
+   "pub_T_days": 56131.916666666664,
+   "pub_Cmax_days": 451.2083333333333,
+   "pub_runs": 120,
+   "gap_tournament": 4.973551885959117,
+   "gap_w8": 4.973551885959117,
+   "gap_atcs21": 4.973551885959117,
+   "gap_best_rule": 4.973551885959117,
+   "cmax_best_rule_vs_pub": 1.0434943208052452,
+   "cmax_w8_vs_pub": 1.0434943208052452
+  },
+  "C-assigned": {
+   "pub_T_days": 149.125,
+   "pub_Cmax_days": 58.958333333333336,
+   "pub_runs": 120,
+   "gap_tournament": 0.0,
+   "gap_w8": 0.0,
+   "gap_atcs21": 0.0,
+   "gap_best_rule": 0.0,
+   "cmax_best_rule_vs_pub": 0.0,
+   "cmax_w8_vs_pub": 0.0
+  },
+  "C-assigned-x2": {
+   "pub_T_days": 300.375,
+   "pub_Cmax_days": 114.66666666666667,
+   "pub_runs": 120,
+   "gap_tournament": 0.0,
+   "gap_w8": 0.0,
+   "gap_atcs21": 0.0,
+   "gap_best_rule": 0.0,
+   "cmax_best_rule_vs_pub": 0.0,
+   "cmax_w8_vs_pub": 0.0
+  },
+  "C-assigned-x4": {
+   "pub_T_days": 1112.0833333333333,
+   "pub_Cmax_days": 226.83333333333334,
+   "pub_runs": 120,
+   "gap_tournament": 160.9704008992132,
+   "gap_w8": 1.0228550018733609,
+   "gap_atcs21": 1.0228550018733609,
+   "gap_best_rule": 1.0228550018733609,
+   "cmax_best_rule_vs_pub": 2.0940484937545922,
+   "cmax_w8_vs_pub": 2.0940484937545922
+  },
+  "C-assigned-x8": {
+   "pub_T_days": 18519.625,
+   "pub_Cmax_days": 449.4166666666667,
+   "pub_runs": 120,
+   "gap_tournament": 53.60192228514346,
+   "gap_w8": 1.2106526635033557,
+   "gap_atcs21": 1.2106526635033557,
+   "gap_best_rule": 1.2106526635033557,
+   "cmax_best_rule_vs_pub": 2.2251066196921934,
+   "cmax_w8_vs_pub": 2.2251066196921934
+  },
+  "C-assigned-x16": {
+   "pub_T_days": 136566.20833333334,
+   "pub_Cmax_days": 896.3333333333334,
+   "pub_runs": 120,
+   "gap_tournament": 43.7625339845844,
+   "gap_w8": 2.574331314878101,
+   "gap_atcs21": 6.604092215344877,
+   "gap_best_rule": 2.574331314878101,
+   "cmax_best_rule_vs_pub": 2.231312755671253,
+   "cmax_w8_vs_pub": 2.231312755671253
+  }
+ }
+}
