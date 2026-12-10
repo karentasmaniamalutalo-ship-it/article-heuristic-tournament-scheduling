@@ -23,6 +23,7 @@ This folder reproduces every number in Sections VI–VII of the article, includi
 | `moser.py`, `run_moser.py`, `time_moser.py`, `analyze_moser.py`, `compare_published.py` | Reader, runs, summary and comparison with the published best solutions for the real-life instances of Moser et al. (Table 12) |
 | `improve.py` | ATCS with k1, k2 set from instance statistics (Lee and Pinedo, 1997), the 3 x 3 ATCS grid, and the iterated-greedy improvement phase seeded by the tournament |
 | `review_experiments.py` | Runs the additional experiments: stronger baselines and urgent-first switched off (static), the improvement phase (static and small instances), repair times on a grid, match-up rescheduling and eight urgent orders (disruptions), and adaptive ATCS on the real-life instances |
+| `cpsat.py`, `analyze_cpsat.py` | CP-SAT model of the small-instance problem (needs `ortools`): it re-proves the exhaustive optima of the 120 small instances and gives best solutions and lower bounds for 64 instances with 20 or 30 orders, compared with the heuristics in `analyze_cpsat.py` |
 | `analyze_review.py`, `dyn_review_summary.py`, `review_tables.py` | Effect sizes, the single best rule chosen three ways, larger portfolios, fixed-reference and lexicographic scores with rank reversals, the improvement phase against selection, displaced services against lines working on the week's last day, the disruption summary, and the rows of Tables 5 and 6 |
 | `results/` | Raw and summarised results from the runs reported in the article |
 
@@ -49,13 +50,28 @@ Run times depend on the machine; every other result is deterministic.
 ```
 python review_experiments.py static    # results/review_static.json   (about 1.5 minutes on 2 cores)
 python review_experiments.py exact     # results/review_exact.json    (about 1 minute)
+python review_experiments.py medium    # results/review_medium.json   (64 instances with 20 or 30 orders)
 python review_experiments.py improve   # results/review_improve.json  (about 5 minutes)
 python review_experiments.py dynamic   # results/review_dynamic.json
-python review_experiments.py moser     # results/review_moser.json    (needs the real-life instances; about 2.5 minutes)
+python review_experiments.py moser path/to/real-life   # results/review_moser.json (about 2.5 minutes)
 python analyze_review.py               # results/review_summary.json
 python dyn_review_summary.py           # results/review_dynamic_summary.json
 python review_tables.py                # prints the rows of Table 5
 ```
+
+### CP-SAT bounds
+
+Needs `pip install ortools` (the runs in the article used OR-Tools 9.15 on a 2-core Google Colab machine).
+
+```
+python cpsat.py small 60 8         # results/cpsat_small.json: the 120 small instances, 60 s and 8 workers each
+python cpsat.py retry 600 8        # optional, not used in the article: the small instances not proved optimal, with 600 s
+python cpsat.py medium 60 8        # results/cpsat_medium.json: 64 instances with 20 or 30 orders
+python review_experiments.py medium   # results/review_medium.json: the heuristics on the same 64 instances
+python analyze_cpsat.py            # results/cpsat_summary.json
+```
+
+CP-SAT searches with several threads, so its bounds and times can differ slightly between runs and machines; every schedule it returns is re-timed and checked.
 
 These methods are research additions built on `engine.py`; they are not part of the deployed system. The improvement phase sequences orders freely (urgent orders are not forced to the front), as the formal model and the exact optimum do, and its final schedule is laid out again by the engine, so its criteria are computed exactly as for the tournament. The fixed-reference score divides each criterion by a reference computed from the instance before scheduling (see the article, Section VI-D); because each candidate's score then depends only on its own schedule, removing a rule cannot change the order of the others, which `analyze_review.py` confirms by leave-one-rule-out.
 
@@ -90,4 +106,5 @@ python make_tables.py                      # also writes results/tables/moser.te
 
 ## Changes
 
+- **v1.0.2 (December 2026):** adds the CP-SAT runs (`cpsat.py`, `analyze_cpsat.py`, the `medium` experiment in `review_experiments.py`, and `results/cpsat_small.json`, `cpsat_medium.json`, `cpsat_summary.json` and `review_medium.json`), and lets `review_experiments.py moser` take the folder of the real-life instances as an argument. No earlier result changed.
 - **v1.0.1 (December 2026):** the adaptive ATCS in `improve.py` now applies Lee and Pinedo's two corrections to k1 (subtract 0.5 if the due-date tightness estimate is below 0.5, and 0.5 more if the setup severity is below 0.5 with more than five orders per line), which v1.0.0 left out. Its results were recomputed: `results/review_static.json`, `review_exact.json`, `review_moser.json` and `review_summary.json`. No other result changed.

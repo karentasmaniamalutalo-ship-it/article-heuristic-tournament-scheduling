@@ -2,3 +2,4 @@ numpy
 scipy
 matplotlib
 openpyxl
+ortools  # only for cpsat.py

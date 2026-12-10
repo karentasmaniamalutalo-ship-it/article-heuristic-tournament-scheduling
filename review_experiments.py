@@ -1,9 +1,10 @@
-"""Experiments added in response to review. Usage: python review_experiments.py [static|exact|improve|dynamic|moser|all]
+"""Experiments added in response to review. Usage: python review_experiments.py [static|exact|medium|improve|dynamic|moser|all]
 
 static   -- every static instance (test and tuning): the seven rules again (with the number of lines still
             working on the last day of the week), the seven rules without urgent-first precedence, ATCS with
             k1, k2 set from instance statistics (Lee and Pinedo, 1997), and a 3 x 3 grid of ATCS settings.
 exact    -- the 120 small instances: the same extra rules and the improvement phase, against the optimum.
+medium   -- the 64 instances with 20 or 30 orders of cpsat.py: the same methods, to compare with CP-SAT.
 improve  -- the 1080 test instances: the improvement phase seeded by the tournament's schedule.
 dynamic  -- the 40 disruption scenarios: repair times on a grid (break-even of waiting vs. rebuilding),
             match-up rescheduling, and four urgent orders at once.
@@ -87,6 +88,33 @@ def _exact_one(args):
     return dict(m=m, n=n, tau=tau, R=R, severity=sev, seed=seed, optimum=optimum(inst), winner=win.rule,
                 winner_wt=win.metrics["weighted_tardiness"], rules={r.rule: r.metrics["weighted_tardiness"] for r in res},
                 extra=extra, ig_wt=ig.metrics["weighted_tardiness"], ig_seconds=dt, lp=(k1, k2))
+
+
+def _medium_one(args):
+    m, n, tau, R, sev, seed = args
+    inst = generate(m, 0, tau, R, sev, "full", seed, service=None, n=n)
+    win, res = tournament(inst)
+    name, rule, (k1, k2, _) = adaptive_atcs(inst)
+    extra = {"ATCS (Lee-Pinedo)": build(inst, name, rule).metrics["weighted_tardiness"]}
+    for gname, grule in atcs_grid():
+        extra[gname] = build(inst, gname, grule).metrics["weighted_tardiness"]
+    t = time.perf_counter()
+    seqs, key, start = iterated_greedy(inst, win.placed, iterations=300, seed=seed)
+    ig = lay_out(inst, seqs)
+    dt = time.perf_counter() - t
+    assert round(key[0]) == ig.metrics["weighted_tardiness"]
+    return dict(m=m, n=n, tau=tau, R=R, severity=sev, seed=seed, winner=win.rule,
+                winner_wt=win.metrics["weighted_tardiness"], rules={r.rule: r.metrics["weighted_tardiness"] for r in res},
+                extra=extra, ig_wt=ig.metrics["weighted_tardiness"], ig_seconds=dt, lp=(k1, k2))
+
+
+def medium():
+    """The 64 instances with 20 or 30 orders of cpsat.py: the same methods as exact(), without an optimum."""
+    from cpsat import medium_set
+    with Pool(2) as pool:
+        rows = pool.map(_medium_one, medium_set(), chunksize=1)
+    json.dump(rows, open(os.path.join(OUT, "review_medium.json"), "w"))
+    print("medium:", len(rows))
 
 
 def exact():
@@ -286,7 +314,7 @@ def _moser_one(path):
     return out
 
 
-def moser(folder="/home/claude/data_moser/real-life"):
+def moser(folder="real-life"):
     import glob
     files = sorted(glob.glob(os.path.join(folder, "*.inst")), key=os.path.getsize, reverse=True)
     with Pool(2) as pool:
@@ -297,8 +325,11 @@ def moser(folder="/home/claude/data_moser/real-life"):
 
 if __name__ == "__main__":
     what = sys.argv[1] if len(sys.argv) > 1 else "all"
-    for name, fn in [("static", static), ("exact", exact), ("improve", improve), ("dynamic", dynamic), ("moser", moser)]:
+    for name, fn in [("static", static), ("exact", exact), ("medium", medium), ("improve", improve), ("dynamic", dynamic), ("moser", moser)]:
         if what in (name, "all"):
             t = time.time()
-            fn()
+            if name == "moser" and len(sys.argv) > 2:
+                fn(sys.argv[2])                  # folder with the real-life .inst files
+            else:
+                fn()
             print(f"  {name} took {time.time() - t:.0f} s", flush=True)
