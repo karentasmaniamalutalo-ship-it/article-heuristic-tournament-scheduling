@@ -24,6 +24,8 @@ This folder reproduces every number in Sections VI–VII of the article, includi
 | `improve.py` | ATCS with k1, k2 set from instance statistics (Lee and Pinedo, 1997), the 3 x 3 ATCS grid, and the iterated-greedy improvement phase seeded by the tournament |
 | `review_experiments.py` | Runs the additional experiments: stronger baselines and urgent-first switched off (static), the improvement phase (static and small instances), repair times on a grid, match-up rescheduling and eight urgent orders (disruptions), and adaptive ATCS on the real-life instances |
 | `cpsat.py`, `analyze_cpsat.py` | CP-SAT model of the small-instance problem (needs `ortools`): it re-proves the exhaustive optima of the 120 small instances and gives best solutions and lower bounds for 64 instances with 20 or 30 orders, compared with the heuristics in `analyze_cpsat.py` |
+| `cicirello.py`, `ipsdsdd.py`, `benchmarks.py`, `analyze_bench.py` | Readers, runs and summary for two public benchmarks of the problem's NP-hard core: Cicirello's 120 single-machine instances, against their optima, and the 4320 IP-SDS-DD instances without external jobs (identical parallel machines) |
+| `benchmarks/cicirello_optimal.txt` | Optimal values of Cicirello's instances (Tanaka and Araki, 2013) |
 | `analyze_review.py`, `dyn_review_summary.py`, `review_tables.py` | Effect sizes, the single best rule chosen three ways, larger portfolios, fixed-reference and lexicographic scores with rank reversals, the improvement phase against selection, displaced services against lines working on the week's last day, the disruption summary, and the rows of Tables 5 and 6 |
 | `results/` | Raw and summarised results from the runs reported in the article |
 
@@ -102,9 +104,26 @@ python make_tables.py                      # also writes results/tables/moser.te
 
 `real-life.xlsx` comes from the authors' results record, https://doi.org/10.5281/zenodo.4284100; its sheet `Tardiness - Makespan` lists every simulated-annealing run, and the comparison takes the best run per instance.
 
+### NP-hard special cases
+
+Two further sets drop eligibility, maintenance and the calendar, leaving the problem's NP-hard core.
+
+- **Cicirello (2003)**, 1|s_ij|sum w_j T_j: 120 instances of 60 jobs, MIT license. Get them with `git clone https://github.com/cicirello/scheduling-benchmarks` (folder `wtsds`). The optimal values in `benchmarks/cicirello_optimal.txt` were copied from the "CicirelloSolution" sheet on Shunji Tanaka's web page (Tanaka and Araki, Computers & Operations Research 40(1):344-352, 2013, doi:10.1016/j.cor.2012.07.004), after checking that each listed optimal sequence gives its value on the instance file.
+- **IP-SDS-DD (Gahm, 2025)**, identical parallel machines with sequence-dependent setups and due dates, CC BY 4.0, https://doi.org/10.17632/h5489y3tgv.1. Download the archive, unzip it and the 27 subset archives whose names contain `EXT00` (no external jobs: P|s_ij|sum w_j T_j, 4320 instances) into one folder. No solutions are published, so gaps are to the best value any method found.
+
+```
+python benchmarks.py cicirello path/to/scheduling-benchmarks/wtsds         # results/bench_cicirello.json
+python benchmarks.py cicirello path/to/scheduling-benchmarks/wtsds 3000    # longer improvement phase, results/bench_cicirello_3000.json
+python benchmarks.py ipsdsdd path/to/EXT00-folder                          # results/bench_ipsdsdd.json
+python analyze_bench.py                                                    # results/bench_summary.json
+```
+
+In both readers each job is its own product, product 0 is a machine's state before its first job (so the first job pays its initial setup), times are read as minutes, due times are compared directly (the due-date rules compare due times instead of days), and the weights are kept. Every schedule's weighted tardiness is recomputed straight from the instance file. The instance files are not included here.
+
 `moser.py` reads the instance files. Times stay in seconds; each material becomes a product; the per-machine setup matrices (index 0 is the dummy job: initial setups and clearing times) become `Instance.setup_by_line`; machines with a processing time of -1 are not eligible; orders without a due date are never late; every order has weight 1. The instance files are not included here: download them from Zenodo.
 
 ## Changes
 
+- **v1.0.3 (December 2026):** adds the two public benchmarks of the problem's NP-hard core (`cicirello.py`, `ipsdsdd.py`, `benchmarks.py`, `analyze_bench.py`, `benchmarks/cicirello_optimal.txt`, and `results/bench_*.json`). No earlier result changed.
 - **v1.0.2 (December 2026):** adds the CP-SAT runs (`cpsat.py`, `analyze_cpsat.py`, the `medium` experiment in `review_experiments.py`, and `results/cpsat_small.json`, `cpsat_medium.json`, `cpsat_summary.json` and `review_medium.json`), and lets `review_experiments.py moser` take the folder of the real-life instances as an argument. No earlier result changed.
 - **v1.0.1 (December 2026):** the adaptive ATCS in `improve.py` now applies Lee and Pinedo's two corrections to k1 (subtract 0.5 if the due-date tightness estimate is below 0.5, and 0.5 more if the setup severity is below 0.5 with more than five orders per line), which v1.0.0 left out. Its results were recomputed: `results/review_static.json`, `review_exact.json`, `review_moser.json` and `review_summary.json`. No other result changed.
