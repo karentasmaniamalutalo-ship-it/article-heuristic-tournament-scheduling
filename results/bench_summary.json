@@ -1,0 +1,1122 @@
+{
+ "cicirello": {
+  "loose (1-40)": {
+   "n": 40,
+   "n_pos": 18,
+   "ig_seconds_max": 1.2030097370000021,
+   "ig_seconds_median": 0.624367398000004,
+   "Tournament": {
+    "median_gap": 2089.203348402587,
+    "mean_gap": 4332.978809515016,
+    "reached": 0,
+    "zero_reached": 0
+   },
+   "Tournament (w1=8)": {
+    "median_gap": 954.797935962524,
+    "mean_gap": 1603.3503701330312,
+    "reached": 1,
+    "zero_reached": 1
+   },
+   "Best of 7": {
+    "median_gap": 836.6997509770927,
+    "mean_gap": 1251.6586502674277,
+    "reached": 1,
+    "zero_reached": 1
+   },
+   "ATCS (Lee-Pinedo)": {
+    "median_gap": 275.1173615324608,
+    "mean_gap": 432.2598948768091,
+    "reached": 3,
+    "zero_reached": 3
+   },
+   "Best of 16": {
+    "median_gap": 257.1317500216694,
+    "mean_gap": 387.9023617698366,
+    "reached": 3,
+    "zero_reached": 3
+   },
+   "Improved": {
+    "median_gap": 106.42930327868852,
+    "mean_gap": 126.74936566084013,
+    "reached": 16,
+    "zero_reached": 16
+   },
+   "Improved (3000 iterations)": {
+    "median_gap": 59.49082333284019,
+    "mean_gap": 76.7595537906359,
+    "reached": 17,
+    "zero_reached": 17
+   },
+   "winners": {
+    "ATCS (k1=2, k2=1)": 5,
+    "Minimum changeover": 35
+   }
+  },
+  "medium (41-80)": {
+   "n": 40,
+   "n_pos": 40,
+   "ig_seconds_max": 1.3496552819999863,
+   "ig_seconds_median": 0.7177552160000005,
+   "Tournament": {
+    "median_gap": 148.21003966922154,
+    "mean_gap": 295.7629471993587,
+    "reached": 0,
+    "zero_reached": 0
+   },
+   "Tournament (w1=8)": {
+    "median_gap": 83.95216817893368,
+    "mean_gap": 122.03463044286516,
+    "reached": 0,
+    "zero_reached": 0
+   },
+   "Best of 7": {
+    "median_gap": 83.95216817893368,
+    "mean_gap": 122.03463044286516,
+    "reached": 0,
+    "zero_reached": 0
+   },
+   "ATCS (Lee-Pinedo)": {
+    "median_gap": 37.39935109148072,
+    "mean_gap": 56.32434395109199,
+    "reached": 0,
+    "zero_reached": 0
+   },
+   "Best of 16": {
+    "median_gap": 35.96125777615946,
+    "mean_gap": 51.75234457649698,
+    "reached": 0,
+    "zero_reached": 0
+   },
+   "Improved": {
+    "median_gap": 17.085498252527998,
+    "mean_gap": 24.697238227307484,
+    "reached": 0,
+    "zero_reached": 0
+   },
+   "Improved (3000 iterations)": {
+    "median_gap": 9.728842685234827,
+    "mean_gap": 14.55243920419449,
+    "reached": 0,
+    "zero_reached": 0
+   },
+   "winners": {
+    "ATCS (k1=2, k2=1)": 20,
+    "Minimum changeover": 20
+   }
+  },
+  "tight (81-120)": {
+   "n": 40,
+   "n_pos": 40,
+   "ig_seconds_max": 1.2086432410000043,
+   "ig_seconds_median": 0.8535756160000147,
+   "Tournament": {
+    "median_gap": 6.71663946719721,
+    "mean_gap": 10.968537738390717,
+    "reached": 0,
+    "zero_reached": 0
+   },
+   "Tournament (w1=8)": {
+    "median_gap": 6.71663946719721,
+    "mean_gap": 7.820894871620277,
+    "reached": 0,
+    "zero_reached": 0
+   },
+   "Best of 7": {
+    "median_gap": 6.71663946719721,
+    "mean_gap": 7.820894871620277,
+    "reached": 0,
+    "zero_reached": 0
+   },
+   "ATCS (Lee-Pinedo)": {
+    "median_gap": 5.218749168355101,
+    "mean_gap": 5.541070515591481,
+    "reached": 0,
+    "zero_reached": 0
+   },
+   "Best of 16": {
+    "median_gap": 3.9021887885988553,
+    "mean_gap": 4.676565752007347,
+    "reached": 0,
+    "zero_reached": 0
+   },
+   "Improved": {
+    "median_gap": 3.4287831258180743,
+    "mean_gap": 4.243213629588066,
+    "reached": 0,
+    "zero_reached": 0
+   },
+   "Improved (3000 iterations)": {
+    "median_gap": 2.188141329449147,
+    "mean_gap": 3.052365106743851,
+    "reached": 0,
+    "zero_reached": 0
+   },
+   "winners": {
+    "ATCS (k1=2, k2=1)": 39,
+    "Minimum changeover": 1
+   }
+  },
+  "all": {
+   "n": 120,
+   "n_pos": 98,
+   "ig_seconds_max": 1.3496552819999863,
+   "ig_seconds_median": 0.7263309909999975,
+   "Tournament": {
+    "median_gap": 59.97955761959571,
+    "mean_gap": 921.0497751916354,
+    "reached": 0,
+    "zero_reached": 0
+   },
+   "Tournament (w1=8)": {
+    "median_gap": 55.21945899525412,
+    "mean_gap": 347.4951803568773,
+    "reached": 1,
+    "zero_reached": 1
+   },
+   "Best of 7": {
+    "median_gap": 55.21945899525412,
+    "mean_gap": 282.8987420142155,
+    "reached": 1,
+    "zero_reached": 1
+   },
+   "ATCS (Lee-Pinedo)": {
+    "median_gap": 28.452570102160603,
+    "mean_gap": 104.64586414744798,
+    "reached": 3,
+    "zero_reached": 3
+   },
+   "Best of 16": {
+    "median_gap": 21.338034448678847,
+    "mean_gap": 94.2795808673187,
+    "reached": 3,
+    "zero_reached": 3
+   },
+   "Improved": {
+    "median_gap": 9.235613256467706,
+    "mean_gap": 35.09292506296882,
+    "reached": 16,
+    "zero_reached": 16
+   },
+   "Improved (3000 iterations)": {
+    "median_gap": 5.967819500856397,
+    "mean_gap": 21.28432796601,
+    "reached": 17,
+    "zero_reached": 17
+   },
+   "winners": {
+    "ATCS (k1=2, k2=1)": 64,
+    "Minimum changeover": 56
+   },
+   "ig3000_seconds_max": 8.729741167000157,
+   "ig3000_seconds_median": 6.641664430500043
+  }
+ },
+ "ipsdsdd_by_size": {
+  "n=20,m=2": {
+   "n": 480,
+   "n_pos": 375,
+   "ig_seconds_max": 0.04162942400000702,
+   "ig_seconds_median": 0.021632881000002158,
+   "Tournament": {
+    "median_gap": 7.495642068564788,
+    "mean_gap": 70.02930939545307,
+    "reached": 67,
+    "zero_reached": 61
+   },
+   "Tournament (w1=8)": {
+    "median_gap": 6.985294117647059,
+    "mean_gap": 64.40532475739853,
+    "reached": 74,
+    "zero_reached": 68
+   },
+   "Best of 7": {
+    "median_gap": 6.234839712979318,
+    "mean_gap": 45.443103752613155,
+    "reached": 101,
+    "zero_reached": 90
+   },
+   "ATCS (Lee-Pinedo)": {
+    "median_gap": 11.251147818891837,
+    "mean_gap": 210.01979701797117,
+    "reached": 55,
+    "zero_reached": 55
+   },
+   "Best of 16": {
+    "median_gap": 4.358552631578948,
+    "mean_gap": 34.56984216789044,
+    "reached": 113,
+    "zero_reached": 91
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "mean_gap": 0.8122498617206172,
+    "reached": 463,
+    "zero_reached": 104
+   },
+   "winners": {
+    "ATCS (k1=1, k2=2)": 94,
+    "ATCS (k1=2, k2=1)": 352,
+    "Balanced": 8,
+    "EDD": 11,
+    "Minimum changeover": 1,
+    "Priority, then due date": 8,
+    "SPT": 6
+   }
+  },
+  "n=20,m=4": {
+   "n": 480,
+   "n_pos": 288,
+   "ig_seconds_max": 0.039439949000012575,
+   "ig_seconds_median": 0.01820144549999725,
+   "Tournament": {
+    "median_gap": 6.77879548430261,
+    "mean_gap": 87.48739979837981,
+    "reached": 86,
+    "zero_reached": 74
+   },
+   "Tournament (w1=8)": {
+    "median_gap": 5.286803349220217,
+    "mean_gap": 55.765860358849835,
+    "reached": 100,
+    "zero_reached": 86
+   },
+   "Best of 7": {
+    "median_gap": 4.5259655548301,
+    "mean_gap": 28.981511428468885,
+    "reached": 161,
+    "zero_reached": 141
+   },
+   "ATCS (Lee-Pinedo)": {
+    "median_gap": 7.740732774039174,
+    "mean_gap": 54.48692442574414,
+    "reached": 116,
+    "zero_reached": 96
+   },
+   "Best of 16": {
+    "median_gap": 2.761057672135872,
+    "mean_gap": 21.185799647131102,
+    "reached": 203,
+    "zero_reached": 153
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "mean_gap": 1.8557751595213416,
+    "reached": 451,
+    "zero_reached": 192
+   },
+   "winners": {
+    "ATCS (k1=1, k2=2)": 85,
+    "ATCS (k1=2, k2=1)": 343,
+    "Balanced": 5,
+    "EDD": 22,
+    "Minimum changeover": 6,
+    "Priority, then due date": 16,
+    "SPT": 3
+   }
+  },
+  "n=40,m=2": {
+   "n": 480,
+   "n_pos": 370,
+   "ig_seconds_max": 0.24957603500001824,
+   "ig_seconds_median": 0.11888522599998907,
+   "Tournament": {
+    "median_gap": 7.86679670268334,
+    "mean_gap": 56.93276910076767,
+    "reached": 89,
+    "zero_reached": 89
+   },
+   "Tournament (w1=8)": {
+    "median_gap": 7.716592217092048,
+    "mean_gap": 52.84223018420274,
+    "reached": 92,
+    "zero_reached": 92
+   },
+   "Best of 7": {
+    "median_gap": 7.406839251660298,
+    "mean_gap": 46.78592767775694,
+    "reached": 108,
+    "zero_reached": 107
+   },
+   "ATCS (Lee-Pinedo)": {
+    "median_gap": 11.952699804292715,
+    "mean_gap": 186.30852372610548,
+    "reached": 56,
+    "zero_reached": 56
+   },
+   "Best of 16": {
+    "median_gap": 5.708389789175602,
+    "mean_gap": 38.07245729800826,
+    "reached": 114,
+    "zero_reached": 108
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "mean_gap": 0.012315991425629842,
+    "reached": 474,
+    "zero_reached": 110
+   },
+   "winners": {
+    "ATCS (k1=1, k2=2)": 71,
+    "ATCS (k1=2, k2=1)": 390,
+    "Balanced": 2,
+    "EDD": 8,
+    "Minimum changeover": 6,
+    "Priority, then due date": 2,
+    "SPT": 1
+   }
+  },
+  "n=40,m=4": {
+   "n": 480,
+   "n_pos": 313,
+   "ig_seconds_max": 0.15261479100001907,
+   "ig_seconds_median": 0.0813681724999924,
+   "Tournament": {
+    "median_gap": 6.681059785799079,
+    "mean_gap": 536.2241814068109,
+    "reached": 70,
+    "zero_reached": 70
+   },
+   "Tournament (w1=8)": {
+    "median_gap": 5.851932498639085,
+    "mean_gap": 512.4151532771297,
+    "reached": 77,
+    "zero_reached": 76
+   },
+   "Best of 7": {
+    "median_gap": 5.436541061231726,
+    "mean_gap": 246.17943533899768,
+    "reached": 112,
+    "zero_reached": 111
+   },
+   "ATCS (Lee-Pinedo)": {
+    "median_gap": 9.8981077147016,
+    "mean_gap": 570.1783332883374,
+    "reached": 74,
+    "zero_reached": 72
+   },
+   "Best of 16": {
+    "median_gap": 3.821493920434423,
+    "mean_gap": 195.3671796409688,
+    "reached": 136,
+    "zero_reached": 118
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "mean_gap": 0.7431614275465217,
+    "reached": 461,
+    "zero_reached": 166
+   },
+   "winners": {
+    "ATCS (k1=1, k2=2)": 43,
+    "ATCS (k1=2, k2=1)": 419,
+    "Balanced": 5,
+    "EDD": 4,
+    "Minimum changeover": 8,
+    "Priority, then due date": 1
+   }
+  },
+  "n=40,m=8": {
+   "n": 480,
+   "n_pos": 254,
+   "ig_seconds_max": 0.12540126099997906,
+   "ig_seconds_median": 0.06068468899999857,
+   "Tournament": {
+    "median_gap": 7.682645167915626,
+    "mean_gap": 52.01842704255585,
+    "reached": 94,
+    "zero_reached": 88
+   },
+   "Tournament (w1=8)": {
+    "median_gap": 4.907037139644772,
+    "mean_gap": 26.057363343469863,
+    "reached": 115,
+    "zero_reached": 107
+   },
+   "Best of 7": {
+    "median_gap": 4.3771513955264165,
+    "mean_gap": 9.471693762406499,
+    "reached": 216,
+    "zero_reached": 199
+   },
+   "ATCS (Lee-Pinedo)": {
+    "median_gap": 8.028676792907202,
+    "mean_gap": 14.502440049825617,
+    "reached": 141,
+    "zero_reached": 133
+   },
+   "Best of 16": {
+    "median_gap": 3.0035867634694053,
+    "mean_gap": 7.033698285193514,
+    "reached": 236,
+    "zero_reached": 206
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "mean_gap": 0.20889927970831218,
+    "reached": 461,
+    "zero_reached": 224
+   },
+   "winners": {
+    "ATCS (k1=1, k2=2)": 53,
+    "ATCS (k1=2, k2=1)": 382,
+    "Balanced": 12,
+    "EDD": 3,
+    "Minimum changeover": 30
+   }
+  },
+  "n=80,m=16": {
+   "n": 480,
+   "n_pos": 262,
+   "ig_seconds_max": 0.5040180299999975,
+   "ig_seconds_median": 0.22926561599999218,
+   "Tournament": {
+    "median_gap": 6.157509453592048,
+    "mean_gap": 81.50628444427649,
+    "reached": 94,
+    "zero_reached": 79
+   },
+   "Tournament (w1=8)": {
+    "median_gap": 2.623663008117221,
+    "mean_gap": 36.610577084593864,
+    "reached": 115,
+    "zero_reached": 85
+   },
+   "Best of 7": {
+    "median_gap": 1.6953498556759157,
+    "mean_gap": 5.348325770737768,
+    "reached": 260,
+    "zero_reached": 210
+   },
+   "ATCS (Lee-Pinedo)": {
+    "median_gap": 6.801526433203026,
+    "mean_gap": 13.159203691075101,
+    "reached": 160,
+    "zero_reached": 139
+   },
+   "Best of 16": {
+    "median_gap": 1.0304592660056016,
+    "mean_gap": 4.634996193253867,
+    "reached": 305,
+    "zero_reached": 212
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "mean_gap": 1.5638748863572296,
+    "reached": 414,
+    "zero_reached": 216
+   },
+   "winners": {
+    "ATCS (k1=1, k2=2)": 47,
+    "ATCS (k1=2, k2=1)": 357,
+    "Balanced": 21,
+    "Minimum changeover": 55
+   }
+  },
+  "n=80,m=2": {
+   "n": 480,
+   "n_pos": 361,
+   "ig_seconds_max": 1.6881060040000193,
+   "ig_seconds_median": 0.8256301759999758,
+   "Tournament": {
+    "median_gap": 8.568073314935344,
+    "mean_gap": 34.22572322191885,
+    "reached": 100,
+    "zero_reached": 100
+   },
+   "Tournament (w1=8)": {
+    "median_gap": 8.568073314935344,
+    "mean_gap": 32.03544181351447,
+    "reached": 106,
+    "zero_reached": 106
+   },
+   "Best of 7": {
+    "median_gap": 8.568073314935344,
+    "mean_gap": 31.68448159972166,
+    "reached": 119,
+    "zero_reached": 119
+   },
+   "ATCS (Lee-Pinedo)": {
+    "median_gap": 8.778403071691756,
+    "mean_gap": 117.58429690615367,
+    "reached": 80,
+    "zero_reached": 80
+   },
+   "Best of 16": {
+    "median_gap": 4.762724407015181,
+    "mean_gap": 21.131012696752634,
+    "reached": 122,
+    "zero_reached": 119
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "mean_gap": 0.0006140948430444356,
+    "reached": 477,
+    "zero_reached": 119
+   },
+   "winners": {
+    "ATCS (k1=1, k2=2)": 42,
+    "ATCS (k1=2, k2=1)": 422,
+    "Balanced": 5,
+    "EDD": 4,
+    "Minimum changeover": 6,
+    "Priority, then due date": 1
+   }
+  },
+  "n=80,m=4": {
+   "n": 480,
+   "n_pos": 357,
+   "ig_seconds_max": 1.0203238179999516,
+   "ig_seconds_median": 0.49731949749997284,
+   "Tournament": {
+    "median_gap": 5.256174161710462,
+    "mean_gap": 55.26577527324867,
+    "reached": 87,
+    "zero_reached": 86
+   },
+   "Tournament (w1=8)": {
+    "median_gap": 5.063042560117073,
+    "mean_gap": 55.2556025663668,
+    "reached": 94,
+    "zero_reached": 93
+   },
+   "Best of 7": {
+    "median_gap": 4.992511233150275,
+    "mean_gap": 45.019077327990644,
+    "reached": 121,
+    "zero_reached": 118
+   },
+   "ATCS (Lee-Pinedo)": {
+    "median_gap": 8.779796622401399,
+    "mean_gap": 301.33621785806264,
+    "reached": 75,
+    "zero_reached": 75
+   },
+   "Best of 16": {
+    "median_gap": 3.74549134811001,
+    "mean_gap": 35.114017976157335,
+    "reached": 133,
+    "zero_reached": 118
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "mean_gap": 0.026025650691005778,
+    "reached": 466,
+    "zero_reached": 123
+   },
+   "winners": {
+    "ATCS (k1=1, k2=2)": 14,
+    "ATCS (k1=2, k2=1)": 452,
+    "Balanced": 3,
+    "EDD": 2,
+    "Minimum changeover": 9
+   }
+  },
+  "n=80,m=8": {
+   "n": 480,
+   "n_pos": 297,
+   "ig_seconds_max": 0.6883581060000097,
+   "ig_seconds_median": 0.314657101000023,
+   "Tournament": {
+    "median_gap": 4.521315700706631,
+    "mean_gap": 321.0861660729419,
+    "reached": 75,
+    "zero_reached": 71
+   },
+   "Tournament (w1=8)": {
+    "median_gap": 3.5892323030907276,
+    "mean_gap": 319.9831035603539,
+    "reached": 89,
+    "zero_reached": 78
+   },
+   "Best of 7": {
+    "median_gap": 3.241898345662341,
+    "mean_gap": 116.90895744664952,
+    "reached": 148,
+    "zero_reached": 133
+   },
+   "ATCS (Lee-Pinedo)": {
+    "median_gap": 8.806718547095233,
+    "mean_gap": 605.98859758339,
+    "reached": 92,
+    "zero_reached": 92
+   },
+   "Best of 16": {
+    "median_gap": 2.442221929618668,
+    "mean_gap": 95.83638818838912,
+    "reached": 180,
+    "zero_reached": 139
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "mean_gap": 0.2519972358514208,
+    "reached": 442,
+    "zero_reached": 182
+   },
+   "winners": {
+    "ATCS (k1=1, k2=2)": 23,
+    "ATCS (k1=2, k2=1)": 436,
+    "Balanced": 7,
+    "EDD": 1,
+    "Minimum changeover": 13
+   }
+  },
+  "all": {
+   "n": 4320,
+   "n_pos": 2877,
+   "ig_seconds_max": 1.6881060040000193,
+   "ig_seconds_median": 0.12045603800000038,
+   "Tournament": {
+    "median_gap": 6.602843007562492,
+    "mean_gap": 139.85955567792143,
+    "reached": 762,
+    "zero_reached": 718
+   },
+   "Tournament (w1=8)": {
+    "median_gap": 5.557071104193077,
+    "mean_gap": 126.06419901458864,
+    "reached": 862,
+    "zero_reached": 791
+   },
+   "Best of 7": {
+    "median_gap": 4.962756168259098,
+    "mean_gap": 64.57828852740248,
+    "reached": 1346,
+    "zero_reached": 1228
+   },
+   "ATCS (Lee-Pinedo)": {
+    "median_gap": 9.0538947819565,
+    "mean_gap": 236.0043572452889,
+    "reached": 849,
+    "zero_reached": 798
+   },
+   "Best of 16": {
+    "median_gap": 3.4809794425034863,
+    "mean_gap": 50.72307028128539,
+    "reached": 1542,
+    "zero_reached": 1264
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "mean_gap": 0.5642596627011914,
+    "reached": 4109,
+    "zero_reached": 1436
+   },
+   "winners": {
+    "ATCS (k1=1, k2=2)": 472,
+    "ATCS (k1=2, k2=1)": 3553,
+    "Balanced": 68,
+    "EDD": 55,
+    "Minimum changeover": 134,
+    "Priority, then due date": 28,
+    "SPT": 10
+   }
+  }
+ },
+ "ipsdsdd_by_n": {
+  "n=20": {
+   "n": 960,
+   "n_pos": 663,
+   "ig_seconds_max": 0.04162942400000702,
+   "ig_seconds_median": 0.02110205249999808,
+   "Tournament": {
+    "median_gap": 7.281182758381342,
+    "mean_gap": 77.61291427636242,
+    "reached": 153,
+    "zero_reached": 135
+   },
+   "Tournament (w1=8)": {
+    "median_gap": 6.164534627260697,
+    "mean_gap": 60.65243524490679,
+    "reached": 174,
+    "zero_reached": 154
+   },
+   "Best of 7": {
+    "median_gap": 5.50053692876745,
+    "mean_gap": 38.292366815428316,
+    "reached": 262,
+    "zero_reached": 231
+   },
+   "ATCS (Lee-Pinedo)": {
+    "median_gap": 9.69676906779661,
+    "mean_gap": 142.45800620867797,
+    "reached": 171,
+    "zero_reached": 151
+   },
+   "Best of 16": {
+    "median_gap": 3.5659391331079004,
+    "mean_gap": 28.755959443940686,
+    "reached": 316,
+    "zero_reached": 244
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "mean_gap": 1.2655459186838278,
+    "reached": 914,
+    "zero_reached": 296
+   },
+   "winners": {
+    "ATCS (k1=1, k2=2)": 179,
+    "ATCS (k1=2, k2=1)": 695,
+    "Balanced": 13,
+    "EDD": 33,
+    "Minimum changeover": 7,
+    "Priority, then due date": 24,
+    "SPT": 9
+   }
+  },
+  "n=40": {
+   "n": 1440,
+   "n_pos": 937,
+   "ig_seconds_max": 0.24957603500001824,
+   "ig_seconds_median": 0.08501305299996886,
+   "Tournament": {
+    "median_gap": 7.315436241610739,
+    "mean_gap": 215.7054149588314,
+    "reached": 253,
+    "zero_reached": 247
+   },
+   "Tournament (w1=8)": {
+    "median_gap": 6.038008178975223,
+    "mean_gap": 199.09940067570753,
+    "reached": 284,
+    "zero_reached": 275
+   },
+   "Best of 7": {
+    "median_gap": 5.772258369939778,
+    "mean_gap": 103.2772323559526,
+    "reached": 436,
+    "zero_reached": 417
+   },
+   "ATCS (Lee-Pinedo)": {
+    "median_gap": 9.8981077147016,
+    "mean_gap": 267.9654128821391,
+    "reached": 271,
+    "zero_reached": 261
+   },
+   "Best of 16": {
+    "median_gap": 4.204461998586305,
+    "mean_gap": 82.20202325755116,
+    "reached": 486,
+    "zero_reached": 432
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "mean_gap": 0.30974051301542754,
+    "reached": 1396,
+    "zero_reached": 500
+   },
+   "winners": {
+    "ATCS (k1=1, k2=2)": 167,
+    "ATCS (k1=2, k2=1)": 1191,
+    "Balanced": 19,
+    "EDD": 15,
+    "Minimum changeover": 44,
+    "Priority, then due date": 3,
+    "SPT": 1
+   }
+  },
+  "n=80": {
+   "n": 1920,
+   "n_pos": 1277,
+   "ig_seconds_max": 1.6881060040000193,
+   "ig_seconds_median": 0.39434540999997125,
+   "Tournament": {
+    "median_gap": 5.9862170975813545,
+    "mean_gap": 116.52514150644218,
+    "reached": 356,
+    "zero_reached": 336
+   },
+   "Tournament (w1=8)": {
+    "median_gap": 4.731598633759142,
+    "mean_gap": 106.43539355086952,
+    "reached": 404,
+    "zero_reached": 362
+   },
+   "Best of 7": {
+    "median_gap": 4.264826913502474,
+    "mean_gap": 49.83017241752575,
+    "reached": 648,
+    "zero_reached": 580
+   },
+   "ATCS (Lee-Pinedo)": {
+    "median_gap": 8.126235851349664,
+    "mean_gap": 261.12081895675675,
+    "reached": 407,
+    "zero_reached": 386
+   },
+   "Best of 16": {
+    "median_gap": 3.048936715347169,
+    "mean_gap": 39.03036514925603,
+    "reached": 740,
+    "zero_reached": 588
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "mean_gap": 0.38691561848746614,
+    "reached": 1799,
+    "zero_reached": 640
+   },
+   "winners": {
+    "ATCS (k1=1, k2=2)": 126,
+    "ATCS (k1=2, k2=1)": 1667,
+    "Balanced": 36,
+    "EDD": 7,
+    "Minimum changeover": 83,
+    "Priority, then due date": 1
+   }
+  },
+  "all": {
+   "n": 4320,
+   "n_pos": 2877,
+   "ig_seconds_max": 1.6881060040000193,
+   "ig_seconds_median": 0.12045603800000038,
+   "Tournament": {
+    "median_gap": 6.602843007562492,
+    "mean_gap": 139.85955567792143,
+    "reached": 762,
+    "zero_reached": 718
+   },
+   "Tournament (w1=8)": {
+    "median_gap": 5.557071104193077,
+    "mean_gap": 126.06419901458864,
+    "reached": 862,
+    "zero_reached": 791
+   },
+   "Best of 7": {
+    "median_gap": 4.962756168259098,
+    "mean_gap": 64.57828852740248,
+    "reached": 1346,
+    "zero_reached": 1228
+   },
+   "ATCS (Lee-Pinedo)": {
+    "median_gap": 9.0538947819565,
+    "mean_gap": 236.0043572452889,
+    "reached": 849,
+    "zero_reached": 798
+   },
+   "Best of 16": {
+    "median_gap": 3.4809794425034863,
+    "mean_gap": 50.72307028128539,
+    "reached": 1542,
+    "zero_reached": 1264
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "mean_gap": 0.5642596627011914,
+    "reached": 4109,
+    "zero_reached": 1436
+   },
+   "winners": {
+    "ATCS (k1=1, k2=2)": 472,
+    "ATCS (k1=2, k2=1)": 3553,
+    "Balanced": 68,
+    "EDD": 55,
+    "Minimum changeover": 134,
+    "Priority, then due date": 28,
+    "SPT": 10
+   }
+  }
+ },
+ "ipsdsdd_by_weights": {
+  "WVH": {
+   "n": 1440,
+   "n_pos": 968,
+   "ig_seconds_max": 1.6578802880000012,
+   "ig_seconds_median": 0.1187545235000016,
+   "Tournament": {
+    "median_gap": 11.726126527604226,
+    "mean_gap": 275.4616434895886,
+    "reached": 115,
+    "zero_reached": 111
+   },
+   "Tournament (w1=8)": {
+    "median_gap": 10.06094614708637,
+    "mean_gap": 258.60103723249546,
+    "reached": 146,
+    "zero_reached": 132
+   },
+   "Best of 7": {
+    "median_gap": 8.768829770964995,
+    "mean_gap": 116.88833030574258,
+    "reached": 412,
+    "zero_reached": 378
+   },
+   "ATCS (Lee-Pinedo)": {
+    "median_gap": 15.457340035537705,
+    "mean_gap": 339.2416306049167,
+    "reached": 201,
+    "zero_reached": 182
+   },
+   "Best of 16": {
+    "median_gap": 6.426677996316517,
+    "mean_gap": 88.76388048438119,
+    "reached": 446,
+    "zero_reached": 382
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "mean_gap": 0.35181250126252717,
+    "reached": 1395,
+    "zero_reached": 471
+   },
+   "winners": {
+    "ATCS (k1=1, k2=2)": 144,
+    "ATCS (k1=2, k2=1)": 1162,
+    "Balanced": 11,
+    "EDD": 35,
+    "Minimum changeover": 81,
+    "Priority, then due date": 7
+   }
+  },
+  "WVL": {
+   "n": 1440,
+   "n_pos": 948,
+   "ig_seconds_max": 1.6881060040000193,
+   "ig_seconds_median": 0.12107553650000114,
+   "Tournament": {
+    "median_gap": 5.013890109931123,
+    "mean_gap": 73.25466194567562,
+    "reached": 310,
+    "zero_reached": 305
+   },
+   "Tournament (w1=8)": {
+    "median_gap": 4.48719857929124,
+    "mean_gap": 66.72005615530072,
+    "reached": 344,
+    "zero_reached": 331
+   },
+   "Best of 7": {
+    "median_gap": 4.254681384585646,
+    "mean_gap": 43.27359483679288,
+    "reached": 447,
+    "zero_reached": 425
+   },
+   "ATCS (Lee-Pinedo)": {
+    "median_gap": 7.013475359353964,
+    "mean_gap": 209.42612466204096,
+    "reached": 326,
+    "zero_reached": 313
+   },
+   "Best of 16": {
+    "median_gap": 2.965303981085544,
+    "mean_gap": 37.18599435175618,
+    "reached": 493,
+    "zero_reached": 443
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "mean_gap": 0.3656196989838907,
+    "reached": 1401,
+    "zero_reached": 492
+   },
+   "winners": {
+    "ATCS (k1=1, k2=2)": 163,
+    "ATCS (k1=2, k2=1)": 1201,
+    "EDD": 20,
+    "Minimum changeover": 52,
+    "SPT": 4
+   }
+  },
+  "woW": {
+   "n": 1440,
+   "n_pos": 961,
+   "ig_seconds_max": 1.4582040459999916,
+   "ig_seconds_median": 0.12103661799999088,
+   "Tournament": {
+    "median_gap": 4.177762982689747,
+    "mean_gap": 68.9736225420996,
+    "reached": 337,
+    "zero_reached": 302
+   },
+   "Tournament (w1=8)": {
+    "median_gap": 3.6101083032490973,
+    "mean_gap": 51.10331247522457,
+    "reached": 372,
+    "zero_reached": 328
+   },
+   "Best of 7": {
+    "median_gap": 3.450194769059544,
+    "mean_gap": 32.90370910728249,
+    "reached": 487,
+    "zero_reached": 425
+   },
+   "ATCS (Lee-Pinedo)": {
+    "median_gap": 6.018177352001965,
+    "mean_gap": 158.23378895891983,
+    "reached": 322,
+    "zero_reached": 303
+   },
+   "Best of 16": {
+    "median_gap": 2.24475018102824,
+    "mean_gap": 25.759119921864947,
+    "reached": 603,
+    "zero_reached": 439
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "mean_gap": 0.9742071526872768,
+    "reached": 1313,
+    "zero_reached": 473
+   },
+   "winners": {
+    "ATCS (k1=1, k2=2)": 165,
+    "ATCS (k1=2, k2=1)": 1190,
+    "Balanced": 57,
+    "Minimum changeover": 1,
+    "Priority, then due date": 21,
+    "SPT": 6
+   }
+  },
+  "all": {
+   "n": 4320,
+   "n_pos": 2877,
+   "ig_seconds_max": 1.6881060040000193,
+   "ig_seconds_median": 0.12045603800000038,
+   "Tournament": {
+    "median_gap": 6.602843007562492,
+    "mean_gap": 139.85955567792143,
+    "reached": 762,
+    "zero_reached": 718
+   },
+   "Tournament (w1=8)": {
+    "median_gap": 5.557071104193077,
+    "mean_gap": 126.06419901458864,
+    "reached": 862,
+    "zero_reached": 791
+   },
+   "Best of 7": {
+    "median_gap": 4.962756168259098,
+    "mean_gap": 64.57828852740248,
+    "reached": 1346,
+    "zero_reached": 1228
+   },
+   "ATCS (Lee-Pinedo)": {
+    "median_gap": 9.0538947819565,
+    "mean_gap": 236.0043572452889,
+    "reached": 849,
+    "zero_reached": 798
+   },
+   "Best of 16": {
+    "median_gap": 3.4809794425034863,
+    "mean_gap": 50.72307028128539,
+    "reached": 1542,
+    "zero_reached": 1264
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "mean_gap": 0.5642596627011914,
+    "reached": 4109,
+    "zero_reached": 1436
+   },
+   "winners": {
+    "ATCS (k1=1, k2=2)": 472,
+    "ATCS (k1=2, k2=1)": 3553,
+    "Balanced": 68,
+    "EDD": 55,
+    "Minimum changeover": 134,
+    "Priority, then due date": 28,
+    "SPT": 10
+   }
+  }
+ }
+}

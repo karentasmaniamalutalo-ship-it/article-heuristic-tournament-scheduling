@@ -1,0 +1,4562 @@
+[
+ {
+  "instance": "wt_sds_1",
+  "k": 1,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 29003,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 4437,
+  "rules": {
+   "Balanced": 13722,
+   "Priority, then due date": 27491,
+   "EDD": 104827,
+   "SPT": 70253,
+   "Minimum changeover": 29003,
+   "ATCS (k1=2, k2=1)": 4437,
+   "ATCS (k1=1, k2=2)": 15385
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 3070,
+   "ATCS (1, 0.5)": 8073,
+   "ATCS (1, 1)": 8963,
+   "ATCS (1, 2)": 15385,
+   "ATCS (2, 0.5)": 4093,
+   "ATCS (2, 1)": 4437,
+   "ATCS (2, 2)": 5773,
+   "ATCS (4, 0.5)": 2767,
+   "ATCS (4, 1)": 3079,
+   "ATCS (4, 2)": 5212
+  },
+  "ig_wt": 789,
+  "ig_seconds": 5.44524582300005,
+  "lp": [
+   3.6653684482881568,
+   0.28304687542447415
+  ],
+  "optimum": 453
+ },
+ {
+  "instance": "wt_sds_2",
+  "k": 2,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 14405,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 14405,
+  "rules": {
+   "Balanced": 24121,
+   "Priority, then due date": 45530,
+   "EDD": 195984,
+   "SPT": 123214,
+   "Minimum changeover": 69966,
+   "ATCS (k1=2, k2=1)": 14405,
+   "ATCS (k1=1, k2=2)": 40572
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 13926,
+   "ATCS (1, 0.5)": 23392,
+   "ATCS (1, 1)": 28130,
+   "ATCS (1, 2)": 40572,
+   "ATCS (2, 0.5)": 14676,
+   "ATCS (2, 1)": 14405,
+   "ATCS (2, 2)": 19349,
+   "ATCS (4, 0.5)": 10850,
+   "ATCS (4, 1)": 9918,
+   "ATCS (4, 2)": 10922
+  },
+  "ig_wt": 5787,
+  "ig_seconds": 5.315160498999944,
+  "lp": [
+   3.7027198608745433,
+   0.34929986703473276
+  ],
+  "optimum": 4794
+ },
+ {
+  "instance": "wt_sds_3",
+  "k": 3,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 43939,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 8357,
+  "rules": {
+   "Balanced": 22283,
+   "Priority, then due date": 30158,
+   "EDD": 113189,
+   "SPT": 126932,
+   "Minimum changeover": 43939,
+   "ATCS (k1=2, k2=1)": 8357,
+   "ATCS (k1=1, k2=2)": 15938
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 5161,
+   "ATCS (1, 0.5)": 6921,
+   "ATCS (1, 1)": 9684,
+   "ATCS (1, 2)": 15938,
+   "ATCS (2, 0.5)": 6524,
+   "ATCS (2, 1)": 8357,
+   "ATCS (2, 2)": 9983,
+   "ATCS (4, 0.5)": 4661,
+   "ATCS (4, 1)": 7063,
+   "ATCS (4, 2)": 8817
+  },
+  "ig_wt": 1924,
+  "ig_seconds": 5.755381181999951,
+  "lp": [
+   3.6614231957884247,
+   0.30171477604701097
+  ],
+  "optimum": 1390
+ },
+ {
+  "instance": "wt_sds_4",
+  "k": 4,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 18197,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 18197,
+  "rules": {
+   "Balanced": 28435,
+   "Priority, then due date": 55461,
+   "EDD": 119749,
+   "SPT": 180683,
+   "Minimum changeover": 71240,
+   "ATCS (k1=2, k2=1)": 18197,
+   "ATCS (k1=1, k2=2)": 23164
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 14293,
+   "ATCS (1, 0.5)": 22737,
+   "ATCS (1, 1)": 22664,
+   "ATCS (1, 2)": 23164,
+   "ATCS (2, 0.5)": 15529,
+   "ATCS (2, 1)": 18197,
+   "ATCS (2, 2)": 24738,
+   "ATCS (4, 0.5)": 14003,
+   "ATCS (4, 1)": 16994,
+   "ATCS (4, 2)": 17147
+  },
+  "ig_wt": 7222,
+  "ig_seconds": 5.965202427000008,
+  "lp": [
+   3.681037115593652,
+   0.36190154151217035
+  ],
+  "optimum": 5866
+ },
+ {
+  "instance": "wt_sds_5",
+  "k": 5,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 56952,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 13156,
+  "rules": {
+   "Balanced": 25341,
+   "Priority, then due date": 46405,
+   "EDD": 169069,
+   "SPT": 130989,
+   "Minimum changeover": 56952,
+   "ATCS (k1=2, k2=1)": 13156,
+   "ATCS (k1=1, k2=2)": 26876
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 11173,
+   "ATCS (1, 0.5)": 15508,
+   "ATCS (1, 1)": 28488,
+   "ATCS (1, 2)": 26876,
+   "ATCS (2, 0.5)": 10051,
+   "ATCS (2, 1)": 13156,
+   "ATCS (2, 2)": 15580,
+   "ATCS (4, 0.5)": 9281,
+   "ATCS (4, 1)": 11903,
+   "ATCS (4, 2)": 13253
+  },
+  "ig_wt": 5080,
+  "ig_seconds": 5.36033701000008,
+  "lp": [
+   3.6717773710235964,
+   0.3433704101321333
+  ],
+  "optimum": 4054
+ },
+ {
+  "instance": "wt_sds_6",
+  "k": 6,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 17795,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 17795,
+  "rules": {
+   "Balanced": 22412,
+   "Priority, then due date": 50411,
+   "EDD": 175137,
+   "SPT": 171718,
+   "Minimum changeover": 98152,
+   "ATCS (k1=2, k2=1)": 17795,
+   "ATCS (k1=1, k2=2)": 34573
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 17213,
+   "ATCS (1, 0.5)": 22298,
+   "ATCS (1, 1)": 28151,
+   "ATCS (1, 2)": 34573,
+   "ATCS (2, 0.5)": 17449,
+   "ATCS (2, 1)": 17795,
+   "ATCS (2, 2)": 21231,
+   "ATCS (4, 0.5)": 11364,
+   "ATCS (4, 1)": 13541,
+   "ATCS (4, 2)": 17408
+  },
+  "ig_wt": 8221,
+  "ig_seconds": 5.613044059999993,
+  "lp": [
+   3.6753707548515457,
+   0.37971341961736227
+  ],
+  "optimum": 6592
+ },
+ {
+  "instance": "wt_sds_7",
+  "k": 7,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 7861,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 7861,
+  "rules": {
+   "Balanced": 19903,
+   "Priority, then due date": 31519,
+   "EDD": 115203,
+   "SPT": 128034,
+   "Minimum changeover": 52089,
+   "ATCS (k1=2, k2=1)": 7861,
+   "ATCS (k1=1, k2=2)": 22624
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 8452,
+   "ATCS (1, 0.5)": 15842,
+   "ATCS (1, 1)": 22704,
+   "ATCS (1, 2)": 22624,
+   "ATCS (2, 0.5)": 11967,
+   "ATCS (2, 1)": 7861,
+   "ATCS (2, 2)": 13986,
+   "ATCS (4, 0.5)": 7346,
+   "ATCS (4, 1)": 7757,
+   "ATCS (4, 2)": 10771
+  },
+  "ig_wt": 4073,
+  "ig_seconds": 5.107993690999933,
+  "lp": [
+   3.658523305069144,
+   0.31392862262178683
+  ],
+  "optimum": 3267
+ },
+ {
+  "instance": "wt_sds_8",
+  "k": 8,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 24986,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 5270,
+  "rules": {
+   "Balanced": 16365,
+   "Priority, then due date": 27083,
+   "EDD": 108866,
+   "SPT": 154182,
+   "Minimum changeover": 24986,
+   "ATCS (k1=2, k2=1)": 5270,
+   "ATCS (k1=1, k2=2)": 10636
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 1343,
+   "ATCS (1, 0.5)": 3427,
+   "ATCS (1, 1)": 6645,
+   "ATCS (1, 2)": 10636,
+   "ATCS (2, 0.5)": 1931,
+   "ATCS (2, 1)": 5270,
+   "ATCS (2, 2)": 8672,
+   "ATCS (4, 0.5)": 1071,
+   "ATCS (4, 1)": 1923,
+   "ATCS (4, 2)": 3371
+  },
+  "ig_wt": 353,
+  "ig_seconds": 5.168107243000009,
+  "lp": [
+   3.6672874002705713,
+   0.27958036280401916
+  ],
+  "optimum": 100
+ },
+ {
+  "instance": "wt_sds_9",
+  "k": 9,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 45318,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 16021,
+  "rules": {
+   "Balanced": 29830,
+   "Priority, then due date": 63987,
+   "EDD": 159650,
+   "SPT": 129725,
+   "Minimum changeover": 45318,
+   "ATCS (k1=2, k2=1)": 16021,
+   "ATCS (k1=1, k2=2)": 27012
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 11609,
+   "ATCS (1, 0.5)": 15722,
+   "ATCS (1, 1)": 25051,
+   "ATCS (1, 2)": 27012,
+   "ATCS (2, 0.5)": 11545,
+   "ATCS (2, 1)": 16021,
+   "ATCS (2, 2)": 17181,
+   "ATCS (4, 0.5)": 9755,
+   "ATCS (4, 1)": 12554,
+   "ATCS (4, 2)": 14524
+  },
+  "ig_wt": 6729,
+  "ig_seconds": 5.516677153000046,
+  "lp": [
+   3.666952427272876,
+   0.32297754095257863
+  ],
+  "optimum": 5660
+ },
+ {
+  "instance": "wt_sds_10",
+  "k": 10,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 59756,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 8268,
+  "rules": {
+   "Balanced": 14065,
+   "Priority, then due date": 29999,
+   "EDD": 139378,
+   "SPT": 112362,
+   "Minimum changeover": 59756,
+   "ATCS (k1=2, k2=1)": 8268,
+   "ATCS (k1=1, k2=2)": 16136
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 4534,
+   "ATCS (1, 0.5)": 8450,
+   "ATCS (1, 1)": 8667,
+   "ATCS (1, 2)": 16136,
+   "ATCS (2, 0.5)": 8424,
+   "ATCS (2, 1)": 8268,
+   "ATCS (2, 2)": 8855,
+   "ATCS (4, 0.5)": 5120,
+   "ATCS (4, 1)": 5584,
+   "ATCS (4, 2)": 8917
+  },
+  "ig_wt": 2267,
+  "ig_seconds": 5.520373455000026,
+  "lp": [
+   3.6676393533486706,
+   0.314174074411162
+  ],
+  "optimum": 1740
+ },
+ {
+  "instance": "wt_sds_11",
+  "k": 11,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 66903,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 31474,
+  "rules": {
+   "Balanced": 64876,
+   "Priority, then due date": 171499,
+   "EDD": 380585,
+   "SPT": 311611,
+   "Minimum changeover": 66903,
+   "ATCS (k1=2, k2=1)": 31474,
+   "ATCS (k1=1, k2=2)": 91309
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 10598,
+   "ATCS (1, 0.5)": 44860,
+   "ATCS (1, 1)": 69841,
+   "ATCS (1, 2)": 91309,
+   "ATCS (2, 0.5)": 17200,
+   "ATCS (2, 1)": 31474,
+   "ATCS (2, 2)": 71997,
+   "ATCS (4, 0.5)": 15986,
+   "ATCS (4, 1)": 24187,
+   "ATCS (4, 2)": 39911
+  },
+  "ig_wt": 5391,
+  "ig_seconds": 6.0327062850000175,
+  "lp": [
+   4.1750810461560315,
+   0.20803220369042918
+  ],
+  "optimum": 2785
+ },
+ {
+  "instance": "wt_sds_12",
+  "k": 12,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 26580,
+  "winner_w8": "Minimum changeover",
+  "winner_w8_wt": 26580,
+  "rules": {
+   "Balanced": 21879,
+   "Priority, then due date": 70093,
+   "EDD": 415664,
+   "SPT": 276410,
+   "Minimum changeover": 26580,
+   "ATCS (k1=2, k2=1)": 3853,
+   "ATCS (k1=1, k2=2)": 41798
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 83,
+   "ATCS (1, 0.5)": 6513,
+   "ATCS (1, 1)": 9342,
+   "ATCS (1, 2)": 41798,
+   "ATCS (2, 0.5)": 969,
+   "ATCS (2, 1)": 3853,
+   "ATCS (2, 2)": 8392,
+   "ATCS (4, 0.5)": 1253,
+   "ATCS (4, 1)": 3977,
+   "ATCS (4, 2)": 5218
+  },
+  "ig_wt": 0,
+  "ig_seconds": 6.61380502999998,
+  "lp": [
+   4.1671673686289985,
+   0.15290264960743863
+  ],
+  "optimum": 0
+ },
+ {
+  "instance": "wt_sds_13",
+  "k": 13,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 65335,
+  "winner_w8": "Minimum changeover",
+  "winner_w8_wt": 65335,
+  "rules": {
+   "Balanced": 94203,
+   "Priority, then due date": 189466,
+   "EDD": 553054,
+   "SPT": 520944,
+   "Minimum changeover": 65335,
+   "ATCS (k1=2, k2=1)": 34899,
+   "ATCS (k1=1, k2=2)": 128438
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 10786,
+   "ATCS (1, 0.5)": 46804,
+   "ATCS (1, 1)": 81345,
+   "ATCS (1, 2)": 128438,
+   "ATCS (2, 0.5)": 23085,
+   "ATCS (2, 1)": 34899,
+   "ATCS (2, 2)": 60625,
+   "ATCS (4, 0.5)": 17108,
+   "ATCS (4, 1)": 22851,
+   "ATCS (4, 2)": 27501
+  },
+  "ig_wt": 7197,
+  "ig_seconds": 5.789959119000059,
+  "lp": [
+   4.1889633583339165,
+   0.23106483996410213
+  ],
+  "optimum": 3904
+ },
+ {
+  "instance": "wt_sds_14",
+  "k": 14,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 41005,
+  "winner_w8": "Minimum changeover",
+  "winner_w8_wt": 41005,
+  "rules": {
+   "Balanced": 73213,
+   "Priority, then due date": 210751,
+   "EDD": 502481,
+   "SPT": 395473,
+   "Minimum changeover": 41005,
+   "ATCS (k1=2, k2=1)": 33094,
+   "ATCS (k1=1, k2=2)": 119492
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 7863,
+   "ATCS (1, 0.5)": 50871,
+   "ATCS (1, 1)": 83276,
+   "ATCS (1, 2)": 119492,
+   "ATCS (2, 0.5)": 21255,
+   "ATCS (2, 1)": 33094,
+   "ATCS (2, 2)": 53493,
+   "ATCS (4, 0.5)": 12746,
+   "ATCS (4, 1)": 22400,
+   "ATCS (4, 2)": 39349
+  },
+  "ig_wt": 3835,
+  "ig_seconds": 6.355083433999994,
+  "lp": [
+   4.17769645301847,
+   0.19635897670123742
+  ],
+  "optimum": 2075
+ },
+ {
+  "instance": "wt_sds_15",
+  "k": 15,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 29119,
+  "winner_w8": "Minimum changeover",
+  "winner_w8_wt": 29119,
+  "rules": {
+   "Balanced": 40314,
+   "Priority, then due date": 94145,
+   "EDD": 398723,
+   "SPT": 365763,
+   "Minimum changeover": 29119,
+   "ATCS (k1=2, k2=1)": 25896,
+   "ATCS (k1=1, k2=2)": 57802
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 9284,
+   "ATCS (1, 0.5)": 21144,
+   "ATCS (1, 1)": 38418,
+   "ATCS (1, 2)": 57802,
+   "ATCS (2, 0.5)": 13844,
+   "ATCS (2, 1)": 25896,
+   "ATCS (2, 2)": 38800,
+   "ATCS (4, 0.5)": 8418,
+   "ATCS (4, 1)": 17915,
+   "ATCS (4, 2)": 21006
+  },
+  "ig_wt": 2341,
+  "ig_seconds": 5.419026599999938,
+  "lp": [
+   4.208664110332048,
+   0.19073962543594278
+  ],
+  "optimum": 724
+ },
+ {
+  "instance": "wt_sds_16",
+  "k": 16,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 52940,
+  "winner_w8": "Minimum changeover",
+  "winner_w8_wt": 52940,
+  "rules": {
+   "Balanced": 68013,
+   "Priority, then due date": 175883,
+   "EDD": 538932,
+   "SPT": 640565,
+   "Minimum changeover": 52940,
+   "ATCS (k1=2, k2=1)": 36428,
+   "ATCS (k1=1, k2=2)": 86513
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 13132,
+   "ATCS (1, 0.5)": 71392,
+   "ATCS (1, 1)": 82553,
+   "ATCS (1, 2)": 86513,
+   "ATCS (2, 0.5)": 29280,
+   "ATCS (2, 1)": 36428,
+   "ATCS (2, 2)": 57539,
+   "ATCS (4, 0.5)": 18611,
+   "ATCS (4, 1)": 21361,
+   "ATCS (4, 2)": 35316
+  },
+  "ig_wt": 5807,
+  "ig_seconds": 6.0464858120000144,
+  "lp": [
+   4.174727423510272,
+   0.2084973148182046
+  ],
+  "optimum": 3285
+ },
+ {
+  "instance": "wt_sds_17",
+  "k": 17,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 25621,
+  "winner_w8": "Minimum changeover",
+  "winner_w8_wt": 25621,
+  "rules": {
+   "Balanced": 43142,
+   "Priority, then due date": 155776,
+   "EDD": 270435,
+   "SPT": 406342,
+   "Minimum changeover": 25621,
+   "ATCS (k1=2, k2=1)": 19532,
+   "ATCS (k1=1, k2=2)": 46732
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 3673,
+   "ATCS (1, 0.5)": 11275,
+   "ATCS (1, 1)": 23230,
+   "ATCS (1, 2)": 46732,
+   "ATCS (2, 0.5)": 9265,
+   "ATCS (2, 1)": 19532,
+   "ATCS (2, 2)": 31588,
+   "ATCS (4, 0.5)": 5819,
+   "ATCS (4, 1)": 7067,
+   "ATCS (4, 2)": 16983
+  },
+  "ig_wt": 419,
+  "ig_seconds": 5.761865766000028,
+  "lp": [
+   4.170766717724691,
+   0.18584432701645268
+  ],
+  "optimum": 0
+ },
+ {
+  "instance": "wt_sds_18",
+  "k": 18,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 56914,
+  "winner_w8": "Minimum changeover",
+  "winner_w8_wt": 56914,
+  "rules": {
+   "Balanced": 41910,
+   "Priority, then due date": 94787,
+   "EDD": 445405,
+   "SPT": 332927,
+   "Minimum changeover": 56914,
+   "ATCS (k1=2, k2=1)": 24533,
+   "ATCS (k1=1, k2=2)": 70076
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 6134,
+   "ATCS (1, 0.5)": 35731,
+   "ATCS (1, 1)": 49437,
+   "ATCS (1, 2)": 70076,
+   "ATCS (2, 0.5)": 17168,
+   "ATCS (2, 1)": 24533,
+   "ATCS (2, 2)": 29870,
+   "ATCS (4, 0.5)": 8610,
+   "ATCS (4, 1)": 18373,
+   "ATCS (4, 2)": 21281
+  },
+  "ig_wt": 1570,
+  "ig_seconds": 5.7856457569999975,
+  "lp": [
+   4.164051546040974,
+   0.19007562892488472
+  ],
+  "optimum": 767
+ },
+ {
+  "instance": "wt_sds_19",
+  "k": 19,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 11382,
+  "winner_w8": "Minimum changeover",
+  "winner_w8_wt": 11382,
+  "rules": {
+   "Balanced": 34678,
+   "Priority, then due date": 153493,
+   "EDD": 349499,
+   "SPT": 347601,
+   "Minimum changeover": 11382,
+   "ATCS (k1=2, k2=1)": 22138,
+   "ATCS (k1=1, k2=2)": 76707
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 1226,
+   "ATCS (1, 0.5)": 23988,
+   "ATCS (1, 1)": 66437,
+   "ATCS (1, 2)": 76707,
+   "ATCS (2, 0.5)": 8824,
+   "ATCS (2, 1)": 22138,
+   "ATCS (2, 2)": 44085,
+   "ATCS (4, 0.5)": 5243,
+   "ATCS (4, 1)": 12089,
+   "ATCS (4, 2)": 21068
+  },
+  "ig_wt": 232,
+  "ig_seconds": 5.585739647999958,
+  "lp": [
+   4.149316281861349,
+   0.1497099941794296
+  ],
+  "optimum": 0
+ },
+ {
+  "instance": "wt_sds_20",
+  "k": 20,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 81471,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 28196,
+  "rules": {
+   "Balanced": 49066,
+   "Priority, then due date": 128799,
+   "EDD": 493456,
+   "SPT": 497099,
+   "Minimum changeover": 81471,
+   "ATCS (k1=2, k2=1)": 28196,
+   "ATCS (k1=1, k2=2)": 80559
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 14973,
+   "ATCS (1, 0.5)": 38160,
+   "ATCS (1, 1)": 47559,
+   "ATCS (1, 2)": 80559,
+   "ATCS (2, 0.5)": 28601,
+   "ATCS (2, 1)": 28196,
+   "ATCS (2, 2)": 42014,
+   "ATCS (4, 0.5)": 14779,
+   "ATCS (4, 1)": 16337,
+   "ATCS (4, 2)": 20990
+  },
+  "ig_wt": 4147,
+  "ig_seconds": 5.870593704999919,
+  "lp": [
+   4.187029372821787,
+   0.22330917580047493
+  ],
+  "optimum": 1757
+ },
+ {
+  "instance": "wt_sds_21",
+  "k": 21,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 42287,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 2371,
+  "rules": {
+   "Balanced": 32014,
+   "Priority, then due date": 55307,
+   "EDD": 69691,
+   "SPT": 89684,
+   "Minimum changeover": 42287,
+   "ATCS (k1=2, k2=1)": 2371,
+   "ATCS (k1=1, k2=2)": 8769
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 1841,
+   "ATCS (1, 0.5)": 3515,
+   "ATCS (1, 1)": 3249,
+   "ATCS (1, 2)": 8769,
+   "ATCS (2, 0.5)": 1141,
+   "ATCS (2, 1)": 2371,
+   "ATCS (2, 2)": 3088,
+   "ATCS (4, 0.5)": 335,
+   "ATCS (4, 1)": 1377,
+   "ATCS (4, 2)": 2173
+  },
+  "ig_wt": 0,
+  "ig_seconds": 4.900102408000066,
+  "lp": [
+   3.234418584038634,
+   0.3606429067288618
+  ],
+  "optimum": 0
+ },
+ {
+  "instance": "wt_sds_22",
+  "k": 22,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 72233,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 2993,
+  "rules": {
+   "Balanced": 47581,
+   "Priority, then due date": 59389,
+   "EDD": 92346,
+   "SPT": 193259,
+   "Minimum changeover": 72233,
+   "ATCS (k1=2, k2=1)": 2993,
+   "ATCS (k1=1, k2=2)": 6303
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 1863,
+   "ATCS (1, 0.5)": 3516,
+   "ATCS (1, 1)": 5219,
+   "ATCS (1, 2)": 6303,
+   "ATCS (2, 0.5)": 640,
+   "ATCS (2, 1)": 2993,
+   "ATCS (2, 2)": 3875,
+   "ATCS (4, 0.5)": 2004,
+   "ATCS (4, 1)": 1802,
+   "ATCS (4, 2)": 2246
+  },
+  "ig_wt": 0,
+  "ig_seconds": 5.097940566000034,
+  "lp": [
+   3.184819680973395,
+   0.3367252144325495
+  ],
+  "optimum": 0
+ },
+ {
+  "instance": "wt_sds_23",
+  "k": 23,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 37994,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 0,
+  "rules": {
+   "Balanced": 23836,
+   "Priority, then due date": 54489,
+   "EDD": 66271,
+   "SPT": 149958,
+   "Minimum changeover": 37994,
+   "ATCS (k1=2, k2=1)": 0,
+   "ATCS (k1=1, k2=2)": 2466
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 0,
+   "ATCS (1, 0.5)": 0,
+   "ATCS (1, 1)": 302,
+   "ATCS (1, 2)": 2466,
+   "ATCS (2, 0.5)": 0,
+   "ATCS (2, 1)": 0,
+   "ATCS (2, 2)": 158,
+   "ATCS (4, 0.5)": 0,
+   "ATCS (4, 1)": 0,
+   "ATCS (4, 2)": 41
+  },
+  "ig_wt": 0,
+  "ig_seconds": 4.7229666729999735,
+  "lp": [
+   3.194104320220636,
+   0.29323307902287593
+  ],
+  "optimum": 0
+ },
+ {
+  "instance": "wt_sds_24",
+  "k": 24,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 112174,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 16492,
+  "rules": {
+   "Balanced": 102721,
+   "Priority, then due date": 122899,
+   "EDD": 119610,
+   "SPT": 240615,
+   "Minimum changeover": 112174,
+   "ATCS (k1=2, k2=1)": 16492,
+   "ATCS (k1=1, k2=2)": 39047
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 7790,
+   "ATCS (1, 0.5)": 27140,
+   "ATCS (1, 1)": 41223,
+   "ATCS (1, 2)": 39047,
+   "ATCS (2, 0.5)": 13575,
+   "ATCS (2, 1)": 16492,
+   "ATCS (2, 2)": 21710,
+   "ATCS (4, 0.5)": 7772,
+   "ATCS (4, 1)": 9346,
+   "ATCS (4, 2)": 9655
+  },
+  "ig_wt": 1102,
+  "ig_seconds": 4.731726088999949,
+  "lp": [
+   3.2016348890281963,
+   0.3538087345807495
+  ],
+  "optimum": 761
+ },
+ {
+  "instance": "wt_sds_25",
+  "k": 25,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 78368,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 4262,
+  "rules": {
+   "Balanced": 49513,
+   "Priority, then due date": 72654,
+   "EDD": 51736,
+   "SPT": 219965,
+   "Minimum changeover": 78368,
+   "ATCS (k1=2, k2=1)": 4262,
+   "ATCS (k1=1, k2=2)": 7109
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 2815,
+   "ATCS (1, 0.5)": 2168,
+   "ATCS (1, 1)": 4210,
+   "ATCS (1, 2)": 7109,
+   "ATCS (2, 0.5)": 4264,
+   "ATCS (2, 1)": 4262,
+   "ATCS (2, 2)": 5828,
+   "ATCS (4, 0.5)": 2978,
+   "ATCS (4, 1)": 4082,
+   "ATCS (4, 2)": 5321
+  },
+  "ig_wt": 0,
+  "ig_seconds": 4.864528059000008,
+  "lp": [
+   3.2006042626198514,
+   0.3134266333630727
+  ],
+  "optimum": 0
+ },
+ {
+  "instance": "wt_sds_26",
+  "k": 26,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 4410,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 4410,
+  "rules": {
+   "Balanced": 53670,
+   "Priority, then due date": 70789,
+   "EDD": 94893,
+   "SPT": 197146,
+   "Minimum changeover": 106047,
+   "ATCS (k1=2, k2=1)": 4410,
+   "ATCS (k1=1, k2=2)": 11597
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 1943,
+   "ATCS (1, 0.5)": 5184,
+   "ATCS (1, 1)": 7036,
+   "ATCS (1, 2)": 11597,
+   "ATCS (2, 0.5)": 1518,
+   "ATCS (2, 1)": 4410,
+   "ATCS (2, 2)": 6712,
+   "ATCS (4, 0.5)": 2167,
+   "ATCS (4, 1)": 2705,
+   "ATCS (4, 2)": 4141
+  },
+  "ig_wt": 0,
+  "ig_seconds": 4.637535135999997,
+  "lp": [
+   3.229742086352183,
+   0.3862210271574432
+  ],
+  "optimum": 0
+ },
+ {
+  "instance": "wt_sds_27",
+  "k": 27,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 117131,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 4184,
+  "rules": {
+   "Balanced": 19076,
+   "Priority, then due date": 53360,
+   "EDD": 70512,
+   "SPT": 260927,
+   "Minimum changeover": 117131,
+   "ATCS (k1=2, k2=1)": 4184,
+   "ATCS (k1=1, k2=2)": 10170
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 1573,
+   "ATCS (1, 0.5)": 2541,
+   "ATCS (1, 1)": 5317,
+   "ATCS (1, 2)": 10170,
+   "ATCS (2, 0.5)": 2090,
+   "ATCS (2, 1)": 4184,
+   "ATCS (2, 2)": 5720,
+   "ATCS (4, 0.5)": 2747,
+   "ATCS (4, 1)": 2988,
+   "ATCS (4, 2)": 4812
+  },
+  "ig_wt": 116,
+  "ig_seconds": 4.864282884999966,
+  "lp": [
+   3.2370605326295605,
+   0.40767211017450505
+  ],
+  "optimum": 0
+ },
+ {
+  "instance": "wt_sds_28",
+  "k": 28,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 59673,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 12158,
+  "rules": {
+   "Balanced": 66168,
+   "Priority, then due date": 91088,
+   "EDD": 58352,
+   "SPT": 200411,
+   "Minimum changeover": 59673,
+   "ATCS (k1=2, k2=1)": 12158,
+   "ATCS (k1=1, k2=2)": 19113
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 3211,
+   "ATCS (1, 0.5)": 16028,
+   "ATCS (1, 1)": 20745,
+   "ATCS (1, 2)": 19113,
+   "ATCS (2, 0.5)": 9058,
+   "ATCS (2, 1)": 12158,
+   "ATCS (2, 2)": 17520,
+   "ATCS (4, 0.5)": 3919,
+   "ATCS (4, 1)": 4535,
+   "ATCS (4, 2)": 7755
+  },
+  "ig_wt": 0,
+  "ig_seconds": 4.3532352239999454,
+  "lp": [
+   3.1875807296647594,
+   0.33861113701736495
+  ],
+  "optimum": 0
+ },
+ {
+  "instance": "wt_sds_29",
+  "k": 29,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 63128,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 2498,
+  "rules": {
+   "Balanced": 59663,
+   "Priority, then due date": 79631,
+   "EDD": 92724,
+   "SPT": 165089,
+   "Minimum changeover": 63128,
+   "ATCS (k1=2, k2=1)": 2498,
+   "ATCS (k1=1, k2=2)": 10516
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 817,
+   "ATCS (1, 0.5)": 8133,
+   "ATCS (1, 1)": 8526,
+   "ATCS (1, 2)": 10516,
+   "ATCS (2, 0.5)": 1803,
+   "ATCS (2, 1)": 2498,
+   "ATCS (2, 2)": 5218,
+   "ATCS (4, 0.5)": 1518,
+   "ATCS (4, 1)": 2430,
+   "ATCS (4, 2)": 2528
+  },
+  "ig_wt": 0,
+  "ig_seconds": 5.192741651000006,
+  "lp": [
+   3.2299159291665616,
+   0.3483900817195851
+  ],
+  "optimum": 0
+ },
+ {
+  "instance": "wt_sds_30",
+  "k": 30,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 59523,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 3731,
+  "rules": {
+   "Balanced": 48640,
+   "Priority, then due date": 73615,
+   "EDD": 115851,
+   "SPT": 181467,
+   "Minimum changeover": 59523,
+   "ATCS (k1=2, k2=1)": 3731,
+   "ATCS (k1=1, k2=2)": 15651
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 2029,
+   "ATCS (1, 0.5)": 7935,
+   "ATCS (1, 1)": 11229,
+   "ATCS (1, 2)": 15651,
+   "ATCS (2, 0.5)": 4812,
+   "ATCS (2, 1)": 3731,
+   "ATCS (2, 2)": 7680,
+   "ATCS (4, 0.5)": 3198,
+   "ATCS (4, 1)": 3415,
+   "ATCS (4, 2)": 4689
+  },
+  "ig_wt": 367,
+  "ig_seconds": 4.951520340000002,
+  "lp": [
+   3.245427074689058,
+   0.3922246813307248
+  ],
+  "optimum": 0
+ },
+ {
+  "instance": "wt_sds_31",
+  "k": 31,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 79516,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 6234,
+  "rules": {
+   "Balanced": 55385,
+   "Priority, then due date": 93390,
+   "EDD": 197188,
+   "SPT": 331514,
+   "Minimum changeover": 79516,
+   "ATCS (k1=2, k2=1)": 6234,
+   "ATCS (k1=1, k2=2)": 36659
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 522,
+   "ATCS (1, 0.5)": 8510,
+   "ATCS (1, 1)": 33524,
+   "ATCS (1, 2)": 36659,
+   "ATCS (2, 0.5)": 78,
+   "ATCS (2, 1)": 6234,
+   "ATCS (2, 2)": 30429,
+   "ATCS (4, 0.5)": 812,
+   "ATCS (4, 1)": 3241,
+   "ATCS (4, 2)": 15059
+  },
+  "ig_wt": 0,
+  "ig_seconds": 4.7831850609999265,
+  "lp": [
+   3.7766528986950743,
+   0.19871394583934054
+  ],
+  "optimum": 0
+ },
+ {
+  "instance": "wt_sds_32",
+  "k": 32,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 94442,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 27351,
+  "rules": {
+   "Balanced": 66020,
+   "Priority, then due date": 165586,
+   "EDD": 229018,
+   "SPT": 338674,
+   "Minimum changeover": 94442,
+   "ATCS (k1=2, k2=1)": 27351,
+   "ATCS (k1=1, k2=2)": 47452
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 926,
+   "ATCS (1, 0.5)": 19933,
+   "ATCS (1, 1)": 49083,
+   "ATCS (1, 2)": 47452,
+   "ATCS (2, 0.5)": 6999,
+   "ATCS (2, 1)": 27351,
+   "ATCS (2, 2)": 43889,
+   "ATCS (4, 0.5)": 1465,
+   "ATCS (4, 1)": 12700,
+   "ATCS (4, 2)": 21462
+  },
+  "ig_wt": 0,
+  "ig_seconds": 5.3657346109999935,
+  "lp": [
+   3.679227553327264,
+   0.18063190414047714
+  ],
+  "optimum": 0
+ },
+ {
+  "instance": "wt_sds_33",
+  "k": 33,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 107632,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 7853,
+  "rules": {
+   "Balanced": 89544,
+   "Priority, then due date": 142073,
+   "EDD": 328971,
+   "SPT": 404273,
+   "Minimum changeover": 107632,
+   "ATCS (k1=2, k2=1)": 7853,
+   "ATCS (k1=1, k2=2)": 26234
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 0,
+   "ATCS (1, 0.5)": 7151,
+   "ATCS (1, 1)": 16585,
+   "ATCS (1, 2)": 26234,
+   "ATCS (2, 0.5)": 5196,
+   "ATCS (2, 1)": 7853,
+   "ATCS (2, 2)": 20260,
+   "ATCS (4, 0.5)": 608,
+   "ATCS (4, 1)": 4151,
+   "ATCS (4, 2)": 9897
+  },
+  "ig_wt": 0,
+  "ig_seconds": 5.221453849999989,
+  "lp": [
+   3.702188167215091,
+   0.24173275747414288
+  ],
+  "optimum": 0
+ },
+ {
+  "instance": "wt_sds_34",
+  "k": 34,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 73069,
+  "winner_w8": "Minimum changeover",
+  "winner_w8_wt": 73069,
+  "rules": {
+   "Balanced": 89094,
+   "Priority, then due date": 143772,
+   "EDD": 246221,
+   "SPT": 521070,
+   "Minimum changeover": 73069,
+   "ATCS (k1=2, k2=1)": 24015,
+   "ATCS (k1=1, k2=2)": 53941
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 0,
+   "ATCS (1, 0.5)": 36140,
+   "ATCS (1, 1)": 37466,
+   "ATCS (1, 2)": 53941,
+   "ATCS (2, 0.5)": 8901,
+   "ATCS (2, 1)": 24015,
+   "ATCS (2, 2)": 45414,
+   "ATCS (4, 0.5)": 287,
+   "ATCS (4, 1)": 13777,
+   "ATCS (4, 2)": 34812
+  },
+  "ig_wt": 0,
+  "ig_seconds": 4.970186305000084,
+  "lp": [
+   3.7093230874281593,
+   0.19706869676326644
+  ],
+  "optimum": 0
+ },
+ {
+  "instance": "wt_sds_35",
+  "k": 35,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 85742,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 35124,
+  "rules": {
+   "Balanced": 101667,
+   "Priority, then due date": 218965,
+   "EDD": 324360,
+   "SPT": 324299,
+   "Minimum changeover": 85742,
+   "ATCS (k1=2, k2=1)": 35124,
+   "ATCS (k1=1, k2=2)": 77375
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 212,
+   "ATCS (1, 0.5)": 38636,
+   "ATCS (1, 1)": 73248,
+   "ATCS (1, 2)": 77375,
+   "ATCS (2, 0.5)": 3148,
+   "ATCS (2, 1)": 35124,
+   "ATCS (2, 2)": 43012,
+   "ATCS (4, 0.5)": 264,
+   "ATCS (4, 1)": 1230,
+   "ATCS (4, 2)": 6377
+  },
+  "ig_wt": 0,
+  "ig_seconds": 4.658924158000104,
+  "lp": [
+   3.6555957691867818,
+   0.18452411205595573
+  ],
+  "optimum": 0
+ },
+ {
+  "instance": "wt_sds_36",
+  "k": 36,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 105394,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 11020,
+  "rules": {
+   "Balanced": 80789,
+   "Priority, then due date": 143995,
+   "EDD": 254434,
+   "SPT": 456145,
+   "Minimum changeover": 105394,
+   "ATCS (k1=2, k2=1)": 11020,
+   "ATCS (k1=1, k2=2)": 52715
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 1909,
+   "ATCS (1, 0.5)": 11212,
+   "ATCS (1, 1)": 22729,
+   "ATCS (1, 2)": 52715,
+   "ATCS (2, 0.5)": 6448,
+   "ATCS (2, 1)": 11020,
+   "ATCS (2, 2)": 18658,
+   "ATCS (4, 0.5)": 1464,
+   "ATCS (4, 1)": 7256,
+   "ATCS (4, 2)": 8056
+  },
+  "ig_wt": 0,
+  "ig_seconds": 4.928902237999978,
+  "lp": [
+   3.653940663717078,
+   0.19620469400814444
+  ],
+  "optimum": 0
+ },
+ {
+  "instance": "wt_sds_37",
+  "k": 37,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 122350,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 58778,
+  "rules": {
+   "Balanced": 140399,
+   "Priority, then due date": 300065,
+   "EDD": 344855,
+   "SPT": 540983,
+   "Minimum changeover": 122350,
+   "ATCS (k1=2, k2=1)": 58778,
+   "ATCS (k1=1, k2=2)": 99351
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 13675,
+   "ATCS (1, 0.5)": 77761,
+   "ATCS (1, 1)": 99177,
+   "ATCS (1, 2)": 99351,
+   "ATCS (2, 0.5)": 44158,
+   "ATCS (2, 1)": 58778,
+   "ATCS (2, 2)": 81623,
+   "ATCS (4, 0.5)": 9813,
+   "ATCS (4, 1)": 22361,
+   "ATCS (4, 2)": 34810
+  },
+  "ig_wt": 1371,
+  "ig_seconds": 4.9875754680000455,
+  "lp": [
+   3.731424925609182,
+   0.22812072450166548
+  ],
+  "optimum": 0
+ },
+ {
+  "instance": "wt_sds_38",
+  "k": 38,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 80905,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 8691,
+  "rules": {
+   "Balanced": 67866,
+   "Priority, then due date": 156510,
+   "EDD": 234551,
+   "SPT": 292941,
+   "Minimum changeover": 80905,
+   "ATCS (k1=2, k2=1)": 8691,
+   "ATCS (k1=1, k2=2)": 44404
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 3020,
+   "ATCS (1, 0.5)": 14081,
+   "ATCS (1, 1)": 33397,
+   "ATCS (1, 2)": 44404,
+   "ATCS (2, 0.5)": 3502,
+   "ATCS (2, 1)": 8691,
+   "ATCS (2, 2)": 33240,
+   "ATCS (4, 0.5)": 2235,
+   "ATCS (4, 1)": 4572,
+   "ATCS (4, 2)": 23064
+  },
+  "ig_wt": 0,
+  "ig_seconds": 4.903760313000021,
+  "lp": [
+   3.6714392657448442,
+   0.20325543407119037
+  ],
+  "optimum": 0
+ },
+ {
+  "instance": "wt_sds_39",
+  "k": 39,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 59797,
+  "winner_w8": "Minimum changeover",
+  "winner_w8_wt": 59797,
+  "rules": {
+   "Balanced": 77783,
+   "Priority, then due date": 173916,
+   "EDD": 318492,
+   "SPT": 375608,
+   "Minimum changeover": 59797,
+   "ATCS (k1=2, k2=1)": 45220,
+   "ATCS (k1=1, k2=2)": 65441
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 3604,
+   "ATCS (1, 0.5)": 48206,
+   "ATCS (1, 1)": 72796,
+   "ATCS (1, 2)": 65441,
+   "ATCS (2, 0.5)": 25057,
+   "ATCS (2, 1)": 45220,
+   "ATCS (2, 2)": 51493,
+   "ATCS (4, 0.5)": 2102,
+   "ATCS (4, 1)": 7811,
+   "ATCS (4, 2)": 20173
+  },
+  "ig_wt": 0,
+  "ig_seconds": 4.957150073999969,
+  "lp": [
+   3.6983870143315407,
+   0.20963931422474472
+  ],
+  "optimum": 0
+ },
+ {
+  "instance": "wt_sds_40",
+  "k": 40,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 134978,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 22739,
+  "rules": {
+   "Balanced": 68138,
+   "Priority, then due date": 183104,
+   "EDD": 239382,
+   "SPT": 398580,
+   "Minimum changeover": 134978,
+   "ATCS (k1=2, k2=1)": 22739,
+   "ATCS (k1=1, k2=2)": 49386
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 440,
+   "ATCS (1, 0.5)": 21778,
+   "ATCS (1, 1)": 26454,
+   "ATCS (1, 2)": 49386,
+   "ATCS (2, 0.5)": 9525,
+   "ATCS (2, 1)": 22739,
+   "ATCS (2, 2)": 36150,
+   "ATCS (4, 0.5)": 2443,
+   "ATCS (4, 1)": 10638,
+   "ATCS (4, 2)": 19652
+  },
+  "ig_wt": 0,
+  "ig_seconds": 4.927518882999948,
+  "lp": [
+   3.701469784826674,
+   0.20762868165965712
+  ],
+  "optimum": 0
+ },
+ {
+  "instance": "wt_sds_41",
+  "k": 41,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 117562,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 117562,
+  "rules": {
+   "Balanced": 157063,
+   "Priority, then due date": 173137,
+   "EDD": 498751,
+   "SPT": 337582,
+   "Minimum changeover": 247045,
+   "ATCS (k1=2, k2=1)": 117562,
+   "ATCS (k1=1, k2=2)": 171881
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 94514,
+   "ATCS (1, 0.5)": 141027,
+   "ATCS (1, 1)": 160264,
+   "ATCS (1, 2)": 171881,
+   "ATCS (2, 0.5)": 105974,
+   "ATCS (2, 1)": 117562,
+   "ATCS (2, 2)": 125940,
+   "ATCS (4, 0.5)": 90149,
+   "ATCS (4, 1)": 99154,
+   "ATCS (4, 2)": 98880
+  },
+  "ig_wt": 73789,
+  "ig_seconds": 6.311725504000037,
+  "lp": [
+   4.1653629861173505,
+   0.6621674045229511
+  ],
+  "optimum": 69102
+ },
+ {
+  "instance": "wt_sds_42",
+  "k": 42,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 88946,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 88946,
+  "rules": {
+   "Balanced": 112790,
+   "Priority, then due date": 172702,
+   "EDD": 412875,
+   "SPT": 392622,
+   "Minimum changeover": 261367,
+   "ATCS (k1=2, k2=1)": 88946,
+   "ATCS (k1=1, k2=2)": 115312
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 76338,
+   "ATCS (1, 0.5)": 93364,
+   "ATCS (1, 1)": 111870,
+   "ATCS (1, 2)": 115312,
+   "ATCS (2, 0.5)": 98341,
+   "ATCS (2, 1)": 88946,
+   "ATCS (2, 2)": 95664,
+   "ATCS (4, 0.5)": 80593,
+   "ATCS (4, 1)": 78140,
+   "ATCS (4, 2)": 79077
+  },
+  "ig_wt": 60895,
+  "ig_seconds": 6.63854599900003,
+  "lp": [
+   4.163842823519951,
+   0.630732495686215
+  ],
+  "optimum": 57487
+ },
+ {
+  "instance": "wt_sds_43",
+  "k": 43,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 186037,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 186037,
+  "rules": {
+   "Balanced": 259817,
+   "Priority, then due date": 297690,
+   "EDD": 489804,
+   "SPT": 506710,
+   "Minimum changeover": 449160,
+   "ATCS (k1=2, k2=1)": 186037,
+   "ATCS (k1=1, k2=2)": 217981
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 176484,
+   "ATCS (1, 0.5)": 193576,
+   "ATCS (1, 1)": 199226,
+   "ATCS (1, 2)": 217981,
+   "ATCS (2, 0.5)": 171231,
+   "ATCS (2, 1)": 186037,
+   "ATCS (2, 2)": 192941,
+   "ATCS (4, 0.5)": 171284,
+   "ATCS (4, 1)": 172981,
+   "ATCS (4, 2)": 182411
+  },
+  "ig_wt": 150612,
+  "ig_seconds": 6.9219691299999795,
+  "lp": [
+   4.187632205178461,
+   0.7098111565911482
+  ],
+  "optimum": 145310
+ },
+ {
+  "instance": "wt_sds_44",
+  "k": 44,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 49854,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 49854,
+  "rules": {
+   "Balanced": 75341,
+   "Priority, then due date": 110749,
+   "EDD": 253279,
+   "SPT": 276361,
+   "Minimum changeover": 272876,
+   "ATCS (k1=2, k2=1)": 49854,
+   "ATCS (k1=1, k2=2)": 62886
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 45389,
+   "ATCS (1, 0.5)": 56181,
+   "ATCS (1, 1)": 68705,
+   "ATCS (1, 2)": 62886,
+   "ATCS (2, 0.5)": 52039,
+   "ATCS (2, 1)": 49854,
+   "ATCS (2, 2)": 54541,
+   "ATCS (4, 0.5)": 48332,
+   "ATCS (4, 1)": 48873,
+   "ATCS (4, 2)": 50067
+  },
+  "ig_wt": 37020,
+  "ig_seconds": 6.171335080000063,
+  "lp": [
+   4.1619000343957815,
+   0.6340368065464094
+  ],
+  "optimum": 35166
+ },
+ {
+  "instance": "wt_sds_45",
+  "k": 45,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 78061,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 78061,
+  "rules": {
+   "Balanced": 121946,
+   "Priority, then due date": 143218,
+   "EDD": 333763,
+   "SPT": 320931,
+   "Minimum changeover": 185645,
+   "ATCS (k1=2, k2=1)": 78061,
+   "ATCS (k1=1, k2=2)": 97897
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 70630,
+   "ATCS (1, 0.5)": 114468,
+   "ATCS (1, 1)": 99280,
+   "ATCS (1, 2)": 97897,
+   "ATCS (2, 0.5)": 89227,
+   "ATCS (2, 1)": 78061,
+   "ATCS (2, 2)": 85725,
+   "ATCS (4, 0.5)": 76789,
+   "ATCS (4, 1)": 69660,
+   "ATCS (4, 2)": 71980
+  },
+  "ig_wt": 60776,
+  "ig_seconds": 7.687341517999926,
+  "lp": [
+   4.174860261101809,
+   0.6454514063820407
+  ],
+  "optimum": 58935
+ },
+ {
+  "instance": "wt_sds_46",
+  "k": 46,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 56802,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 56802,
+  "rules": {
+   "Balanced": 76083,
+   "Priority, then due date": 99937,
+   "EDD": 342274,
+   "SPT": 338680,
+   "Minimum changeover": 285077,
+   "ATCS (k1=2, k2=1)": 56802,
+   "ATCS (k1=1, k2=2)": 90020
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 44526,
+   "ATCS (1, 0.5)": 65886,
+   "ATCS (1, 1)": 75511,
+   "ATCS (1, 2)": 90020,
+   "ATCS (2, 0.5)": 61908,
+   "ATCS (2, 1)": 56802,
+   "ATCS (2, 2)": 55199,
+   "ATCS (4, 0.5)": 46008,
+   "ATCS (4, 1)": 45502,
+   "ATCS (4, 2)": 50098
+  },
+  "ig_wt": 35870,
+  "ig_seconds": 6.727930288000039,
+  "lp": [
+   4.15572332510996,
+   0.6104507993466398
+  ],
+  "optimum": 34764
+ },
+ {
+  "instance": "wt_sds_47",
+  "k": 47,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 115063,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 115063,
+  "rules": {
+   "Balanced": 149618,
+   "Priority, then due date": 164572,
+   "EDD": 386570,
+   "SPT": 315360,
+   "Minimum changeover": 285565,
+   "ATCS (k1=2, k2=1)": 115063,
+   "ATCS (k1=1, k2=2)": 127113
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 85928,
+   "ATCS (1, 0.5)": 101110,
+   "ATCS (1, 1)": 121326,
+   "ATCS (1, 2)": 127113,
+   "ATCS (2, 0.5)": 106621,
+   "ATCS (2, 1)": 115063,
+   "ATCS (2, 2)": 110501,
+   "ATCS (4, 0.5)": 86272,
+   "ATCS (4, 1)": 96779,
+   "ATCS (4, 2)": 98096
+  },
+  "ig_wt": 75726,
+  "ig_seconds": 7.331697388000066,
+  "lp": [
+   4.174851309733443,
+   0.6914580849202642
+  ],
+  "optimum": 72853
+ },
+ {
+  "instance": "wt_sds_48",
+  "k": 48,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 114102,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 114102,
+  "rules": {
+   "Balanced": 138884,
+   "Priority, then due date": 173365,
+   "EDD": 456652,
+   "SPT": 361251,
+   "Minimum changeover": 219591,
+   "ATCS (k1=2, k2=1)": 114102,
+   "ATCS (k1=1, k2=2)": 165824
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 83236,
+   "ATCS (1, 0.5)": 149952,
+   "ATCS (1, 1)": 159135,
+   "ATCS (1, 2)": 165824,
+   "ATCS (2, 0.5)": 132648,
+   "ATCS (2, 1)": 114102,
+   "ATCS (2, 2)": 121184,
+   "ATCS (4, 0.5)": 82597,
+   "ATCS (4, 1)": 85584,
+   "ATCS (4, 2)": 91068
+  },
+  "ig_wt": 67693,
+  "ig_seconds": 7.100185018000047,
+  "lp": [
+   4.173578433883887,
+   0.6485385506084552
+  ],
+  "optimum": 64612
+ },
+ {
+  "instance": "wt_sds_49",
+  "k": 49,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 140170,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 140170,
+  "rules": {
+   "Balanced": 149499,
+   "Priority, then due date": 191796,
+   "EDD": 561238,
+   "SPT": 349670,
+   "Minimum changeover": 296101,
+   "ATCS (k1=2, k2=1)": 140170,
+   "ATCS (k1=1, k2=2)": 168762
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 103703,
+   "ATCS (1, 0.5)": 146736,
+   "ATCS (1, 1)": 163287,
+   "ATCS (1, 2)": 168762,
+   "ATCS (2, 0.5)": 147487,
+   "ATCS (2, 1)": 140170,
+   "ATCS (2, 2)": 146130,
+   "ATCS (4, 0.5)": 121143,
+   "ATCS (4, 1)": 109713,
+   "ATCS (4, 2)": 120466
+  },
+  "ig_wt": 80871,
+  "ig_seconds": 6.202582631000041,
+  "lp": [
+   4.174425456149256,
+   0.6811968016453577
+  ],
+  "optimum": 77449
+ },
+ {
+  "instance": "wt_sds_50",
+  "k": 50,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 64719,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 64719,
+  "rules": {
+   "Balanced": 77529,
+   "Priority, then due date": 98804,
+   "EDD": 339440,
+   "SPT": 235289,
+   "Minimum changeover": 204029,
+   "ATCS (k1=2, k2=1)": 64719,
+   "ATCS (k1=1, k2=2)": 91304
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 48962,
+   "ATCS (1, 0.5)": 69502,
+   "ATCS (1, 1)": 83710,
+   "ATCS (1, 2)": 91304,
+   "ATCS (2, 0.5)": 56967,
+   "ATCS (2, 1)": 64719,
+   "ATCS (2, 2)": 67398,
+   "ATCS (4, 0.5)": 43285,
+   "ATCS (4, 1)": 45595,
+   "ATCS (4, 2)": 47220
+  },
+  "ig_wt": 34194,
+  "ig_seconds": 6.015292487000124,
+  "lp": [
+   4.163642384127549,
+   0.6246039278754324
+  ],
+  "optimum": 31092
+ },
+ {
+  "instance": "wt_sds_51",
+  "k": 51,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 254363,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 109743,
+  "rules": {
+   "Balanced": 178284,
+   "Priority, then due date": 277770,
+   "EDD": 726809,
+   "SPT": 681672,
+   "Minimum changeover": 254363,
+   "ATCS (k1=2, k2=1)": 109743,
+   "ATCS (k1=1, k2=2)": 181433
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 79958,
+   "ATCS (1, 0.5)": 114632,
+   "ATCS (1, 1)": 123060,
+   "ATCS (1, 2)": 181433,
+   "ATCS (2, 0.5)": 90742,
+   "ATCS (2, 1)": 109743,
+   "ATCS (2, 2)": 150676,
+   "ATCS (4, 0.5)": 85270,
+   "ATCS (4, 1)": 85238,
+   "ATCS (4, 2)": 115727
+  },
+  "ig_wt": 52662,
+  "ig_seconds": 6.9589992139999595,
+  "lp": [
+   4.674965972974533,
+   0.393368151388773
+  ],
+  "optimum": 49208
+ },
+ {
+  "instance": "wt_sds_52",
+  "k": 52,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 371426,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 196023,
+  "rules": {
+   "Balanced": 272178,
+   "Priority, then due date": 466876,
+   "EDD": 1033455,
+   "SPT": 760845,
+   "Minimum changeover": 371426,
+   "ATCS (k1=2, k2=1)": 196023,
+   "ATCS (k1=1, k2=2)": 290744
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 123850,
+   "ATCS (1, 0.5)": 181996,
+   "ATCS (1, 1)": 207269,
+   "ATCS (1, 2)": 290744,
+   "ATCS (2, 0.5)": 152871,
+   "ATCS (2, 1)": 196023,
+   "ATCS (2, 2)": 254284,
+   "ATCS (4, 0.5)": 137541,
+   "ATCS (4, 1)": 163062,
+   "ATCS (4, 2)": 188312
+  },
+  "ig_wt": 116609,
+  "ig_seconds": 6.654586365000114,
+  "lp": [
+   4.680607024091952,
+   0.38836643332067206
+  ],
+  "optimum": 93045
+ },
+ {
+  "instance": "wt_sds_53",
+  "k": 53,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 277690,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 197212,
+  "rules": {
+   "Balanced": 259621,
+   "Priority, then due date": 408758,
+   "EDD": 669167,
+   "SPT": 915560,
+   "Minimum changeover": 277690,
+   "ATCS (k1=2, k2=1)": 197212,
+   "ATCS (k1=1, k2=2)": 256746
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 145818,
+   "ATCS (1, 0.5)": 200449,
+   "ATCS (1, 1)": 241327,
+   "ATCS (1, 2)": 256746,
+   "ATCS (2, 0.5)": 152970,
+   "ATCS (2, 1)": 197212,
+   "ATCS (2, 2)": 233908,
+   "ATCS (4, 0.5)": 141828,
+   "ATCS (4, 1)": 137676,
+   "ATCS (4, 2)": 165944
+  },
+  "ig_wt": 106135,
+  "ig_seconds": 6.625262535000047,
+  "lp": [
+   4.667504128469938,
+   0.3720610519944913
+  ],
+  "optimum": 84841
+ },
+ {
+  "instance": "wt_sds_54",
+  "k": 54,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 284224,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 197258,
+  "rules": {
+   "Balanced": 302514,
+   "Priority, then due date": 396995,
+   "EDD": 776257,
+   "SPT": 928120,
+   "Minimum changeover": 284224,
+   "ATCS (k1=2, k2=1)": 197258,
+   "ATCS (k1=1, k2=2)": 284412
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 155764,
+   "ATCS (1, 0.5)": 203583,
+   "ATCS (1, 1)": 235667,
+   "ATCS (1, 2)": 284412,
+   "ATCS (2, 0.5)": 157486,
+   "ATCS (2, 1)": 197258,
+   "ATCS (2, 2)": 210661,
+   "ATCS (4, 0.5)": 160611,
+   "ATCS (4, 1)": 173671,
+   "ATCS (4, 2)": 193949
+  },
+  "ig_wt": 130597,
+  "ig_seconds": 6.661516082999924,
+  "lp": [
+   4.676734000295175,
+   0.4131286743215642
+  ],
+  "optimum": 118809
+ },
+ {
+  "instance": "wt_sds_55",
+  "k": 55,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 202632,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 146032,
+  "rules": {
+   "Balanced": 184326,
+   "Priority, then due date": 387236,
+   "EDD": 826954,
+   "SPT": 723616,
+   "Minimum changeover": 202632,
+   "ATCS (k1=2, k2=1)": 146032,
+   "ATCS (k1=1, k2=2)": 234482
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 109738,
+   "ATCS (1, 0.5)": 152842,
+   "ATCS (1, 1)": 177310,
+   "ATCS (1, 2)": 234482,
+   "ATCS (2, 0.5)": 119573,
+   "ATCS (2, 1)": 146032,
+   "ATCS (2, 2)": 190702,
+   "ATCS (4, 0.5)": 101572,
+   "ATCS (4, 1)": 113928,
+   "ATCS (4, 2)": 140478
+  },
+  "ig_wt": 70448,
+  "ig_seconds": 7.284502239999938,
+  "lp": [
+   4.659206954635662,
+   0.3751858387007601
+  ],
+  "optimum": 64315
+ },
+ {
+  "instance": "wt_sds_56",
+  "k": 56,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 300945,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 155103,
+  "rules": {
+   "Balanced": 217338,
+   "Priority, then due date": 399767,
+   "EDD": 670879,
+   "SPT": 776735,
+   "Minimum changeover": 300945,
+   "ATCS (k1=2, k2=1)": 155103,
+   "ATCS (k1=1, k2=2)": 262178
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 130035,
+   "ATCS (1, 0.5)": 155738,
+   "ATCS (1, 1)": 183519,
+   "ATCS (1, 2)": 262178,
+   "ATCS (2, 0.5)": 139131,
+   "ATCS (2, 1)": 155103,
+   "ATCS (2, 2)": 163747,
+   "ATCS (4, 0.5)": 118822,
+   "ATCS (4, 1)": 129425,
+   "ATCS (4, 2)": 163644
+  },
+  "ig_wt": 95969,
+  "ig_seconds": 7.750424142999918,
+  "lp": [
+   4.684449315529916,
+   0.4137137549561821
+  ],
+  "optimum": 74889
+ },
+ {
+  "instance": "wt_sds_57",
+  "k": 57,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 253449,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 140949,
+  "rules": {
+   "Balanced": 229182,
+   "Priority, then due date": 425467,
+   "EDD": 716442,
+   "SPT": 817123,
+   "Minimum changeover": 253449,
+   "ATCS (k1=2, k2=1)": 140949,
+   "ATCS (k1=1, k2=2)": 166238
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 94719,
+   "ATCS (1, 0.5)": 149150,
+   "ATCS (1, 1)": 162978,
+   "ATCS (1, 2)": 166238,
+   "ATCS (2, 0.5)": 111370,
+   "ATCS (2, 1)": 140949,
+   "ATCS (2, 2)": 151611,
+   "ATCS (4, 0.5)": 101957,
+   "ATCS (4, 1)": 110795,
+   "ATCS (4, 2)": 159957
+  },
+  "ig_wt": 74741,
+  "ig_seconds": 6.630857268999989,
+  "lp": [
+   4.6571039276037896,
+   0.36992910006602187
+  ],
+  "optimum": 63514
+ },
+ {
+  "instance": "wt_sds_58",
+  "k": 58,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 220864,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 134903,
+  "rules": {
+   "Balanced": 157992,
+   "Priority, then due date": 276712,
+   "EDD": 669616,
+   "SPT": 677969,
+   "Minimum changeover": 220864,
+   "ATCS (k1=2, k2=1)": 134903,
+   "ATCS (k1=1, k2=2)": 177131
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 76225,
+   "ATCS (1, 0.5)": 133459,
+   "ATCS (1, 1)": 149067,
+   "ATCS (1, 2)": 177131,
+   "ATCS (2, 0.5)": 91879,
+   "ATCS (2, 1)": 134903,
+   "ATCS (2, 2)": 164815,
+   "ATCS (4, 0.5)": 96813,
+   "ATCS (4, 1)": 111688,
+   "ATCS (4, 2)": 139533
+  },
+  "ig_wt": 53099,
+  "ig_seconds": 6.18982759000005,
+  "lp": [
+   4.669196695482481,
+   0.3616825024433555
+  ],
+  "optimum": 45322
+ },
+ {
+  "instance": "wt_sds_59",
+  "k": 59,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 254069,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 106828,
+  "rules": {
+   "Balanced": 168746,
+   "Priority, then due date": 275247,
+   "EDD": 644827,
+   "SPT": 596272,
+   "Minimum changeover": 254069,
+   "ATCS (k1=2, k2=1)": 106828,
+   "ATCS (k1=1, k2=2)": 171014
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 79799,
+   "ATCS (1, 0.5)": 135228,
+   "ATCS (1, 1)": 138162,
+   "ATCS (1, 2)": 171014,
+   "ATCS (2, 0.5)": 87338,
+   "ATCS (2, 1)": 106828,
+   "ATCS (2, 2)": 137266,
+   "ATCS (4, 0.5)": 94128,
+   "ATCS (4, 1)": 104512,
+   "ATCS (4, 2)": 96049
+  },
+  "ig_wt": 63138,
+  "ig_seconds": 6.822285929999907,
+  "lp": [
+   4.67230119715926,
+   0.3919663255976574
+  ],
+  "optimum": 50999
+ },
+ {
+  "instance": "wt_sds_60",
+  "k": 60,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 246158,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 163238,
+  "rules": {
+   "Balanced": 192473,
+   "Priority, then due date": 377973,
+   "EDD": 841731,
+   "SPT": 753552,
+   "Minimum changeover": 246158,
+   "ATCS (k1=2, k2=1)": 163238,
+   "ATCS (k1=1, k2=2)": 207116
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 93987,
+   "ATCS (1, 0.5)": 152575,
+   "ATCS (1, 1)": 181141,
+   "ATCS (1, 2)": 207116,
+   "ATCS (2, 0.5)": 129822,
+   "ATCS (2, 1)": 163238,
+   "ATCS (2, 2)": 190279,
+   "ATCS (4, 0.5)": 106917,
+   "ATCS (4, 1)": 110534,
+   "ATCS (4, 2)": 141539
+  },
+  "ig_wt": 74059,
+  "ig_seconds": 7.112544066000055,
+  "lp": [
+   4.663965936964819,
+   0.3658049433140419
+  ],
+  "optimum": 60765
+ },
+ {
+  "instance": "wt_sds_61",
+  "k": 61,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 107397,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 107397,
+  "rules": {
+   "Balanced": 198650,
+   "Priority, then due date": 231727,
+   "EDD": 408353,
+   "SPT": 420011,
+   "Minimum changeover": 327981,
+   "ATCS (k1=2, k2=1)": 107397,
+   "ATCS (k1=1, k2=2)": 130668
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 99240,
+   "ATCS (1, 0.5)": 135285,
+   "ATCS (1, 1)": 124031,
+   "ATCS (1, 2)": 130668,
+   "ATCS (2, 0.5)": 106064,
+   "ATCS (2, 1)": 107397,
+   "ATCS (2, 2)": 127033,
+   "ATCS (4, 0.5)": 100026,
+   "ATCS (4, 1)": 91365,
+   "ATCS (4, 2)": 96052
+  },
+  "ig_wt": 81785,
+  "ig_seconds": 6.293231833999926,
+  "lp": [
+   3.716549651362188,
+   0.6829123307877774
+  ],
+  "optimum": 75916
+ },
+ {
+  "instance": "wt_sds_62",
+  "k": 62,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 72760,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 72760,
+  "rules": {
+   "Balanced": 200991,
+   "Priority, then due date": 245743,
+   "EDD": 373413,
+   "SPT": 468022,
+   "Minimum changeover": 284201,
+   "ATCS (k1=2, k2=1)": 72760,
+   "ATCS (k1=1, k2=2)": 87209
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 61792,
+   "ATCS (1, 0.5)": 85259,
+   "ATCS (1, 1)": 83393,
+   "ATCS (1, 2)": 87209,
+   "ATCS (2, 0.5)": 70555,
+   "ATCS (2, 1)": 72760,
+   "ATCS (2, 2)": 73617,
+   "ATCS (4, 0.5)": 67910,
+   "ATCS (4, 1)": 62826,
+   "ATCS (4, 2)": 73561
+  },
+  "ig_wt": 47245,
+  "ig_seconds": 8.064463242000102,
+  "lp": [
+   3.6531674596794055,
+   0.6340167292319883
+  ],
+  "optimum": 44769
+ },
+ {
+  "instance": "wt_sds_63",
+  "k": 63,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 122029,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 122029,
+  "rules": {
+   "Balanced": 228334,
+   "Priority, then due date": 286777,
+   "EDD": 408523,
+   "SPT": 476749,
+   "Minimum changeover": 307086,
+   "ATCS (k1=2, k2=1)": 122029,
+   "ATCS (k1=1, k2=2)": 132691
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 95164,
+   "ATCS (1, 0.5)": 127082,
+   "ATCS (1, 1)": 110002,
+   "ATCS (1, 2)": 132691,
+   "ATCS (2, 0.5)": 93273,
+   "ATCS (2, 1)": 122029,
+   "ATCS (2, 2)": 119479,
+   "ATCS (4, 0.5)": 94414,
+   "ATCS (4, 1)": 91616,
+   "ATCS (4, 2)": 111239
+  },
+  "ig_wt": 82950,
+  "ig_seconds": 6.8841626860000815,
+  "lp": [
+   3.7222860980273476,
+   0.6730105038809188
+  ],
+  "optimum": 75317
+ },
+ {
+  "instance": "wt_sds_64",
+  "k": 64,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 121736,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 121736,
+  "rules": {
+   "Balanced": 242365,
+   "Priority, then due date": 299525,
+   "EDD": 416012,
+   "SPT": 599126,
+   "Minimum changeover": 374914,
+   "ATCS (k1=2, k2=1)": 121736,
+   "ATCS (k1=1, k2=2)": 148716
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 113819,
+   "ATCS (1, 0.5)": 141283,
+   "ATCS (1, 1)": 129796,
+   "ATCS (1, 2)": 148716,
+   "ATCS (2, 0.5)": 113143,
+   "ATCS (2, 1)": 121736,
+   "ATCS (2, 2)": 127304,
+   "ATCS (4, 0.5)": 116071,
+   "ATCS (4, 1)": 111742,
+   "ATCS (4, 2)": 127352
+  },
+  "ig_wt": 95262,
+  "ig_seconds": 6.849233808000008,
+  "lp": [
+   3.7146180299277756,
+   0.7046911480900281
+  ],
+  "optimum": 92572
+ },
+ {
+  "instance": "wt_sds_65",
+  "k": 65,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 168462,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 168462,
+  "rules": {
+   "Balanced": 288321,
+   "Priority, then due date": 350843,
+   "EDD": 532816,
+   "SPT": 618801,
+   "Minimum changeover": 426356,
+   "ATCS (k1=2, k2=1)": 168462,
+   "ATCS (k1=1, k2=2)": 173216
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 148015,
+   "ATCS (1, 0.5)": 178049,
+   "ATCS (1, 1)": 173306,
+   "ATCS (1, 2)": 173216,
+   "ATCS (2, 0.5)": 167723,
+   "ATCS (2, 1)": 168462,
+   "ATCS (2, 2)": 170201,
+   "ATCS (4, 0.5)": 147128,
+   "ATCS (4, 1)": 151065,
+   "ATCS (4, 2)": 158573
+  },
+  "ig_wt": 132385,
+  "ig_seconds": 6.327917946999833,
+  "lp": [
+   3.7666209194013103,
+   0.7679831250759565
+  ],
+  "optimum": 126696
+ },
+ {
+  "instance": "wt_sds_66",
+  "k": 66,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 102753,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 102753,
+  "rules": {
+   "Balanced": 202840,
+   "Priority, then due date": 252955,
+   "EDD": 404037,
+   "SPT": 538432,
+   "Minimum changeover": 388106,
+   "ATCS (k1=2, k2=1)": 102753,
+   "ATCS (k1=1, k2=2)": 114361
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 81206,
+   "ATCS (1, 0.5)": 115754,
+   "ATCS (1, 1)": 108861,
+   "ATCS (1, 2)": 114361,
+   "ATCS (2, 0.5)": 124580,
+   "ATCS (2, 1)": 102753,
+   "ATCS (2, 2)": 104180,
+   "ATCS (4, 0.5)": 81330,
+   "ATCS (4, 1)": 79431,
+   "ATCS (4, 2)": 94281
+  },
+  "ig_wt": 65108,
+  "ig_seconds": 6.255494505000115,
+  "lp": [
+   3.6860225639018163,
+   0.6570094022207048
+  ],
+  "optimum": 59685
+ },
+ {
+  "instance": "wt_sds_67",
+  "k": 67,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 54936,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 54936,
+  "rules": {
+   "Balanced": 205716,
+   "Priority, then due date": 268649,
+   "EDD": 365370,
+   "SPT": 471426,
+   "Minimum changeover": 259642,
+   "ATCS (k1=2, k2=1)": 54936,
+   "ATCS (k1=1, k2=2)": 76217
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 54773,
+   "ATCS (1, 0.5)": 63364,
+   "ATCS (1, 1)": 60943,
+   "ATCS (1, 2)": 76217,
+   "ATCS (2, 0.5)": 67121,
+   "ATCS (2, 1)": 54936,
+   "ATCS (2, 2)": 71548,
+   "ATCS (4, 0.5)": 52989,
+   "ATCS (4, 1)": 50891,
+   "ATCS (4, 2)": 56997
+  },
+  "ig_wt": 32467,
+  "ig_seconds": 6.804411785999946,
+  "lp": [
+   3.6787078438018224,
+   0.6449963530309659
+  ],
+  "optimum": 29390
+ },
+ {
+  "instance": "wt_sds_68",
+  "k": 68,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 61283,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 61283,
+  "rules": {
+   "Balanced": 225022,
+   "Priority, then due date": 285603,
+   "EDD": 326142,
+   "SPT": 408602,
+   "Minimum changeover": 327794,
+   "ATCS (k1=2, k2=1)": 61283,
+   "ATCS (k1=1, k2=2)": 78891
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 35220,
+   "ATCS (1, 0.5)": 54729,
+   "ATCS (1, 1)": 79526,
+   "ATCS (1, 2)": 78891,
+   "ATCS (2, 0.5)": 40832,
+   "ATCS (2, 1)": 61283,
+   "ATCS (2, 2)": 72919,
+   "ATCS (4, 0.5)": 35350,
+   "ATCS (4, 1)": 35225,
+   "ATCS (4, 2)": 49669
+  },
+  "ig_wt": 22637,
+  "ig_seconds": 6.660393972000065,
+  "lp": [
+   3.6599773750606275,
+   0.6112637171905859
+  ],
+  "optimum": 22120
+ },
+ {
+  "instance": "wt_sds_69",
+  "k": 69,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 97611,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 97611,
+  "rules": {
+   "Balanced": 230542,
+   "Priority, then due date": 296523,
+   "EDD": 447881,
+   "SPT": 500651,
+   "Minimum changeover": 435866,
+   "ATCS (k1=2, k2=1)": 97611,
+   "ATCS (k1=1, k2=2)": 109820
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 96792,
+   "ATCS (1, 0.5)": 102151,
+   "ATCS (1, 1)": 106416,
+   "ATCS (1, 2)": 109820,
+   "ATCS (2, 0.5)": 101106,
+   "ATCS (2, 1)": 97611,
+   "ATCS (2, 2)": 105885,
+   "ATCS (4, 0.5)": 85047,
+   "ATCS (4, 1)": 96182,
+   "ATCS (4, 2)": 110491
+  },
+  "ig_wt": 72388,
+  "ig_seconds": 7.418735577999996,
+  "lp": [
+   3.721867274850476,
+   0.6869706787889773
+  ],
+  "optimum": 71118
+ },
+ {
+  "instance": "wt_sds_70",
+  "k": 70,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 101882,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 101882,
+  "rules": {
+   "Balanced": 210114,
+   "Priority, then due date": 266229,
+   "EDD": 472925,
+   "SPT": 522613,
+   "Minimum changeover": 282218,
+   "ATCS (k1=2, k2=1)": 101882,
+   "ATCS (k1=1, k2=2)": 134408
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 91466,
+   "ATCS (1, 0.5)": 131057,
+   "ATCS (1, 1)": 129004,
+   "ATCS (1, 2)": 134408,
+   "ATCS (2, 0.5)": 98403,
+   "ATCS (2, 1)": 101882,
+   "ATCS (2, 2)": 114302,
+   "ATCS (4, 0.5)": 86893,
+   "ATCS (4, 1)": 99789,
+   "ATCS (4, 2)": 102511
+  },
+  "ig_wt": 79428,
+  "ig_seconds": 6.983188076000033,
+  "lp": [
+   3.7167475203782265,
+   0.7252339654418483
+  ],
+  "optimum": 75102
+ },
+ {
+  "instance": "wt_sds_71",
+  "k": 71,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 372947,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 225798,
+  "rules": {
+   "Balanced": 386812,
+   "Priority, then due date": 542119,
+   "EDD": 839902,
+   "SPT": 946484,
+   "Minimum changeover": 372947,
+   "ATCS (k1=2, k2=1)": 225798,
+   "ATCS (k1=1, k2=2)": 266153
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 190516,
+   "ATCS (1, 0.5)": 236815,
+   "ATCS (1, 1)": 266685,
+   "ATCS (1, 2)": 266153,
+   "ATCS (2, 0.5)": 206893,
+   "ATCS (2, 1)": 225798,
+   "ATCS (2, 2)": 260001,
+   "ATCS (4, 0.5)": 187711,
+   "ATCS (4, 1)": 175510,
+   "ATCS (4, 2)": 221979
+  },
+  "ig_wt": 157380,
+  "ig_seconds": 6.818972343000041,
+  "lp": [
+   4.20667825607662,
+   0.4311792454437383
+  ],
+  "optimum": 145007
+ },
+ {
+  "instance": "wt_sds_72",
+  "k": 72,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 275911,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 178010,
+  "rules": {
+   "Balanced": 300834,
+   "Priority, then due date": 455884,
+   "EDD": 854667,
+   "SPT": 786637,
+   "Minimum changeover": 275911,
+   "ATCS (k1=2, k2=1)": 178010,
+   "ATCS (k1=1, k2=2)": 254982
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 86645,
+   "ATCS (1, 0.5)": 202298,
+   "ATCS (1, 1)": 238921,
+   "ATCS (1, 2)": 254982,
+   "ATCS (2, 0.5)": 144576,
+   "ATCS (2, 1)": 178010,
+   "ATCS (2, 2)": 217567,
+   "ATCS (4, 0.5)": 92748,
+   "ATCS (4, 1)": 103928,
+   "ATCS (4, 2)": 186602
+  },
+  "ig_wt": 55556,
+  "ig_seconds": 6.84924625199983,
+  "lp": [
+   4.168872726396394,
+   0.373624062871786
+  ],
+  "optimum": 43286
+ },
+ {
+  "instance": "wt_sds_73",
+  "k": 73,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 260571,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 73083,
+  "rules": {
+   "Balanced": 230508,
+   "Priority, then due date": 362410,
+   "EDD": 601672,
+   "SPT": 705480,
+   "Minimum changeover": 260571,
+   "ATCS (k1=2, k2=1)": 73083,
+   "ATCS (k1=1, k2=2)": 134611
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 45929,
+   "ATCS (1, 0.5)": 99859,
+   "ATCS (1, 1)": 125987,
+   "ATCS (1, 2)": 134611,
+   "ATCS (2, 0.5)": 71151,
+   "ATCS (2, 1)": 73083,
+   "ATCS (2, 2)": 130399,
+   "ATCS (4, 0.5)": 53489,
+   "ATCS (4, 1)": 71150,
+   "ATCS (4, 2)": 118086
+  },
+  "ig_wt": 38885,
+  "ig_seconds": 6.498709583999926,
+  "lp": [
+   4.215281016888791,
+   0.37353219386413505
+  ],
+  "optimum": 28785
+ },
+ {
+  "instance": "wt_sds_74",
+  "k": 74,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 306972,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 128471,
+  "rules": {
+   "Balanced": 316687,
+   "Priority, then due date": 440423,
+   "EDD": 678313,
+   "SPT": 896667,
+   "Minimum changeover": 306972,
+   "ATCS (k1=2, k2=1)": 128471,
+   "ATCS (k1=1, k2=2)": 202172
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 72590,
+   "ATCS (1, 0.5)": 120537,
+   "ATCS (1, 1)": 140720,
+   "ATCS (1, 2)": 202172,
+   "ATCS (2, 0.5)": 81791,
+   "ATCS (2, 1)": 128471,
+   "ATCS (2, 2)": 150003,
+   "ATCS (4, 0.5)": 73173,
+   "ATCS (4, 1)": 70386,
+   "ATCS (4, 2)": 134794
+  },
+  "ig_wt": 38114,
+  "ig_seconds": 6.029166189999842,
+  "lp": [
+   4.1920803798129835,
+   0.37774866885066216
+  ],
+  "optimum": 29777
+ },
+ {
+  "instance": "wt_sds_75",
+  "k": 75,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 246140,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 72048,
+  "rules": {
+   "Balanced": 181077,
+   "Priority, then due date": 273212,
+   "EDD": 501325,
+   "SPT": 628771,
+   "Minimum changeover": 246140,
+   "ATCS (k1=2, k2=1)": 72048,
+   "ATCS (k1=1, k2=2)": 119187
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 42605,
+   "ATCS (1, 0.5)": 82724,
+   "ATCS (1, 1)": 102518,
+   "ATCS (1, 2)": 119187,
+   "ATCS (2, 0.5)": 61605,
+   "ATCS (2, 1)": 72048,
+   "ATCS (2, 2)": 106356,
+   "ATCS (4, 0.5)": 47958,
+   "ATCS (4, 1)": 75445,
+   "ATCS (4, 2)": 57378
+  },
+  "ig_wt": 24444,
+  "ig_seconds": 6.378296477000049,
+  "lp": [
+   4.1414195267838245,
+   0.3601539790362628
+  ],
+  "optimum": 21602
+ },
+ {
+  "instance": "wt_sds_76",
+  "k": 76,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 287751,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 198188,
+  "rules": {
+   "Balanced": 353389,
+   "Priority, then due date": 407437,
+   "EDD": 856874,
+   "SPT": 672492,
+   "Minimum changeover": 287751,
+   "ATCS (k1=2, k2=1)": 198188,
+   "ATCS (k1=1, k2=2)": 246741
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 104340,
+   "ATCS (1, 0.5)": 181141,
+   "ATCS (1, 1)": 210383,
+   "ATCS (1, 2)": 246741,
+   "ATCS (2, 0.5)": 136164,
+   "ATCS (2, 1)": 198188,
+   "ATCS (2, 2)": 238729,
+   "ATCS (4, 0.5)": 108660,
+   "ATCS (4, 1)": 111510,
+   "ATCS (4, 2)": 134062
+  },
+  "ig_wt": 65784,
+  "ig_seconds": 6.22325418499986,
+  "lp": [
+   4.200703968434645,
+   0.4071027157376222
+  ],
+  "optimum": 53555
+ },
+ {
+  "instance": "wt_sds_77",
+  "k": 77,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 254479,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 114158,
+  "rules": {
+   "Balanced": 201695,
+   "Priority, then due date": 274476,
+   "EDD": 734777,
+   "SPT": 581370,
+   "Minimum changeover": 254479,
+   "ATCS (k1=2, k2=1)": 114158,
+   "ATCS (k1=1, k2=2)": 173432
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 74785,
+   "ATCS (1, 0.5)": 114212,
+   "ATCS (1, 1)": 137098,
+   "ATCS (1, 2)": 173432,
+   "ATCS (2, 0.5)": 97247,
+   "ATCS (2, 1)": 114158,
+   "ATCS (2, 2)": 136430,
+   "ATCS (4, 0.5)": 61987,
+   "ATCS (4, 1)": 75839,
+   "ATCS (4, 2)": 111870
+  },
+  "ig_wt": 39957,
+  "ig_seconds": 6.582271278999997,
+  "lp": [
+   4.211776236235777,
+   0.4004614164782293
+  ],
+  "optimum": 31817
+ },
+ {
+  "instance": "wt_sds_78",
+  "k": 78,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 279234,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 72517,
+  "rules": {
+   "Balanced": 206615,
+   "Priority, then due date": 252625,
+   "EDD": 731738,
+   "SPT": 567178,
+   "Minimum changeover": 279234,
+   "ATCS (k1=2, k2=1)": 72517,
+   "ATCS (k1=1, k2=2)": 124927
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 42865,
+   "ATCS (1, 0.5)": 72624,
+   "ATCS (1, 1)": 89834,
+   "ATCS (1, 2)": 124927,
+   "ATCS (2, 0.5)": 59514,
+   "ATCS (2, 1)": 72517,
+   "ATCS (2, 2)": 96007,
+   "ATCS (4, 0.5)": 44607,
+   "ATCS (4, 1)": 48563,
+   "ATCS (4, 2)": 68763
+  },
+  "ig_wt": 25704,
+  "ig_seconds": 5.528792218000035,
+  "lp": [
+   4.208918157417596,
+   0.39792390342709905
+  ],
+  "optimum": 19462
+ },
+ {
+  "instance": "wt_sds_79",
+  "k": 79,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 477449,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 179822,
+  "rules": {
+   "Balanced": 417971,
+   "Priority, then due date": 544959,
+   "EDD": 978931,
+   "SPT": 1168241,
+   "Minimum changeover": 477449,
+   "ATCS (k1=2, k2=1)": 179822,
+   "ATCS (k1=1, k2=2)": 266514
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 143111,
+   "ATCS (1, 0.5)": 197173,
+   "ATCS (1, 1)": 241491,
+   "ATCS (1, 2)": 266514,
+   "ATCS (2, 0.5)": 173609,
+   "ATCS (2, 1)": 179822,
+   "ATCS (2, 2)": 226733,
+   "ATCS (4, 0.5)": 156807,
+   "ATCS (4, 1)": 161374,
+   "ATCS (4, 2)": 226393
+  },
+  "ig_wt": 129946,
+  "ig_seconds": 6.880647737000118,
+  "lp": [
+   4.241529826862311,
+   0.4207437785601401
+  ],
+  "optimum": 114999
+ },
+ {
+  "instance": "wt_sds_80",
+  "k": 80,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 259717,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 94421,
+  "rules": {
+   "Balanced": 358021,
+   "Priority, then due date": 503583,
+   "EDD": 662826,
+   "SPT": 846860,
+   "Minimum changeover": 259717,
+   "ATCS (k1=2, k2=1)": 94421,
+   "ATCS (k1=1, k2=2)": 221877
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 53457,
+   "ATCS (1, 0.5)": 109696,
+   "ATCS (1, 1)": 139909,
+   "ATCS (1, 2)": 221877,
+   "ATCS (2, 0.5)": 97187,
+   "ATCS (2, 1)": 94421,
+   "ATCS (2, 2)": 168922,
+   "ATCS (4, 0.5)": 69714,
+   "ATCS (4, 1)": 86489,
+   "ATCS (4, 2)": 120543
+  },
+  "ig_wt": 32437,
+  "ig_seconds": 5.908591572999967,
+  "lp": [
+   4.173066819190704,
+   0.3533124364589992
+  ],
+  "optimum": 18157
+ },
+ {
+  "instance": "wt_sds_81",
+  "k": 81,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 401291,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 401291,
+  "rules": {
+   "Balanced": 485462,
+   "Priority, then due date": 530123,
+   "EDD": 909913,
+   "SPT": 841571,
+   "Minimum changeover": 793514,
+   "ATCS (k1=2, k2=1)": 401291,
+   "ATCS (k1=1, k2=2)": 417034
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 404367,
+   "ATCS (1, 0.5)": 410652,
+   "ATCS (1, 1)": 432705,
+   "ATCS (1, 2)": 417034,
+   "ATCS (2, 0.5)": 409887,
+   "ATCS (2, 1)": 401291,
+   "ATCS (2, 2)": 402405,
+   "ATCS (4, 0.5)": 401258,
+   "ATCS (4, 1)": 395567,
+   "ATCS (4, 2)": 406265
+  },
+  "ig_wt": 391062,
+  "ig_seconds": 7.913921971000036,
+  "lp": [
+   4.219931389780246,
+   0.885132724024497
+  ],
+  "optimum": 383485
+ },
+ {
+  "instance": "wt_sds_82",
+  "k": 82,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 427575,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 427575,
+  "rules": {
+   "Balanced": 485664,
+   "Priority, then due date": 564035,
+   "EDD": 971442,
+   "SPT": 889222,
+   "Minimum changeover": 735315,
+   "ATCS (k1=2, k2=1)": 427575,
+   "ATCS (k1=1, k2=2)": 438597
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 429017,
+   "ATCS (1, 0.5)": 433728,
+   "ATCS (1, 1)": 428135,
+   "ATCS (1, 2)": 438597,
+   "ATCS (2, 0.5)": 431654,
+   "ATCS (2, 1)": 427575,
+   "ATCS (2, 2)": 438597,
+   "ATCS (4, 0.5)": 431654,
+   "ATCS (4, 1)": 424699,
+   "ATCS (4, 2)": 429597
+  },
+  "ig_wt": 417777,
+  "ig_seconds": 6.898317282999869,
+  "lp": [
+   4.253196944778482,
+   0.9105613037254162
+  ],
+  "optimum": 409479
+ },
+ {
+  "instance": "wt_sds_83",
+  "k": 83,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 475273,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 475273,
+  "rules": {
+   "Balanced": 569182,
+   "Priority, then due date": 653569,
+   "EDD": 984951,
+   "SPT": 893450,
+   "Minimum changeover": 739884,
+   "ATCS (k1=2, k2=1)": 475273,
+   "ATCS (k1=1, k2=2)": 491079
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 480103,
+   "ATCS (1, 0.5)": 483182,
+   "ATCS (1, 1)": 475273,
+   "ATCS (1, 2)": 491079,
+   "ATCS (2, 0.5)": 481421,
+   "ATCS (2, 1)": 475273,
+   "ATCS (2, 2)": 493035,
+   "ATCS (4, 0.5)": 486572,
+   "ATCS (4, 1)": 477604,
+   "ATCS (4, 2)": 487230
+  },
+  "ig_wt": 468920,
+  "ig_seconds": 7.187223232999941,
+  "lp": [
+   4.197602754560269,
+   0.8927983075647864
+  ],
+  "optimum": 458752
+ },
+ {
+  "instance": "wt_sds_84",
+  "k": 84,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 340060,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 340060,
+  "rules": {
+   "Balanced": 403675,
+   "Priority, then due date": 443295,
+   "EDD": 821753,
+   "SPT": 686512,
+   "Minimum changeover": 633488,
+   "ATCS (k1=2, k2=1)": 340060,
+   "ATCS (k1=1, k2=2)": 341617
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 340970,
+   "ATCS (1, 0.5)": 350604,
+   "ATCS (1, 1)": 345068,
+   "ATCS (1, 2)": 341617,
+   "ATCS (2, 0.5)": 350604,
+   "ATCS (2, 1)": 340060,
+   "ATCS (2, 2)": 347934,
+   "ATCS (4, 0.5)": 349107,
+   "ATCS (4, 1)": 340870,
+   "ATCS (4, 2)": 338536
+  },
+  "ig_wt": 330692,
+  "ig_seconds": 6.940457380999987,
+  "lp": [
+   4.17676668438162,
+   0.8958063604074296
+  ],
+  "optimum": 329670
+ },
+ {
+  "instance": "wt_sds_85",
+  "k": 85,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 574359,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 574359,
+  "rules": {
+   "Balanced": 680241,
+   "Priority, then due date": 743640,
+   "EDD": 1047605,
+   "SPT": 936142,
+   "Minimum changeover": 882042,
+   "ATCS (k1=2, k2=1)": 574359,
+   "ATCS (k1=1, k2=2)": 589871
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 570573,
+   "ATCS (1, 0.5)": 586379,
+   "ATCS (1, 1)": 589745,
+   "ATCS (1, 2)": 589871,
+   "ATCS (2, 0.5)": 577632,
+   "ATCS (2, 1)": 574359,
+   "ATCS (2, 2)": 580304,
+   "ATCS (4, 0.5)": 584991,
+   "ATCS (4, 1)": 576891,
+   "ATCS (4, 2)": 580325
+  },
+  "ig_wt": 561125,
+  "ig_seconds": 6.587005001999842,
+  "lp": [
+   4.267982370947464,
+   0.9385347323257354
+  ],
+  "optimum": 554766
+ },
+ {
+  "instance": "wt_sds_86",
+  "k": 86,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 370311,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 370311,
+  "rules": {
+   "Balanced": 460281,
+   "Priority, then due date": 501357,
+   "EDD": 843681,
+   "SPT": 676422,
+   "Minimum changeover": 569406,
+   "ATCS (k1=2, k2=1)": 370311,
+   "ATCS (k1=1, k2=2)": 412368
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 370407,
+   "ATCS (1, 0.5)": 403801,
+   "ATCS (1, 1)": 398380,
+   "ATCS (1, 2)": 412368,
+   "ATCS (2, 0.5)": 369642,
+   "ATCS (2, 1)": 370311,
+   "ATCS (2, 2)": 387922,
+   "ATCS (4, 0.5)": 369642,
+   "ATCS (4, 1)": 372509,
+   "ATCS (4, 2)": 382435
+  },
+  "ig_wt": 365516,
+  "ig_seconds": 7.172108108000202,
+  "lp": [
+   4.164279823007434,
+   0.8615810613542303
+  ],
+  "optimum": 361417
+ },
+ {
+  "instance": "wt_sds_87",
+  "k": 87,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 421239,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 421239,
+  "rules": {
+   "Balanced": 524228,
+   "Priority, then due date": 540352,
+   "EDD": 978535,
+   "SPT": 778141,
+   "Minimum changeover": 833755,
+   "ATCS (k1=2, k2=1)": 421239,
+   "ATCS (k1=1, k2=2)": 427734
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 416401,
+   "ATCS (1, 0.5)": 430881,
+   "ATCS (1, 1)": 423391,
+   "ATCS (1, 2)": 427734,
+   "ATCS (2, 0.5)": 427459,
+   "ATCS (2, 1)": 421239,
+   "ATCS (2, 2)": 422200,
+   "ATCS (4, 0.5)": 422218,
+   "ATCS (4, 1)": 412141,
+   "ATCS (4, 2)": 419413
+  },
+  "ig_wt": 401685,
+  "ig_seconds": 7.1031128730001,
+  "lp": [
+   4.209052949433005,
+   0.926580270901136
+  ],
+  "optimum": 398551
+ },
+ {
+  "instance": "wt_sds_88",
+  "k": 88,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 442363,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 442363,
+  "rules": {
+   "Balanced": 564334,
+   "Priority, then due date": 582304,
+   "EDD": 972666,
+   "SPT": 753013,
+   "Minimum changeover": 657822,
+   "ATCS (k1=2, k2=1)": 442363,
+   "ATCS (k1=1, k2=2)": 466127
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 450687,
+   "ATCS (1, 0.5)": 477027,
+   "ATCS (1, 1)": 453905,
+   "ATCS (1, 2)": 466127,
+   "ATCS (2, 0.5)": 453417,
+   "ATCS (2, 1)": 442363,
+   "ATCS (2, 2)": 453917,
+   "ATCS (4, 0.5)": 454359,
+   "ATCS (4, 1)": 449004,
+   "ATCS (4, 2)": 448181
+  },
+  "ig_wt": 439650,
+  "ig_seconds": 6.750620650999963,
+  "lp": [
+   4.183299210721661,
+   0.889716651054838
+  ],
+  "optimum": 433186
+ },
+ {
+  "instance": "wt_sds_89",
+  "k": 89,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 433598,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 433598,
+  "rules": {
+   "Balanced": 497081,
+   "Priority, then due date": 574306,
+   "EDD": 979560,
+   "SPT": 766651,
+   "Minimum changeover": 816904,
+   "ATCS (k1=2, k2=1)": 433598,
+   "ATCS (k1=1, k2=2)": 435285
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 431594,
+   "ATCS (1, 0.5)": 449544,
+   "ATCS (1, 1)": 433292,
+   "ATCS (1, 2)": 435285,
+   "ATCS (2, 0.5)": 437643,
+   "ATCS (2, 1)": 433598,
+   "ATCS (2, 2)": 435174,
+   "ATCS (4, 0.5)": 429513,
+   "ATCS (4, 1)": 426730,
+   "ATCS (4, 2)": 427193
+  },
+  "ig_wt": 413582,
+  "ig_seconds": 6.735416684999791,
+  "lp": [
+   4.2122573489251485,
+   0.8878951458327314
+  ],
+  "optimum": 410092
+ },
+ {
+  "instance": "wt_sds_90",
+  "k": 90,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 422511,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 422511,
+  "rules": {
+   "Balanced": 497681,
+   "Priority, then due date": 551315,
+   "EDD": 961042,
+   "SPT": 747339,
+   "Minimum changeover": 804188,
+   "ATCS (k1=2, k2=1)": 422511,
+   "ATCS (k1=1, k2=2)": 435597
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 422516,
+   "ATCS (1, 0.5)": 433408,
+   "ATCS (1, 1)": 419290,
+   "ATCS (1, 2)": 435597,
+   "ATCS (2, 0.5)": 425865,
+   "ATCS (2, 1)": 422511,
+   "ATCS (2, 2)": 418336,
+   "ATCS (4, 0.5)": 422566,
+   "ATCS (4, 1)": 422511,
+   "ATCS (4, 2)": 417053
+  },
+  "ig_wt": 406814,
+  "ig_seconds": 6.689111120000007,
+  "lp": [
+   4.182379268312083,
+   0.9037071215352552
+  ],
+  "optimum": 401653
+ },
+ {
+  "instance": "wt_sds_91",
+  "k": 91,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 374267,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 374267,
+  "rules": {
+   "Balanced": 561265,
+   "Priority, then due date": 617078,
+   "EDD": 1439104,
+   "SPT": 1060759,
+   "Minimum changeover": 808466,
+   "ATCS (k1=2, k2=1)": 374267,
+   "ATCS (k1=1, k2=2)": 376703
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 355425,
+   "ATCS (1, 0.5)": 363283,
+   "ATCS (1, 1)": 371110,
+   "ATCS (1, 2)": 376703,
+   "ATCS (2, 0.5)": 368154,
+   "ATCS (2, 1)": 374267,
+   "ATCS (2, 2)": 395064,
+   "ATCS (4, 0.5)": 356272,
+   "ATCS (4, 1)": 360512,
+   "ATCS (4, 2)": 370509
+  },
+  "ig_wt": 361977,
+  "ig_seconds": 6.946535637999887,
+  "lp": [
+   4.690022011895257,
+   0.5305291270002693
+  ],
+  "optimum": 339933
+ },
+ {
+  "instance": "wt_sds_92",
+  "k": 92,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 389739,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 389739,
+  "rules": {
+   "Balanced": 565685,
+   "Priority, then due date": 689980,
+   "EDD": 1497363,
+   "SPT": 1255492,
+   "Minimum changeover": 805839,
+   "ATCS (k1=2, k2=1)": 389739,
+   "ATCS (k1=1, k2=2)": 445336
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 390582,
+   "ATCS (1, 0.5)": 382148,
+   "ATCS (1, 1)": 405377,
+   "ATCS (1, 2)": 445336,
+   "ATCS (2, 0.5)": 398851,
+   "ATCS (2, 1)": 389739,
+   "ATCS (2, 2)": 450789,
+   "ATCS (4, 0.5)": 390582,
+   "ATCS (4, 1)": 389739,
+   "ATCS (4, 2)": 402556
+  },
+  "ig_wt": 368789,
+  "ig_seconds": 7.826093313000001,
+  "lp": [
+   4.735112513149316,
+   0.5281921663211816
+  ],
+  "optimum": 361152
+ },
+ {
+  "instance": "wt_sds_93",
+  "k": 93,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 454661,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 454661,
+  "rules": {
+   "Balanced": 685102,
+   "Priority, then due date": 848411,
+   "EDD": 1387160,
+   "SPT": 1193667,
+   "Minimum changeover": 662619,
+   "ATCS (k1=2, k2=1)": 454661,
+   "ATCS (k1=1, k2=2)": 470720
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 431927,
+   "ATCS (1, 0.5)": 438902,
+   "ATCS (1, 1)": 469651,
+   "ATCS (1, 2)": 470720,
+   "ATCS (2, 0.5)": 432779,
+   "ATCS (2, 1)": 454661,
+   "ATCS (2, 2)": 487788,
+   "ATCS (4, 0.5)": 431927,
+   "ATCS (4, 1)": 446538,
+   "ATCS (4, 2)": 462151
+  },
+  "ig_wt": 427658,
+  "ig_seconds": 7.352283112999885,
+  "lp": [
+   4.735177839863204,
+   0.5119891652995965
+  ],
+  "optimum": 403423
+ },
+ {
+  "instance": "wt_sds_94",
+  "k": 94,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 374717,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 374717,
+  "rules": {
+   "Balanced": 571356,
+   "Priority, then due date": 601905,
+   "EDD": 1260706,
+   "SPT": 1098422,
+   "Minimum changeover": 647349,
+   "ATCS (k1=2, k2=1)": 374717,
+   "ATCS (k1=1, k2=2)": 406741
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 357554,
+   "ATCS (1, 0.5)": 363589,
+   "ATCS (1, 1)": 375235,
+   "ATCS (1, 2)": 406741,
+   "ATCS (2, 0.5)": 370640,
+   "ATCS (2, 1)": 374717,
+   "ATCS (2, 2)": 380814,
+   "ATCS (4, 0.5)": 375930,
+   "ATCS (4, 1)": 356254,
+   "ATCS (4, 2)": 394320
+  },
+  "ig_wt": 339542,
+  "ig_seconds": 7.225078582999913,
+  "lp": [
+   4.72922862904393,
+   0.5377633606624274
+  ],
+  "optimum": 332941
+ },
+ {
+  "instance": "wt_sds_95",
+  "k": 95,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 569929,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 569929,
+  "rules": {
+   "Balanced": 822224,
+   "Priority, then due date": 1048087,
+   "EDD": 1756351,
+   "SPT": 1493550,
+   "Minimum changeover": 876564,
+   "ATCS (k1=2, k2=1)": 569929,
+   "ATCS (k1=1, k2=2)": 667512
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 569806,
+   "ATCS (1, 0.5)": 589573,
+   "ATCS (1, 1)": 583634,
+   "ATCS (1, 2)": 667512,
+   "ATCS (2, 0.5)": 570778,
+   "ATCS (2, 1)": 569929,
+   "ATCS (2, 2)": 657050,
+   "ATCS (4, 0.5)": 571768,
+   "ATCS (4, 1)": 571158,
+   "ATCS (4, 2)": 571437
+  },
+  "ig_wt": 545246,
+  "ig_seconds": 7.1936172610000995,
+  "lp": [
+   4.700460652124567,
+   0.5169256295671542
+  ],
+  "optimum": 516926
+ },
+ {
+  "instance": "wt_sds_96",
+  "k": 96,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 504318,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 504318,
+  "rules": {
+   "Balanced": 678161,
+   "Priority, then due date": 909556,
+   "EDD": 1486761,
+   "SPT": 1367010,
+   "Minimum changeover": 761853,
+   "ATCS (k1=2, k2=1)": 504318,
+   "ATCS (k1=1, k2=2)": 540509
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 486726,
+   "ATCS (1, 0.5)": 497107,
+   "ATCS (1, 1)": 513497,
+   "ATCS (1, 2)": 540509,
+   "ATCS (2, 0.5)": 487329,
+   "ATCS (2, 1)": 504318,
+   "ATCS (2, 2)": 530907,
+   "ATCS (4, 0.5)": 479019,
+   "ATCS (4, 1)": 498636,
+   "ATCS (4, 2)": 532187
+  },
+  "ig_wt": 472628,
+  "ig_seconds": 7.126230240000041,
+  "lp": [
+   4.677416758110373,
+   0.5297544728371408
+  ],
+  "optimum": 455448
+ },
+ {
+  "instance": "wt_sds_97",
+  "k": 97,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 475579,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 475579,
+  "rules": {
+   "Balanced": 577672,
+   "Priority, then due date": 751663,
+   "EDD": 1294164,
+   "SPT": 1252700,
+   "Minimum changeover": 776842,
+   "ATCS (k1=2, k2=1)": 475579,
+   "ATCS (k1=1, k2=2)": 500943
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 447979,
+   "ATCS (1, 0.5)": 459395,
+   "ATCS (1, 1)": 470549,
+   "ATCS (1, 2)": 500943,
+   "ATCS (2, 0.5)": 447617,
+   "ATCS (2, 1)": 475579,
+   "ATCS (2, 2)": 477738,
+   "ATCS (4, 0.5)": 447435,
+   "ATCS (4, 1)": 444129,
+   "ATCS (4, 2)": 471125
+  },
+  "ig_wt": 427229,
+  "ig_seconds": 7.776316811000015,
+  "lp": [
+   4.706030142949613,
+   0.5089664385627434
+  ],
+  "optimum": 407590
+ },
+ {
+  "instance": "wt_sds_98",
+  "k": 98,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 606001,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 606001,
+  "rules": {
+   "Balanced": 962921,
+   "Priority, then due date": 1068831,
+   "EDD": 1644234,
+   "SPT": 1397353,
+   "Minimum changeover": 817258,
+   "ATCS (k1=2, k2=1)": 606001,
+   "ATCS (k1=1, k2=2)": 628550
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 550504,
+   "ATCS (1, 0.5)": 559423,
+   "ATCS (1, 1)": 601194,
+   "ATCS (1, 2)": 628550,
+   "ATCS (2, 0.5)": 550504,
+   "ATCS (2, 1)": 606001,
+   "ATCS (2, 2)": 627638,
+   "ATCS (4, 0.5)": 550504,
+   "ATCS (4, 1)": 584539,
+   "ATCS (4, 2)": 630748
+  },
+  "ig_wt": 555251,
+  "ig_seconds": 7.7906887399999505,
+  "lp": [
+   4.699189999879815,
+   0.5129935338030799
+  ],
+  "optimum": 520582
+ },
+ {
+  "instance": "wt_sds_99",
+  "k": 99,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 402670,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 402670,
+  "rules": {
+   "Balanced": 600449,
+   "Priority, then due date": 647013,
+   "EDD": 1266657,
+   "SPT": 1111589,
+   "Minimum changeover": 694643,
+   "ATCS (k1=2, k2=1)": 402670,
+   "ATCS (k1=1, k2=2)": 462408
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 392442,
+   "ATCS (1, 0.5)": 396894,
+   "ATCS (1, 1)": 444179,
+   "ATCS (1, 2)": 462408,
+   "ATCS (2, 0.5)": 392039,
+   "ATCS (2, 1)": 402670,
+   "ATCS (2, 2)": 418762,
+   "ATCS (4, 0.5)": 392442,
+   "ATCS (4, 1)": 402257,
+   "ATCS (4, 2)": 419377
+  },
+  "ig_wt": 382355,
+  "ig_seconds": 6.74277280199999,
+  "lp": [
+   4.6672755072501095,
+   0.4983356163537124
+  ],
+  "optimum": 363518
+ },
+ {
+  "instance": "wt_sds_100",
+  "k": 100,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 477779,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 477779,
+  "rules": {
+   "Balanced": 664036,
+   "Priority, then due date": 808865,
+   "EDD": 1446950,
+   "SPT": 1166390,
+   "Minimum changeover": 882551,
+   "ATCS (k1=2, k2=1)": 477779,
+   "ATCS (k1=1, k2=2)": 527498
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 462714,
+   "ATCS (1, 0.5)": 463160,
+   "ATCS (1, 1)": 486123,
+   "ATCS (1, 2)": 527498,
+   "ATCS (2, 0.5)": 463481,
+   "ATCS (2, 1)": 477779,
+   "ATCS (2, 2)": 507291,
+   "ATCS (4, 0.5)": 462714,
+   "ATCS (4, 1)": 472627,
+   "ATCS (4, 2)": 483792
+  },
+  "ig_wt": 451394,
+  "ig_seconds": 7.090368800000078,
+  "lp": [
+   4.7275294561924595,
+   0.517632873877544
+  ],
+  "optimum": 431736
+ },
+ {
+  "instance": "wt_sds_101",
+  "k": 101,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 365172,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 365172,
+  "rules": {
+   "Balanced": 478858,
+   "Priority, then due date": 480831,
+   "EDD": 833953,
+   "SPT": 780353,
+   "Minimum changeover": 680300,
+   "ATCS (k1=2, k2=1)": 365172,
+   "ATCS (k1=1, k2=2)": 367138
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 362872,
+   "ATCS (1, 0.5)": 372888,
+   "ATCS (1, 1)": 374765,
+   "ATCS (1, 2)": 367138,
+   "ATCS (2, 0.5)": 377726,
+   "ATCS (2, 1)": 365172,
+   "ATCS (2, 2)": 367944,
+   "ATCS (4, 0.5)": 369915,
+   "ATCS (4, 1)": 362875,
+   "ATCS (4, 2)": 367944
+  },
+  "ig_wt": 360614,
+  "ig_seconds": 6.644782862000056,
+  "lp": [
+   3.7560587164966037,
+   0.9199022956360006
+  ],
+  "optimum": 352990
+ },
+ {
+  "instance": "wt_sds_102",
+  "k": 102,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 511391,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 511391,
+  "rules": {
+   "Balanced": 633439,
+   "Priority, then due date": 662308,
+   "EDD": 989444,
+   "SPT": 984601,
+   "Minimum changeover": 726169,
+   "ATCS (k1=2, k2=1)": 511391,
+   "ATCS (k1=1, k2=2)": 511399
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 498978,
+   "ATCS (1, 0.5)": 526950,
+   "ATCS (1, 1)": 518682,
+   "ATCS (1, 2)": 511399,
+   "ATCS (2, 0.5)": 507230,
+   "ATCS (2, 1)": 511391,
+   "ATCS (2, 2)": 507912,
+   "ATCS (4, 0.5)": 513993,
+   "ATCS (4, 1)": 498978,
+   "ATCS (4, 2)": 503608
+  },
+  "ig_wt": 500661,
+  "ig_seconds": 6.786214202999872,
+  "lp": [
+   4.332886316763621,
+   0.916021599675012
+  ],
+  "optimum": 492572
+ },
+ {
+  "instance": "wt_sds_103",
+  "k": 103,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 405793,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 405793,
+  "rules": {
+   "Balanced": 493006,
+   "Priority, then due date": 537671,
+   "EDD": 942604,
+   "SPT": 785559,
+   "Minimum changeover": 686676,
+   "ATCS (k1=2, k2=1)": 405793,
+   "ATCS (k1=1, k2=2)": 408204
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 398567,
+   "ATCS (1, 0.5)": 406333,
+   "ATCS (1, 1)": 405793,
+   "ATCS (1, 2)": 408204,
+   "ATCS (2, 0.5)": 400031,
+   "ATCS (2, 1)": 405793,
+   "ATCS (2, 2)": 399629,
+   "ATCS (4, 0.5)": 391063,
+   "ATCS (4, 1)": 396572,
+   "ATCS (4, 2)": 394175
+  },
+  "ig_wt": 387676,
+  "ig_seconds": 6.533494269999892,
+  "lp": [
+   3.904172661192286,
+   0.8764456766221149
+  ],
+  "optimum": 378602
+ },
+ {
+  "instance": "wt_sds_104",
+  "k": 104,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 369348,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 369348,
+  "rules": {
+   "Balanced": 459224,
+   "Priority, then due date": 515234,
+   "EDD": 863619,
+   "SPT": 800861,
+   "Minimum changeover": 802540,
+   "ATCS (k1=2, k2=1)": 369348,
+   "ATCS (k1=1, k2=2)": 378000
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 370253,
+   "ATCS (1, 0.5)": 376025,
+   "ATCS (1, 1)": 369348,
+   "ATCS (1, 2)": 378000,
+   "ATCS (2, 0.5)": 376025,
+   "ATCS (2, 1)": 369348,
+   "ATCS (2, 2)": 379896,
+   "ATCS (4, 0.5)": 378581,
+   "ATCS (4, 1)": 372953,
+   "ATCS (4, 2)": 364629
+  },
+  "ig_wt": 364013,
+  "ig_seconds": 6.78631551400008,
+  "lp": [
+   3.754607093147034,
+   0.8900342801050036
+  ],
+  "optimum": 357963
+ },
+ {
+  "instance": "wt_sds_105",
+  "k": 105,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 473652,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 473652,
+  "rules": {
+   "Balanced": 566401,
+   "Priority, then due date": 615348,
+   "EDD": 1123091,
+   "SPT": 849717,
+   "Minimum changeover": 805999,
+   "ATCS (k1=2, k2=1)": 473652,
+   "ATCS (k1=1, k2=2)": 497024
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 475726,
+   "ATCS (1, 0.5)": 497201,
+   "ATCS (1, 1)": 473075,
+   "ATCS (1, 2)": 497024,
+   "ATCS (2, 0.5)": 495539,
+   "ATCS (2, 1)": 473652,
+   "ATCS (2, 2)": 482019,
+   "ATCS (4, 0.5)": 482389,
+   "ATCS (4, 1)": 468704,
+   "ATCS (4, 2)": 487179
+  },
+  "ig_wt": 456282,
+  "ig_seconds": 6.7549789930001225,
+  "lp": [
+   3.9085832227626875,
+   0.9009896517747917
+  ],
+  "optimum": 450806
+ },
+ {
+  "instance": "wt_sds_106",
+  "k": 106,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 473624,
+  "winner_w8": "ATCS (k1=1, k2=2)",
+  "winner_w8_wt": 465149,
+  "rules": {
+   "Balanced": 552218,
+   "Priority, then due date": 612496,
+   "EDD": 1011356,
+   "SPT": 890636,
+   "Minimum changeover": 835755,
+   "ATCS (k1=2, k2=1)": 473624,
+   "ATCS (k1=1, k2=2)": 465149
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 474313,
+   "ATCS (1, 0.5)": 487120,
+   "ATCS (1, 1)": 473624,
+   "ATCS (1, 2)": 465149,
+   "ATCS (2, 0.5)": 487120,
+   "ATCS (2, 1)": 473624,
+   "ATCS (2, 2)": 473866,
+   "ATCS (4, 0.5)": 476318,
+   "ATCS (4, 1)": 468604,
+   "ATCS (4, 2)": 472434
+  },
+  "ig_wt": 461172,
+  "ig_seconds": 6.946592176999957,
+  "lp": [
+   3.8984438052183794,
+   0.9121040927499533
+  ],
+  "optimum": 454379
+ },
+ {
+  "instance": "wt_sds_107",
+  "k": 107,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 364535,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 364535,
+  "rules": {
+   "Balanced": 434454,
+   "Priority, then due date": 498719,
+   "EDD": 973744,
+   "SPT": 669038,
+   "Minimum changeover": 777664,
+   "ATCS (k1=2, k2=1)": 364535,
+   "ATCS (k1=1, k2=2)": 387991
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 362142,
+   "ATCS (1, 0.5)": 374456,
+   "ATCS (1, 1)": 366847,
+   "ATCS (1, 2)": 387991,
+   "ATCS (2, 0.5)": 369136,
+   "ATCS (2, 1)": 364535,
+   "ATCS (2, 2)": 374756,
+   "ATCS (4, 0.5)": 369136,
+   "ATCS (4, 1)": 361973,
+   "ATCS (4, 2)": 375731
+  },
+  "ig_wt": 354545,
+  "ig_seconds": 6.964839183999857,
+  "lp": [
+   4.300218599841572,
+   0.9236405751929588
+  ],
+  "optimum": 352766
+ },
+ {
+  "instance": "wt_sds_108",
+  "k": 108,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 476259,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 476259,
+  "rules": {
+   "Balanced": 648471,
+   "Priority, then due date": 674042,
+   "EDD": 929444,
+   "SPT": 887207,
+   "Minimum changeover": 757385,
+   "ATCS (k1=2, k2=1)": 476259,
+   "ATCS (k1=1, k2=2)": 497064
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 482143,
+   "ATCS (1, 0.5)": 501316,
+   "ATCS (1, 1)": 495043,
+   "ATCS (1, 2)": 497064,
+   "ATCS (2, 0.5)": 484796,
+   "ATCS (2, 1)": 476259,
+   "ATCS (2, 2)": 502687,
+   "ATCS (4, 0.5)": 478607,
+   "ATCS (4, 1)": 480493,
+   "ATCS (4, 2)": 503783
+  },
+  "ig_wt": 467201,
+  "ig_seconds": 8.729741167000157,
+  "lp": [
+   3.691832137053326,
+   0.8559677998171489
+  ],
+  "optimum": 460793
+ },
+ {
+  "instance": "wt_sds_109",
+  "k": 109,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 429513,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 429513,
+  "rules": {
+   "Balanced": 492844,
+   "Priority, then due date": 557369,
+   "EDD": 986600,
+   "SPT": 856022,
+   "Minimum changeover": 804214,
+   "ATCS (k1=2, k2=1)": 429513,
+   "ATCS (k1=1, k2=2)": 451205
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 428957,
+   "ATCS (1, 0.5)": 433758,
+   "ATCS (1, 1)": 431469,
+   "ATCS (1, 2)": 451205,
+   "ATCS (2, 0.5)": 436133,
+   "ATCS (2, 1)": 429513,
+   "ATCS (2, 2)": 438410,
+   "ATCS (4, 0.5)": 430155,
+   "ATCS (4, 1)": 426375,
+   "ATCS (4, 2)": 427826
+  },
+  "ig_wt": 417992,
+  "ig_seconds": 7.138721164000117,
+  "lp": [
+   3.7603463606374987,
+   0.8975843924268584
+  ],
+  "optimum": 413004
+ },
+ {
+  "instance": "wt_sds_110",
+  "k": 110,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 427720,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 427720,
+  "rules": {
+   "Balanced": 498722,
+   "Priority, then due date": 555509,
+   "EDD": 970514,
+   "SPT": 942343,
+   "Minimum changeover": 711652,
+   "ATCS (k1=2, k2=1)": 427720,
+   "ATCS (k1=1, k2=2)": 450548
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 434822,
+   "ATCS (1, 0.5)": 438113,
+   "ATCS (1, 1)": 445371,
+   "ATCS (1, 2)": 450548,
+   "ATCS (2, 0.5)": 442568,
+   "ATCS (2, 1)": 427720,
+   "ATCS (2, 2)": 432541,
+   "ATCS (4, 0.5)": 445465,
+   "ATCS (4, 1)": 426994,
+   "ATCS (4, 2)": 437698
+  },
+  "ig_wt": 419839,
+  "ig_seconds": 7.4736905079998905,
+  "lp": [
+   3.8734966853220083,
+   0.9248427510147987
+  ],
+  "optimum": 418769
+ },
+ {
+  "instance": "wt_sds_111",
+  "k": 111,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 398117,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 398117,
+  "rules": {
+   "Balanced": 530900,
+   "Priority, then due date": 744324,
+   "EDD": 1287461,
+   "SPT": 1065152,
+   "Minimum changeover": 737061,
+   "ATCS (k1=2, k2=1)": 398117,
+   "ATCS (k1=1, k2=2)": 445118
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 365649,
+   "ATCS (1, 0.5)": 366703,
+   "ATCS (1, 1)": 401381,
+   "ATCS (1, 2)": 445118,
+   "ATCS (2, 0.5)": 368156,
+   "ATCS (2, 1)": 398117,
+   "ATCS (2, 2)": 406314,
+   "ATCS (4, 0.5)": 365649,
+   "ATCS (4, 1)": 400913,
+   "ATCS (4, 2)": 398326
+  },
+  "ig_wt": 363509,
+  "ig_seconds": 8.326311981000117,
+  "lp": [
+   4.205448792722611,
+   0.4966765699503314
+  ],
+  "optimum": 342752
+ },
+ {
+  "instance": "wt_sds_112",
+  "k": 112,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 409046,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 409046,
+  "rules": {
+   "Balanced": 630991,
+   "Priority, then due date": 822116,
+   "EDD": 1407822,
+   "SPT": 1123900,
+   "Minimum changeover": 641526,
+   "ATCS (k1=2, k2=1)": 409046,
+   "ATCS (k1=1, k2=2)": 475254
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 402909,
+   "ATCS (1, 0.5)": 400026,
+   "ATCS (1, 1)": 445072,
+   "ATCS (1, 2)": 475254,
+   "ATCS (2, 0.5)": 398893,
+   "ATCS (2, 1)": 409046,
+   "ATCS (2, 2)": 476242,
+   "ATCS (4, 0.5)": 402909,
+   "ATCS (4, 1)": 425434,
+   "ATCS (4, 2)": 476081
+  },
+  "ig_wt": 387568,
+  "ig_seconds": 8.03675900799999,
+  "lp": [
+   4.151372633290171,
+   0.49664925318480646
+  ],
+  "optimum": 367110
+ },
+ {
+  "instance": "wt_sds_113",
+  "k": 113,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "Minimum changeover",
+  "winner_wt": 629624,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 307554,
+  "rules": {
+   "Balanced": 457748,
+   "Priority, then due date": 533182,
+   "EDD": 1206702,
+   "SPT": 995900,
+   "Minimum changeover": 629624,
+   "ATCS (k1=2, k2=1)": 307554,
+   "ATCS (k1=1, k2=2)": 343351
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 269459,
+   "ATCS (1, 0.5)": 275243,
+   "ATCS (1, 1)": 332780,
+   "ATCS (1, 2)": 343351,
+   "ATCS (2, 0.5)": 273799,
+   "ATCS (2, 1)": 307554,
+   "ATCS (2, 2)": 340940,
+   "ATCS (4, 0.5)": 275034,
+   "ATCS (4, 1)": 282525,
+   "ATCS (4, 2)": 328099
+  },
+  "ig_wt": 273438,
+  "ig_seconds": 8.177209227000048,
+  "lp": [
+   4.188828522410774,
+   0.5052557876552928
+  ],
+  "optimum": 259649
+ },
+ {
+  "instance": "wt_sds_114",
+  "k": 114,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 506159,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 506159,
+  "rules": {
+   "Balanced": 690049,
+   "Priority, then due date": 922391,
+   "EDD": 1397842,
+   "SPT": 1350552,
+   "Minimum changeover": 746869,
+   "ATCS (k1=2, k2=1)": 506159,
+   "ATCS (k1=1, k2=2)": 557244
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 494861,
+   "ATCS (1, 0.5)": 497778,
+   "ATCS (1, 1)": 506159,
+   "ATCS (1, 2)": 557244,
+   "ATCS (2, 0.5)": 497778,
+   "ATCS (2, 1)": 506159,
+   "ATCS (2, 2)": 557244,
+   "ATCS (4, 0.5)": 491651,
+   "ATCS (4, 1)": 509456,
+   "ATCS (4, 2)": 565274
+  },
+  "ig_wt": 479536,
+  "ig_seconds": 7.087823063000087,
+  "lp": [
+   4.583248658282262,
+   0.5292264156608691
+  ],
+  "optimum": 463474
+ },
+ {
+  "instance": "wt_sds_115",
+  "k": 115,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 499041,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 499041,
+  "rules": {
+   "Balanced": 748021,
+   "Priority, then due date": 860373,
+   "EDD": 1644125,
+   "SPT": 1235076,
+   "Minimum changeover": 759033,
+   "ATCS (k1=2, k2=1)": 499041,
+   "ATCS (k1=1, k2=2)": 537912
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 493200,
+   "ATCS (1, 0.5)": 498690,
+   "ATCS (1, 1)": 509733,
+   "ATCS (1, 2)": 537912,
+   "ATCS (2, 0.5)": 483330,
+   "ATCS (2, 1)": 499041,
+   "ATCS (2, 2)": 514472,
+   "ATCS (4, 0.5)": 495762,
+   "ATCS (4, 1)": 499726,
+   "ATCS (4, 2)": 525930
+  },
+  "ig_wt": 477483,
+  "ig_seconds": 7.112233799000023,
+  "lp": [
+   4.220154360160925,
+   0.5206580046076107
+  ],
+  "optimum": 456890
+ },
+ {
+  "instance": "wt_sds_116",
+  "k": 116,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 584108,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 584108,
+  "rules": {
+   "Balanced": 718207,
+   "Priority, then due date": 933120,
+   "EDD": 1403134,
+   "SPT": 1487317,
+   "Minimum changeover": 894429,
+   "ATCS (k1=2, k2=1)": 584108,
+   "ATCS (k1=1, k2=2)": 620305
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 555895,
+   "ATCS (1, 0.5)": 563147,
+   "ATCS (1, 1)": 593946,
+   "ATCS (1, 2)": 620305,
+   "ATCS (2, 0.5)": 555895,
+   "ATCS (2, 1)": 584108,
+   "ATCS (2, 2)": 644172,
+   "ATCS (4, 0.5)": 555895,
+   "ATCS (4, 1)": 580546,
+   "ATCS (4, 2)": 626848
+  },
+  "ig_wt": 545400,
+  "ig_seconds": 7.110219283000106,
+  "lp": [
+   4.295217503630474,
+   0.5467578338927861
+  ],
+  "optimum": 530601
+ },
+ {
+  "instance": "wt_sds_117",
+  "k": 117,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 572555,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 572555,
+  "rules": {
+   "Balanced": 694041,
+   "Priority, then due date": 963181,
+   "EDD": 1461600,
+   "SPT": 1369471,
+   "Minimum changeover": 824080,
+   "ATCS (k1=2, k2=1)": 572555,
+   "ATCS (k1=1, k2=2)": 617270
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 552719,
+   "ATCS (1, 0.5)": 545031,
+   "ATCS (1, 1)": 572555,
+   "ATCS (1, 2)": 617270,
+   "ATCS (2, 0.5)": 551329,
+   "ATCS (2, 1)": 572555,
+   "ATCS (2, 2)": 622406,
+   "ATCS (4, 0.5)": 541259,
+   "ATCS (4, 1)": 578243,
+   "ATCS (4, 2)": 621655
+  },
+  "ig_wt": 526415,
+  "ig_seconds": 7.440177191999965,
+  "lp": [
+   4.239428218088492,
+   0.5214126652469654
+  ],
+  "optimum": 502840
+ },
+ {
+  "instance": "wt_sds_118",
+  "k": 118,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 388908,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 388908,
+  "rules": {
+   "Balanced": 645352,
+   "Priority, then due date": 787111,
+   "EDD": 1263352,
+   "SPT": 1119273,
+   "Minimum changeover": 735077,
+   "ATCS (k1=2, k2=1)": 388908,
+   "ATCS (k1=1, k2=2)": 427478
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 373242,
+   "ATCS (1, 0.5)": 392770,
+   "ATCS (1, 1)": 413275,
+   "ATCS (1, 2)": 427478,
+   "ATCS (2, 0.5)": 386244,
+   "ATCS (2, 1)": 388908,
+   "ATCS (2, 2)": 424963,
+   "ATCS (4, 0.5)": 385368,
+   "ATCS (4, 1)": 408178,
+   "ATCS (4, 2)": 439075
+  },
+  "ig_wt": 365068,
+  "ig_seconds": 6.825220581999929,
+  "lp": [
+   4.22385477868065,
+   0.5038145753322851
+  ],
+  "optimum": 349749
+ },
+ {
+  "instance": "wt_sds_119",
+  "k": 119,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 608869,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 608869,
+  "rules": {
+   "Balanced": 799811,
+   "Priority, then due date": 1006545,
+   "EDD": 1623836,
+   "SPT": 1528376,
+   "Minimum changeover": 856543,
+   "ATCS (k1=2, k2=1)": 608869,
+   "ATCS (k1=1, k2=2)": 676993
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 609763,
+   "ATCS (1, 0.5)": 603773,
+   "ATCS (1, 1)": 626039,
+   "ATCS (1, 2)": 676993,
+   "ATCS (2, 0.5)": 603773,
+   "ATCS (2, 1)": 608869,
+   "ATCS (2, 2)": 635360,
+   "ATCS (4, 0.5)": 610007,
+   "ATCS (4, 1)": 614240,
+   "ATCS (4, 2)": 637216
+  },
+  "ig_wt": 588056,
+  "ig_seconds": 8.509250273000134,
+  "lp": [
+   4.25256629401366,
+   0.5455924887947323
+  ],
+  "optimum": 573046
+ },
+ {
+  "instance": "wt_sds_120",
+  "k": 120,
+  "n": 60,
+  "iterations": 3000,
+  "winner": "ATCS (k1=2, k2=1)",
+  "winner_wt": 434861,
+  "winner_w8": "ATCS (k1=2, k2=1)",
+  "winner_w8_wt": 434861,
+  "rules": {
+   "Balanced": 649472,
+   "Priority, then due date": 813736,
+   "EDD": 1255403,
+   "SPT": 1331538,
+   "Minimum changeover": 732193,
+   "ATCS (k1=2, k2=1)": 434861,
+   "ATCS (k1=1, k2=2)": 474776
+  },
+  "extra": {
+   "ATCS (Lee-Pinedo)": 410253,
+   "ATCS (1, 0.5)": 450436,
+   "ATCS (1, 1)": 444624,
+   "ATCS (1, 2)": 474776,
+   "ATCS (2, 0.5)": 437908,
+   "ATCS (2, 1)": 434861,
+   "ATCS (2, 2)": 465047,
+   "ATCS (4, 0.5)": 410253,
+   "ATCS (4, 1)": 442767,
+   "ATCS (4, 2)": 444901
+  },
+  "ig_wt": 429748,
+  "ig_seconds": 7.102022288999933,
+  "lp": [
+   4.1961729920498385,
+   0.5210392922077706
+  ],
+  "optimum": 396183
+ }
+]
