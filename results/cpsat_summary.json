@@ -1,0 +1,245 @@
+{
+ "small": {
+  "m=2,n=6": {
+   "n": 24,
+   "proved": 24,
+   "proved_and_agrees": 24,
+   "found_optimum": 24,
+   "seconds_median": 0.09,
+   "seconds_max_proved": 0.23,
+   "lb_share_median_unproved": null
+  },
+  "m=2,n=8": {
+   "n": 24,
+   "proved": 24,
+   "proved_and_agrees": 24,
+   "found_optimum": 24,
+   "seconds_median": 4.484999999999999,
+   "seconds_max_proved": 20.22,
+   "lb_share_median_unproved": null
+  },
+  "m=3,n=6": {
+   "n": 24,
+   "proved": 24,
+   "proved_and_agrees": 24,
+   "found_optimum": 24,
+   "seconds_median": 0.05,
+   "seconds_max_proved": 0.14,
+   "lb_share_median_unproved": null
+  },
+  "m=3,n=8": {
+   "n": 24,
+   "proved": 24,
+   "proved_and_agrees": 24,
+   "found_optimum": 24,
+   "seconds_median": 0.4,
+   "seconds_max_proved": 4.31,
+   "lb_share_median_unproved": null
+  },
+  "m=2,n=10": {
+   "n": 24,
+   "proved": 2,
+   "proved_and_agrees": 2,
+   "found_optimum": 22,
+   "seconds_median": 60.3,
+   "seconds_max_proved": 58.16,
+   "lb_share_median_unproved": 0.34904177340359166
+  },
+  "all": {
+   "n": 120,
+   "proved": 98,
+   "proved_and_agrees": 98,
+   "found_optimum": 118,
+   "seconds_median": 0.31,
+   "seconds_max_proved": 58.16,
+   "lb_share_median_unproved": 0.34904177340359166
+  }
+ },
+ "medium": {
+  "m=2,n=20": {
+   "n": 16,
+   "n_pos": 16,
+   "cpsat_optimal": 0,
+   "cpsat_seconds_median": 60.075,
+   "ig_seconds_max": 0.030044999999972788,
+   "Tournament": {
+    "median_gap": 8.690916447906103,
+    "best": 0,
+    "median_certified": 35.998257214694945
+   },
+   "Best of 7": {
+    "median_gap": 4.488053916621366,
+    "best": 1,
+    "median_certified": 35.998257214694945
+   },
+   "Best of 16": {
+    "median_gap": 2.4563192822163034,
+    "best": 3,
+    "median_certified": 35.998257214694945
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "best": 13,
+    "median_certified": 33.48424862489111
+   },
+   "CP-SAT": {
+    "median_gap": 7.275757936562371,
+    "best": 0,
+    "median_certified": 40.0025641998463
+   },
+   "Improved_vs_CP-SAT": {
+    "lower": 15,
+    "higher": 1,
+    "equal": 0
+   }
+  },
+  "m=2,n=30": {
+   "n": 16,
+   "n_pos": 16,
+   "cpsat_optimal": 0,
+   "cpsat_seconds_median": 60.045,
+   "ig_seconds_max": 0.07699125400000639,
+   "Tournament": {
+    "median_gap": 11.107262350614558,
+    "best": 0,
+    "median_certified": 51.9018519155114
+   },
+   "Best of 7": {
+    "median_gap": 10.779186688148984,
+    "best": 0,
+    "median_certified": 48.251659104153575
+   },
+   "Best of 16": {
+    "median_gap": 6.954646260355858,
+    "best": 1,
+    "median_certified": 47.75904036240944
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "best": 15,
+    "median_certified": 40.14256318761447
+   },
+   "CP-SAT": {
+    "median_gap": 31.702175713317775,
+    "best": 0,
+    "median_certified": 55.77405422188267
+   },
+   "Improved_vs_CP-SAT": {
+    "lower": 16,
+    "higher": 0,
+    "equal": 0
+   }
+  },
+  "m=3,n=20": {
+   "n": 16,
+   "n_pos": 16,
+   "cpsat_optimal": 0,
+   "cpsat_seconds_median": 60.09,
+   "ig_seconds_max": 0.02393219200001795,
+   "Tournament": {
+    "median_gap": 11.512229631620798,
+    "best": 3,
+    "median_certified": 50.896558312462886
+   },
+   "Best of 7": {
+    "median_gap": 4.867647116351753,
+    "best": 3,
+    "median_certified": 48.760778577857785
+   },
+   "Best of 16": {
+    "median_gap": 1.2801601935010607,
+    "best": 6,
+    "median_certified": 45.8865141587912
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "best": 13,
+    "median_certified": 45.46194389683447
+   },
+   "CP-SAT": {
+    "median_gap": 5.936848113963844,
+    "best": 2,
+    "median_certified": 50.836173129663564
+   },
+   "Improved_vs_CP-SAT": {
+    "lower": 14,
+    "higher": 1,
+    "equal": 1
+   }
+  },
+  "m=3,n=30": {
+   "n": 16,
+   "n_pos": 16,
+   "cpsat_optimal": 0,
+   "cpsat_seconds_median": 60.035,
+   "ig_seconds_max": 0.08558640699999387,
+   "Tournament": {
+    "median_gap": 8.928129604707316,
+    "best": 0,
+    "median_certified": 39.65820493554275
+   },
+   "Best of 7": {
+    "median_gap": 6.640553233598804,
+    "best": 0,
+    "median_certified": 36.49126388571425
+   },
+   "Best of 16": {
+    "median_gap": 2.5327857186426206,
+    "best": 1,
+    "median_certified": 34.27949490722089
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "best": 15,
+    "median_certified": 33.93736154823563
+   },
+   "CP-SAT": {
+    "median_gap": 39.89491916555494,
+    "best": 0,
+    "median_certified": 52.07205617102668
+   },
+   "Improved_vs_CP-SAT": {
+    "lower": 16,
+    "higher": 0,
+    "equal": 0
+   }
+  },
+  "all": {
+   "n": 64,
+   "n_pos": 64,
+   "cpsat_optimal": 0,
+   "cpsat_seconds_median": 60.04,
+   "ig_seconds_max": 0.08558640699999387,
+   "Tournament": {
+    "median_gap": 9.73013539314236,
+    "best": 3,
+    "median_certified": 45.09714326634938
+   },
+   "Best of 7": {
+    "median_gap": 5.00044789510471,
+    "best": 4,
+    "median_certified": 44.72346988032605
+   },
+   "Best of 16": {
+    "median_gap": 2.293207824547929,
+    "best": 11,
+    "median_certified": 42.105911446775046
+   },
+   "Improved": {
+    "median_gap": 0.0,
+    "best": 56,
+    "median_certified": 38.19228370288079
+   },
+   "CP-SAT": {
+    "median_gap": 16.62320802654516,
+    "best": 2,
+    "median_certified": 49.28684628847296
+   },
+   "Improved_vs_CP-SAT": {
+    "lower": 61,
+    "higher": 2,
+    "equal": 1
+   }
+  }
+ }
+}
