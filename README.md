@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25025588.svg)](https://doi.org/10.5281/zenodo.25025588)
 
-Research code and results for the article *A Heuristic Tournament of Dispatching Rules for Interactive, Dynamic Scheduling of Multi-Line Food Production* by Karen Tasmania Malu Talo, Nikhil Lal, Vaibhavi Kapadia, Sachinandan Sen and Dr. Ravneil Nand (The University of the South Pacific). If you use this code, please cite the article; to cite the code itself, use **Cite this repository** on GitHub (from `CITATION.cff`).
+Research code and results for the article *A Heuristic Tournament of Dispatching Rules for Interactive, Dynamic Scheduling of Multi-Line Food Production* by Karen Tasmania Malu Talo, Nikhil Lal, Vaibhavi Kapadia, Sachinandan Sen and Ravneil Nand (The University of the South Pacific). If you use this code, please cite the article; to cite the code itself, use **Cite this repository** on GitHub (from `CITATION.cff`).
 
 This folder reproduces every number in Sections VI–VII of the article, including the experiments added in revision (see *Additional experiments* below). It contains no company data: all instances are generated from fixed random seeds.
 
