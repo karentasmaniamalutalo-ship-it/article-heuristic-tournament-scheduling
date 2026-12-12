@@ -56,7 +56,7 @@ times with two runs in parallel on two cores of an Intel Xeon processor at 2.30 
 | Moser, 5 runs of 30 s | `python run_moser.py 30 5 results/moser_30s_x5.json` | `moser_30s_x5.json` |
 | Cicirello, 10 runs of 15 s (Table 13) | `python make_cicirello_inputs.py`, then `bash run_cicirello_final.sh` | `cicirello_15s_x10.json` |
 | IP-SDS-DD, 1 s (Table 13) | `python run_ipsdsdd.py 1 results/ipsdsdd_1s.json` | `ipsdsdd_1s.json` |
-| Start-point check | `python run_ablation.py medium 1 results/ablation_medium.json`, and likewise `ip 1`, `cicirello 5` and `batches 1`; for Moser, `python make_moser_starts.py`, then `START=-atcs` or `START=-random` with `python run_moser.py 30 3 ...` | `ablation_*.json` |
+| Start-point check | `python run_ablation.py medium 1 results/ablation_medium.json`, and likewise `ip 1`, `cicirello 5` and `batches 1`; for Moser, `python make_moser_starts.py`, then `START=-atcs` or `START=-random` with `python run_moser.py 30 3 ...` | `ablation_*.json` (one run per start; Moser three runs of 30 s) |
 | Numbers of the article | `python analyze_search.py`, `python analyze_bench_search.py` | `search_summary.json`, `bench_search_summary.json` |
 
 Every schedule returned by the search is evaluated again from the instance files by the package's own code (the engine, or the
