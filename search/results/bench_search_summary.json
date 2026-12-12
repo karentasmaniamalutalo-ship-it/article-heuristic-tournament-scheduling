@@ -1,0 +1,182 @@
+{
+ "cicirello": {
+  "0.3": {
+   "Tournament": 2089.203348402587,
+   "Tournament (w1=8)": 954.797935962524,
+   "Best of 7": 836.6997509770927,
+   "ATCS (Lee-Pinedo)": 275.1173615324608,
+   "Best of 16": 257.1317500216694,
+   "Improved": 106.42930327868852,
+   "search_run_median": 1.0,
+   "search_best10_median": 0.0,
+   "search_best10_mean": 1.2950509795267957,
+   "search_optimal_best10": 32,
+   "search_runs_optimal": 247,
+   "n": 40,
+   "n_pos": 18
+  },
+  "all": {
+   "Tournament": 59.97955761959571,
+   "Tournament (w1=8)": 55.21945899525412,
+   "Best of 7": 55.21945899525412,
+   "ATCS (Lee-Pinedo)": 28.452570102160603,
+   "Best of 16": 21.338034448678847,
+   "Improved": 9.235613256467706,
+   "search_run_median": 0.0,
+   "search_best10_median": 0.0,
+   "search_best10_mean": 0.24171504589090578,
+   "search_optimal_best10": 111,
+   "search_runs_optimal": 824,
+   "n": 120,
+   "n_pos": 98
+  },
+  "0.6": {
+   "Tournament": 148.21003966922154,
+   "Tournament (w1=8)": 83.95216817893368,
+   "Best of 7": 83.95216817893368,
+   "ATCS (Lee-Pinedo)": 37.39935109148072,
+   "Best of 16": 35.96125777615946,
+   "Improved": 17.085498252527998,
+   "search_run_median": 0.0,
+   "search_best10_median": 0.0,
+   "search_best10_mean": 0.009428921645661125,
+   "search_optimal_best10": 39,
+   "search_runs_optimal": 263,
+   "n": 40,
+   "n_pos": 40
+  },
+  "0.9": {
+   "Tournament": 6.71663946719721,
+   "Tournament (w1=8)": 6.71663946719721,
+   "Best of 7": 6.71663946719721,
+   "ATCS (Lee-Pinedo)": 5.218749168355101,
+   "Best of 16": 3.9021887885988553,
+   "Improved": 3.4287831258180743,
+   "search_run_median": 0.0,
+   "search_best10_median": 0.0,
+   "search_best10_mean": 0.0,
+   "search_optimal_best10": 40,
+   "search_runs_optimal": 314,
+   "n": 40,
+   "n_pos": 40
+  }
+ },
+ "ipsdsdd": {
+  "n=20": {
+   "Tournament": 9.319526627218934,
+   "Tournament (w1=8)": 8.016364066673429,
+   "Best of 7": 7.302589544104935,
+   "ATCS (Lee-Pinedo)": 11.451701931922724,
+   "Best of 16": 5.7915057915057915,
+   "Improved": 2.0142221599467547,
+   "search": 0.0,
+   "search_reached": 960,
+   "search_vs_lp": {
+    "lower": 794,
+    "equal": 166,
+    "higher": 0,
+    "total_pct": -12.482162755956619
+   },
+   "search_vs_ig": {
+    "lower": 647,
+    "higher": 0,
+    "total_pct": -1.861742439070219
+   },
+   "tournament_vs_lp": {
+    "lower": 570,
+    "higher": 276
+   },
+   "t_best_max": 0.8541,
+   "t_best_median": 0.0004,
+   "n": 960,
+   "n_pos": 645
+  },
+  "all": {
+   "Tournament": 9.96415358368317,
+   "Tournament (w1=8)": 9.206792842604125,
+   "Best of 7": 8.576766304347826,
+   "ATCS (Lee-Pinedo)": 12.506215813028344,
+   "Best of 16": 7.135333180673231,
+   "Improved": 3.2452936459283146,
+   "search": 0.0,
+   "search_reached": 4320,
+   "search_vs_lp": {
+    "lower": 3479,
+    "equal": 841,
+    "higher": 0,
+    "total_pct": -11.480018918053291
+   },
+   "search_vs_ig": {
+    "lower": 2838,
+    "higher": 0,
+    "total_pct": -2.7519000169739884
+   },
+   "tournament_vs_lp": {
+    "lower": 2632,
+    "higher": 1120
+   },
+   "t_best_max": 1.0002,
+   "t_best_median": 0.0069,
+   "n": 4320,
+   "n_pos": 2781
+  },
+  "n=40": {
+   "Tournament": 10.153599795897174,
+   "Tournament (w1=8)": 9.195925480428214,
+   "Best of 7": 8.645041920888392,
+   "ATCS (Lee-Pinedo)": 12.99194939443505,
+   "Best of 16": 7.336463842749108,
+   "Improved": 2.8963837903646956,
+   "search": 0.0,
+   "search_reached": 1440,
+   "search_vs_lp": {
+    "lower": 1171,
+    "equal": 269,
+    "higher": 0,
+    "total_pct": -12.587724851816573
+   },
+   "search_vs_ig": {
+    "lower": 930,
+    "higher": 0,
+    "total_pct": -2.1614113832834567
+   },
+   "tournament_vs_lp": {
+    "lower": 890,
+    "higher": 369
+   },
+   "t_best_max": 0.9991,
+   "t_best_median": 0.021150000000000002,
+   "n": 1440,
+   "n_pos": 910
+  },
+  "n=80": {
+   "Tournament": 10.412990760586656,
+   "Tournament (w1=8)": 9.83516749646236,
+   "Best of 7": 9.109295861227302,
+   "ATCS (Lee-Pinedo)": 12.575661350611643,
+   "Best of 16": 7.622899834860771,
+   "Improved": 4.474129068990676,
+   "search": 0.0,
+   "search_reached": 1920,
+   "search_vs_lp": {
+    "lower": 1514,
+    "equal": 406,
+    "higher": 0,
+    "total_pct": -11.144890906598912
+   },
+   "search_vs_ig": {
+    "lower": 1261,
+    "higher": 0,
+    "total_pct": -2.9466914329793674
+   },
+   "tournament_vs_lp": {
+    "lower": 1172,
+    "higher": 475
+   },
+   "t_best_max": 1.0002,
+   "t_best_median": 0.35105,
+   "n": 1920,
+   "n_pos": 1226
+  }
+ }
+}

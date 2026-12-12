@@ -1,0 +1,1058 @@
+[
+ {
+  "instance": "C-x16",
+  "n": 2752,
+  "m": 13,
+  "seed_rule": "ATCS (Lee-Pinedo k1=4.41, k2=1.14)",
+  "seed_T": 5008784400,
+  "seed_C": 39348000,
+  "rules_seconds_7": 51.919004952999785,
+  "rules_seconds_16": 179.44482681,
+  "pub_T": 4849797600,
+  "pub_C": 38984400,
+  "runs": [
+   {
+    "instance": "C-x16",
+    "run": 0,
+    "T": 4690580400,
+    "C": 37058400,
+    "iters": 0,
+    "t_best": 62.0179,
+    "wall": 62.02471520400013,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-x16",
+    "run": 1,
+    "T": 4698885600,
+    "C": 37076400,
+    "iters": 6,
+    "t_best": 59.4756,
+    "wall": 60.64119218199994,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-x16",
+    "run": 2,
+    "T": 4697809200,
+    "C": 37058400,
+    "iters": 6,
+    "t_best": 57.691,
+    "wall": 60.0098483820002,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-x16",
+    "run": 3,
+    "T": 4707446400,
+    "C": 37141200,
+    "iters": 1,
+    "t_best": 61.2255,
+    "wall": 61.233961288000046,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-x16",
+    "run": 4,
+    "T": 4695786000,
+    "C": 37220400,
+    "iters": 5,
+    "t_best": 61.1948,
+    "wall": 61.20091090699998,
+    "start": "tournament"
+   }
+  ],
+  "best": {
+   "instance": "C-x16",
+   "run": 0,
+   "T": 4690580400,
+   "C": 37058400,
+   "iters": 0,
+   "t_best": 62.0179,
+   "wall": 62.02471520400013,
+   "start": "tournament"
+  },
+  "median": {
+   "instance": "C-x16",
+   "run": 2,
+   "T": 4697809200,
+   "C": 37058400,
+   "iters": 6,
+   "t_best": 57.691,
+   "wall": 60.0098483820002,
+   "start": "tournament"
+  },
+  "best_vs_pub": "BETTER",
+  "median_vs_pub": "BETTER",
+  "runs_better": 5,
+  "runs_equal": 0
+ },
+ {
+  "instance": "C-assigned-x16",
+  "n": 2752,
+  "m": 13,
+  "seed_rule": "ATCS (4, 2)",
+  "seed_T": 12038828400,
+  "seed_C": 79171200,
+  "rules_seconds_7": 0.9051382930001637,
+  "rules_seconds_16": 3.0918557029999647,
+  "pub_T": 11799320400,
+  "pub_C": 77443200,
+  "runs": [
+   {
+    "instance": "C-assigned-x16",
+    "run": 0,
+    "T": 11793607200,
+    "C": 77421600,
+    "iters": 384,
+    "t_best": 1.9552,
+    "wall": 60.03581128099995,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-assigned-x16",
+    "run": 1,
+    "T": 11792361600,
+    "C": 77400000,
+    "iters": 377,
+    "t_best": 5.2915,
+    "wall": 60.01026363500023,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-assigned-x16",
+    "run": 2,
+    "T": 11794730400,
+    "C": 77443200,
+    "iters": 346,
+    "t_best": 2.9079,
+    "wall": 60.03647752899997,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-assigned-x16",
+    "run": 3,
+    "T": 11793582000,
+    "C": 77443200,
+    "iters": 391,
+    "t_best": 45.9025,
+    "wall": 60.01994205799974,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-assigned-x16",
+    "run": 4,
+    "T": 11793643200,
+    "C": 77421600,
+    "iters": 349,
+    "t_best": 4.2292,
+    "wall": 60.02143590500009,
+    "start": "tournament"
+   }
+  ],
+  "best": {
+   "instance": "C-assigned-x16",
+   "run": 1,
+   "T": 11792361600,
+   "C": 77400000,
+   "iters": 377,
+   "t_best": 5.2915,
+   "wall": 60.01026363500023,
+   "start": "tournament"
+  },
+  "median": {
+   "instance": "C-assigned-x16",
+   "run": 0,
+   "T": 11793607200,
+   "C": 77421600,
+   "iters": 384,
+   "t_best": 1.9552,
+   "wall": 60.03581128099995,
+   "start": "tournament"
+  },
+  "best_vs_pub": "BETTER",
+  "median_vs_pub": "BETTER",
+  "runs_better": 5,
+  "runs_equal": 0
+ },
+ {
+  "instance": "C-x8",
+  "n": 1376,
+  "m": 13,
+  "seed_rule": "ATCS (4, 1)",
+  "seed_T": 415234800,
+  "seed_C": 20048400,
+  "rules_seconds_7": 11.82921007699997,
+  "rules_seconds_16": 42.50173610899992,
+  "pub_T": 342025200,
+  "pub_C": 19206000,
+  "runs": [
+   {
+    "instance": "C-x8",
+    "run": 0,
+    "T": 334508400,
+    "C": 18795600,
+    "iters": 51,
+    "t_best": 60.0326,
+    "wall": 60.038974065000275,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-x8",
+    "run": 1,
+    "T": 332776800,
+    "C": 18806400,
+    "iters": 57,
+    "t_best": 57.9372,
+    "wall": 60.20363641999984,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-x8",
+    "run": 2,
+    "T": 335257200,
+    "C": 18759600,
+    "iters": 53,
+    "t_best": 60.0608,
+    "wall": 60.06946896799991,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-x8",
+    "run": 3,
+    "T": 334432800,
+    "C": 18766800,
+    "iters": 59,
+    "t_best": 53.3241,
+    "wall": 60.01736258599976,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-x8",
+    "run": 4,
+    "T": 334263600,
+    "C": 18781200,
+    "iters": 52,
+    "t_best": 59.0492,
+    "wall": 60.17137425400006,
+    "start": "tournament"
+   }
+  ],
+  "best": {
+   "instance": "C-x8",
+   "run": 1,
+   "T": 332776800,
+   "C": 18806400,
+   "iters": 57,
+   "t_best": 57.9372,
+   "wall": 60.20363641999984,
+   "start": "tournament"
+  },
+  "median": {
+   "instance": "C-x8",
+   "run": 3,
+   "T": 334432800,
+   "C": 18766800,
+   "iters": 59,
+   "t_best": 53.3241,
+   "wall": 60.01736258599976,
+   "start": "tournament"
+  },
+  "best_vs_pub": "BETTER",
+  "median_vs_pub": "BETTER",
+  "runs_better": 5,
+  "runs_equal": 0
+ },
+ {
+  "instance": "C-assigned-x8",
+  "n": 1376,
+  "m": 13,
+  "seed_rule": "ATCS (4, 2)",
+  "seed_T": 1617494400,
+  "seed_C": 39715200,
+  "rules_seconds_7": 0.26526140199985093,
+  "rules_seconds_16": 0.8933567399999447,
+  "pub_T": 1600095600,
+  "pub_C": 38829600,
+  "runs": [
+   {
+    "instance": "C-assigned-x8",
+    "run": 0,
+    "T": 1600095600,
+    "C": 38829600,
+    "iters": 1759,
+    "t_best": 0.363,
+    "wall": 60.008372963000056,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-assigned-x8",
+    "run": 1,
+    "T": 1600095600,
+    "C": 38829600,
+    "iters": 1752,
+    "t_best": 12.9379,
+    "wall": 60.00548313399986,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-assigned-x8",
+    "run": 2,
+    "T": 1600095600,
+    "C": 38829600,
+    "iters": 1787,
+    "t_best": 0.2655,
+    "wall": 60.00573945699989,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-assigned-x8",
+    "run": 3,
+    "T": 1600095600,
+    "C": 38829600,
+    "iters": 1636,
+    "t_best": 14.4367,
+    "wall": 60.00786056399966,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-assigned-x8",
+    "run": 4,
+    "T": 1600095600,
+    "C": 38829600,
+    "iters": 1559,
+    "t_best": 23.0511,
+    "wall": 60.00503148500002,
+    "start": "tournament"
+   }
+  ],
+  "best": {
+   "instance": "C-assigned-x8",
+   "run": 0,
+   "T": 1600095600,
+   "C": 38829600,
+   "iters": 1759,
+   "t_best": 0.363,
+   "wall": 60.008372963000056,
+   "start": "tournament"
+  },
+  "median": {
+   "instance": "C-assigned-x8",
+   "run": 2,
+   "T": 1600095600,
+   "C": 38829600,
+   "iters": 1787,
+   "t_best": 0.2655,
+   "wall": 60.00573945699989,
+   "start": "tournament"
+  },
+  "best_vs_pub": "EQUAL",
+  "median_vs_pub": "EQUAL",
+  "runs_better": 0,
+  "runs_equal": 5
+ },
+ {
+  "instance": "C-x4",
+  "n": 688,
+  "m": 13,
+  "seed_rule": "ATCS (4, 0.5)",
+  "seed_T": 51537600,
+  "seed_C": 10126800,
+  "rules_seconds_7": 3.169497283000055,
+  "rules_seconds_16": 11.367508056000133,
+  "pub_T": 51537600,
+  "pub_C": 9482400,
+  "runs": [
+   {
+    "instance": "C-x4",
+    "run": 0,
+    "T": 51537600,
+    "C": 9320400,
+    "iters": 478,
+    "t_best": 31.8087,
+    "wall": 60.02570186799994,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-x4",
+    "run": 1,
+    "T": 51537600,
+    "C": 9306000,
+    "iters": 524,
+    "t_best": 54.8332,
+    "wall": 60.01146944999982,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-x4",
+    "run": 2,
+    "T": 51537600,
+    "C": 9324000,
+    "iters": 477,
+    "t_best": 58.4056,
+    "wall": 60.02585452099993,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-x4",
+    "run": 3,
+    "T": 51537600,
+    "C": 9324000,
+    "iters": 443,
+    "t_best": 14.0953,
+    "wall": 60.02179651199958,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-x4",
+    "run": 4,
+    "T": 51537600,
+    "C": 9320400,
+    "iters": 478,
+    "t_best": 33.3184,
+    "wall": 60.02340093999965,
+    "start": "tournament"
+   }
+  ],
+  "best": {
+   "instance": "C-x4",
+   "run": 1,
+   "T": 51537600,
+   "C": 9306000,
+   "iters": 524,
+   "t_best": 54.8332,
+   "wall": 60.01146944999982,
+   "start": "tournament"
+  },
+  "median": {
+   "instance": "C-x4",
+   "run": 4,
+   "T": 51537600,
+   "C": 9320400,
+   "iters": 478,
+   "t_best": 33.3184,
+   "wall": 60.02340093999965,
+   "start": "tournament"
+  },
+  "best_vs_pub": "BETTER",
+  "median_vs_pub": "BETTER",
+  "runs_better": 5,
+  "runs_equal": 0
+ },
+ {
+  "instance": "C-assigned-x4",
+  "n": 688,
+  "m": 13,
+  "seed_rule": "ATCS (2, 2)",
+  "seed_T": 96825600,
+  "seed_C": 20030400,
+  "rules_seconds_7": 0.08354839499997979,
+  "rules_seconds_16": 0.2678003770001851,
+  "pub_T": 96084000,
+  "pub_C": 19598400,
+  "runs": [
+   {
+    "instance": "C-assigned-x4",
+    "run": 0,
+    "T": 96084000,
+    "C": 19598400,
+    "iters": 8014,
+    "t_best": 25.5526,
+    "wall": 60.00431003299991,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-assigned-x4",
+    "run": 1,
+    "T": 96084000,
+    "C": 19598400,
+    "iters": 7750,
+    "t_best": 57.6913,
+    "wall": 60.003798306000135,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-assigned-x4",
+    "run": 2,
+    "T": 96084000,
+    "C": 19598400,
+    "iters": 7713,
+    "t_best": 7.0106,
+    "wall": 60.00426612499996,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-assigned-x4",
+    "run": 3,
+    "T": 96084000,
+    "C": 19598400,
+    "iters": 7540,
+    "t_best": 9.2965,
+    "wall": 60.004243146000135,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-assigned-x4",
+    "run": 4,
+    "T": 96084000,
+    "C": 19598400,
+    "iters": 7565,
+    "t_best": 18.869,
+    "wall": 60.00410541099973,
+    "start": "tournament"
+   }
+  ],
+  "best": {
+   "instance": "C-assigned-x4",
+   "run": 0,
+   "T": 96084000,
+   "C": 19598400,
+   "iters": 8014,
+   "t_best": 25.5526,
+   "wall": 60.00431003299991,
+   "start": "tournament"
+  },
+  "median": {
+   "instance": "C-assigned-x4",
+   "run": 2,
+   "T": 96084000,
+   "C": 19598400,
+   "iters": 7713,
+   "t_best": 7.0106,
+   "wall": 60.00426612499996,
+   "start": "tournament"
+  },
+  "best_vs_pub": "EQUAL",
+  "median_vs_pub": "EQUAL",
+  "runs_better": 0,
+  "runs_equal": 5
+ },
+ {
+  "instance": "C-x2",
+  "n": 344,
+  "m": 13,
+  "seed_rule": "Balanced",
+  "seed_T": 25768800,
+  "seed_C": 5025600,
+  "rules_seconds_7": 0.7766551469999285,
+  "rules_seconds_16": 2.805474408000009,
+  "pub_T": 25768800,
+  "pub_C": 4734000,
+  "runs": [
+   {
+    "instance": "C-x2",
+    "run": 0,
+    "T": 25768800,
+    "C": 4665600,
+    "iters": 3106,
+    "t_best": 31.4814,
+    "wall": 60.00518060500008,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-x2",
+    "run": 1,
+    "T": 25768800,
+    "C": 4672800,
+    "iters": 3154,
+    "t_best": 24.7351,
+    "wall": 60.0037970809999,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-x2",
+    "run": 2,
+    "T": 25768800,
+    "C": 4662000,
+    "iters": 2777,
+    "t_best": 32.5785,
+    "wall": 60.008412058999966,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-x2",
+    "run": 3,
+    "T": 25768800,
+    "C": 4669200,
+    "iters": 2908,
+    "t_best": 41.7682,
+    "wall": 60.00534232300015,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-x2",
+    "run": 4,
+    "T": 25768800,
+    "C": 4672800,
+    "iters": 3057,
+    "t_best": 59.9586,
+    "wall": 60.00906881100036,
+    "start": "tournament"
+   }
+  ],
+  "best": {
+   "instance": "C-x2",
+   "run": 2,
+   "T": 25768800,
+   "C": 4662000,
+   "iters": 2777,
+   "t_best": 32.5785,
+   "wall": 60.008412058999966,
+   "start": "tournament"
+  },
+  "median": {
+   "instance": "C-x2",
+   "run": 3,
+   "T": 25768800,
+   "C": 4669200,
+   "iters": 2908,
+   "t_best": 41.7682,
+   "wall": 60.00534232300015,
+   "start": "tournament"
+  },
+  "best_vs_pub": "BETTER",
+  "median_vs_pub": "BETTER",
+  "runs_better": 5,
+  "runs_equal": 0
+ },
+ {
+  "instance": "C-assigned-x2",
+  "n": 344,
+  "m": 13,
+  "seed_rule": "Balanced",
+  "seed_T": 25952400,
+  "seed_C": 9907200,
+  "rules_seconds_7": 0.030459685999630892,
+  "rules_seconds_16": 0.09306587199989735,
+  "pub_T": 25952400,
+  "pub_C": 9907200,
+  "runs": [
+   {
+    "instance": "C-assigned-x2",
+    "run": 0,
+    "T": 25952400,
+    "C": 9907200,
+    "iters": 43009,
+    "t_best": 0.0037,
+    "wall": 60.00366193699983,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-assigned-x2",
+    "run": 1,
+    "T": 25952400,
+    "C": 9907200,
+    "iters": 41606,
+    "t_best": 0.0059,
+    "wall": 60.00494647700043,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-assigned-x2",
+    "run": 2,
+    "T": 25952400,
+    "C": 9907200,
+    "iters": 42511,
+    "t_best": 0.0037,
+    "wall": 60.003616990999944,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-assigned-x2",
+    "run": 3,
+    "T": 25952400,
+    "C": 9907200,
+    "iters": 41861,
+    "t_best": 0.0036,
+    "wall": 60.00347425000018,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-assigned-x2",
+    "run": 4,
+    "T": 25952400,
+    "C": 9907200,
+    "iters": 42106,
+    "t_best": 0.006,
+    "wall": 60.00480584700017,
+    "start": "tournament"
+   }
+  ],
+  "best": {
+   "instance": "C-assigned-x2",
+   "run": 0,
+   "T": 25952400,
+   "C": 9907200,
+   "iters": 43009,
+   "t_best": 0.0037,
+   "wall": 60.00366193699983,
+   "start": "tournament"
+  },
+  "median": {
+   "instance": "C-assigned-x2",
+   "run": 2,
+   "T": 25952400,
+   "C": 9907200,
+   "iters": 42511,
+   "t_best": 0.0037,
+   "wall": 60.003616990999944,
+   "start": "tournament"
+  },
+  "best_vs_pub": "EQUAL",
+  "median_vs_pub": "EQUAL",
+  "runs_better": 0,
+  "runs_equal": 5
+ },
+ {
+  "instance": "C",
+  "n": 172,
+  "m": 13,
+  "seed_rule": "Balanced",
+  "seed_T": 12884400,
+  "seed_C": 2523600,
+  "rules_seconds_7": 0.19745739200016033,
+  "rules_seconds_16": 0.698519712000234,
+  "pub_T": 12884400,
+  "pub_C": 2390400,
+  "runs": [
+   {
+    "instance": "C",
+    "run": 0,
+    "T": 12884400,
+    "C": 2365200,
+    "iters": 17259,
+    "t_best": 9.3038,
+    "wall": 60.003655611999875,
+    "start": "tournament"
+   },
+   {
+    "instance": "C",
+    "run": 1,
+    "T": 12884400,
+    "C": 2365200,
+    "iters": 16691,
+    "t_best": 32.9306,
+    "wall": 60.003634555999724,
+    "start": "tournament"
+   },
+   {
+    "instance": "C",
+    "run": 2,
+    "T": 12884400,
+    "C": 2365200,
+    "iters": 17830,
+    "t_best": 44.3949,
+    "wall": 60.00634572099989,
+    "start": "tournament"
+   },
+   {
+    "instance": "C",
+    "run": 3,
+    "T": 12884400,
+    "C": 2365200,
+    "iters": 15122,
+    "t_best": 42.5584,
+    "wall": 60.003803053999945,
+    "start": "tournament"
+   },
+   {
+    "instance": "C",
+    "run": 4,
+    "T": 12884400,
+    "C": 2368800,
+    "iters": 16861,
+    "t_best": 59.0514,
+    "wall": 60.0046906030002,
+    "start": "tournament"
+   }
+  ],
+  "best": {
+   "instance": "C",
+   "run": 0,
+   "T": 12884400,
+   "C": 2365200,
+   "iters": 17259,
+   "t_best": 9.3038,
+   "wall": 60.003655611999875,
+   "start": "tournament"
+  },
+  "median": {
+   "instance": "C",
+   "run": 2,
+   "T": 12884400,
+   "C": 2365200,
+   "iters": 17830,
+   "t_best": 44.3949,
+   "wall": 60.00634572099989,
+   "start": "tournament"
+  },
+  "best_vs_pub": "BETTER",
+  "median_vs_pub": "BETTER",
+  "runs_better": 5,
+  "runs_equal": 0
+ },
+ {
+  "instance": "C-assigned",
+  "n": 172,
+  "m": 13,
+  "seed_rule": "Balanced",
+  "seed_T": 12884400,
+  "seed_C": 5094000,
+  "rules_seconds_7": 0.014423678999719414,
+  "rules_seconds_16": 0.039012940999782586,
+  "pub_T": 12884400,
+  "pub_C": 5094000,
+  "runs": [
+   {
+    "instance": "C-assigned",
+    "run": 0,
+    "T": 12884400,
+    "C": 5094000,
+    "iters": 228571,
+    "t_best": 0.0007,
+    "wall": 60.00346192100005,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-assigned",
+    "run": 1,
+    "T": 12884400,
+    "C": 5094000,
+    "iters": 236513,
+    "t_best": 0.0006,
+    "wall": 60.00393873599933,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-assigned",
+    "run": 2,
+    "T": 12884400,
+    "C": 5094000,
+    "iters": 241412,
+    "t_best": 0.0007,
+    "wall": 60.003621297999416,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-assigned",
+    "run": 3,
+    "T": 12884400,
+    "C": 5094000,
+    "iters": 237989,
+    "t_best": 0.0007,
+    "wall": 60.00342001199988,
+    "start": "tournament"
+   },
+   {
+    "instance": "C-assigned",
+    "run": 4,
+    "T": 12884400,
+    "C": 5094000,
+    "iters": 238660,
+    "t_best": 0.0012,
+    "wall": 60.00411746499958,
+    "start": "tournament"
+   }
+  ],
+  "best": {
+   "instance": "C-assigned",
+   "run": 0,
+   "T": 12884400,
+   "C": 5094000,
+   "iters": 228571,
+   "t_best": 0.0007,
+   "wall": 60.00346192100005,
+   "start": "tournament"
+  },
+  "median": {
+   "instance": "C-assigned",
+   "run": 2,
+   "T": 12884400,
+   "C": 5094000,
+   "iters": 241412,
+   "t_best": 0.0007,
+   "wall": 60.003621297999416,
+   "start": "tournament"
+  },
+  "best_vs_pub": "EQUAL",
+  "median_vs_pub": "EQUAL",
+  "runs_better": 0,
+  "runs_equal": 5
+ },
+ {
+  "instance": "B",
+  "n": 187,
+  "m": 3,
+  "seed_rule": "ATCS (k1=2, k2=1)",
+  "seed_T": 11640368,
+  "seed_C": 3128548,
+  "rules_seconds_7": 0.01758343400024387,
+  "rules_seconds_16": 0.05902270100023088,
+  "pub_T": 11634212,
+  "pub_C": 3128548,
+  "runs": [
+   {
+    "instance": "B",
+    "run": 0,
+    "T": 11634212,
+    "C": 3128548,
+    "iters": 9363,
+    "t_best": 0.0087,
+    "wall": 60.00224975299989,
+    "start": "tournament"
+   },
+   {
+    "instance": "B",
+    "run": 1,
+    "T": 11634212,
+    "C": 3128548,
+    "iters": 9163,
+    "t_best": 0.0084,
+    "wall": 60.00271152500045,
+    "start": "tournament"
+   },
+   {
+    "instance": "B",
+    "run": 2,
+    "T": 11634212,
+    "C": 3128548,
+    "iters": 9399,
+    "t_best": 0.0106,
+    "wall": 60.002683482000066,
+    "start": "tournament"
+   },
+   {
+    "instance": "B",
+    "run": 3,
+    "T": 11634212,
+    "C": 3128548,
+    "iters": 9658,
+    "t_best": 0.0085,
+    "wall": 60.00251648199992,
+    "start": "tournament"
+   },
+   {
+    "instance": "B",
+    "run": 4,
+    "T": 11634212,
+    "C": 3128548,
+    "iters": 9461,
+    "t_best": 0.0119,
+    "wall": 60.00240964300065,
+    "start": "tournament"
+   }
+  ],
+  "best": {
+   "instance": "B",
+   "run": 0,
+   "T": 11634212,
+   "C": 3128548,
+   "iters": 9363,
+   "t_best": 0.0087,
+   "wall": 60.00224975299989,
+   "start": "tournament"
+  },
+  "median": {
+   "instance": "B",
+   "run": 2,
+   "T": 11634212,
+   "C": 3128548,
+   "iters": 9399,
+   "t_best": 0.0106,
+   "wall": 60.002683482000066,
+   "start": "tournament"
+  },
+  "best_vs_pub": "EQUAL",
+  "median_vs_pub": "EQUAL",
+  "runs_better": 0,
+  "runs_equal": 5
+ },
+ {
+  "instance": "A",
+  "n": 29,
+  "m": 3,
+  "seed_rule": "Balanced",
+  "seed_T": 76593,
+  "seed_C": 1091223,
+  "rules_seconds_7": 0.001610290999906283,
+  "rules_seconds_16": 0.004462964999675023,
+  "pub_T": 76593,
+  "pub_C": 1091223,
+  "runs": [
+   {
+    "instance": "A",
+    "run": 0,
+    "T": 76593,
+    "C": 1091223,
+    "iters": 1745402,
+    "t_best": 0.0001,
+    "wall": 60.002559857999586,
+    "start": "tournament"
+   },
+   {
+    "instance": "A",
+    "run": 1,
+    "T": 76593,
+    "C": 1091223,
+    "iters": 1701523,
+    "t_best": 0.0001,
+    "wall": 60.00244767999993,
+    "start": "tournament"
+   },
+   {
+    "instance": "A",
+    "run": 2,
+    "T": 76593,
+    "C": 1091223,
+    "iters": 1651338,
+    "t_best": 0.0001,
+    "wall": 60.0035068849993,
+    "start": "tournament"
+   },
+   {
+    "instance": "A",
+    "run": 3,
+    "T": 76593,
+    "C": 1091223,
+    "iters": 1677390,
+    "t_best": 0.0001,
+    "wall": 60.002436725000734,
+    "start": "tournament"
+   },
+   {
+    "instance": "A",
+    "run": 4,
+    "T": 76593,
+    "C": 1091223,
+    "iters": 1651986,
+    "t_best": 0.0001,
+    "wall": 60.00245839500076,
+    "start": "tournament"
+   }
+  ],
+  "best": {
+   "instance": "A",
+   "run": 0,
+   "T": 76593,
+   "C": 1091223,
+   "iters": 1745402,
+   "t_best": 0.0001,
+   "wall": 60.002559857999586,
+   "start": "tournament"
+  },
+  "median": {
+   "instance": "A",
+   "run": 2,
+   "T": 76593,
+   "C": 1091223,
+   "iters": 1651338,
+   "t_best": 0.0001,
+   "wall": 60.0035068849993,
+   "start": "tournament"
+  },
+  "best_vs_pub": "EQUAL",
+  "median_vs_pub": "EQUAL",
+  "runs_better": 0,
+  "runs_equal": 5
+ }
+]
