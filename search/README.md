@@ -51,7 +51,8 @@ times with two runs in parallel on two cores of an Intel Xeon processor at 2.30 
 |---|---|---|
 | Small instances, 1 s (Table 7) | `python run_generated.py small 1 results/small_1s.json` | `small_1s.json` |
 | 20 or 30 orders, 10 s (Table 7) | `python run_generated.py medium 10 results/medium_10s.json` | `medium_10s.json` |
-| 1080 test batches, 1 s (Table 6) | `python run_batches.py 1 results/batches_1s.json` | `batches_1s.json` |
+| 1080 test batches, 1 s, urgent orders free (Table 6) | `python run_batches.py 1 results/batches_1s.json` | `batches_1s.json` |
+| 1080 test batches, 1 s, urgent orders first as in the engine (Table 6) | `python run_batches_urgent.py 1 results/batches_urgent_1s.json`, then `python analyze_urgent.py` | `batches_urgent_1s.json`, `urgent_summary.json` |
 | Moser, 5 runs of 60 s (Table 12) | `python run_moser.py 60 5 results/moser_60s_x5.json` | `moser_60s_x5.json` |
 | Moser, 5 runs of 30 s | `python run_moser.py 30 5 results/moser_30s_x5.json` | `moser_30s_x5.json` |
 | Cicirello, 10 runs of 15 s (Table 13) | `python make_cicirello_inputs.py`, then `bash run_cicirello_final.sh` | `cicirello_15s_x10.json` |

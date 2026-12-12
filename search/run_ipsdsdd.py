@@ -1,5 +1,5 @@
 """IP-SDS-DD (4320 EXT00 instances): tournament-seeded ILS (ils2), start = best weighted-tardiness schedule of
-the 16 rules; every result recomputed from the instance file. Usage: python ip_runs.py <time_limit_s> <out.json>"""
+the 15 rules; every result recomputed from the instance file. Usage: python ip_runs.py <time_limit_s> <out.json>"""
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import HERE, PKG, BIN, INPUTS, RESULTS, CICIRELLO_DIR, IPSDSDD_DIR, MOSER_DIR  # noqa: E402,F401

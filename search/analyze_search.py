@@ -40,10 +40,10 @@ hs = {r["seed"]: r for r in load(os.path.join(R, "review_medium.json"))}
 cp = {r["seed"]: r for r in load(os.path.join(R, "cpsat_medium.json"))}
 rows = []
 for seed, h in hs.items():
-    rules16 = {**h["rules"], **h["extra"]}
-    v = {"Tournament": h["winner_wt"], "Best of 7": min(h["rules"].values()), "Best of 16": min(rules16.values()),
+    rules16 = {**h["rules"], **h["extra"]}   # 16 candidates, 15 distinct rules: the ATCS grid repeats the seven's two ATCS settings
+    v = {"Tournament": h["winner_wt"], "Best of 7": min(h["rules"].values()), "Best of 15": min(rules16.values()),
          "Improved": med[seed]["ils_wt"], "CP-SAT": round(cp[seed]["ub"]), "Iterated greedy": h["ig_wt"]}
-    best = min(v[k] for k in ("Tournament", "Best of 7", "Best of 16", "Improved", "CP-SAT"))
+    best = min(v[k] for k in ("Tournament", "Best of 7", "Best of 15", "Improved", "CP-SAT"))
     assert cp[seed]["lb"] <= best + 1e-6
     rows.append(dict(seed=seed, m=h["m"], n=h["n"], v=v, best=best, t_best=med[seed]["t_best"]))
 gm = defaultdict(list)
@@ -53,7 +53,7 @@ for key, rs in gm.items():
     pos = [r for r in rs if r["best"] > 0]
     d = {mth: dict(median_gap=st.median(100 * (r["v"][mth] - r["best"]) / r["best"] for r in pos),
                    best=sum(r["v"][mth] == r["best"] for r in pos))
-         for mth in ("Tournament", "Best of 7", "Best of 16", "Improved", "CP-SAT", "Iterated greedy")}
+         for mth in ("Tournament", "Best of 7", "Best of 15", "Improved", "CP-SAT", "Iterated greedy")}
     d.update(n=len(rs), n_pos=len(pos), improved_vs_cpsat=dict(lower=sum(r["v"]["Improved"] < r["v"]["CP-SAT"] for r in rs),
                                                                  equal=sum(r["v"]["Improved"] == r["v"]["CP-SAT"] for r in rs),
                                                                  higher=sum(r["v"]["Improved"] > r["v"]["CP-SAT"] for r in rs)),
@@ -89,7 +89,7 @@ if __name__ == "__main__":
     sm = out["small"]["all"]; print("small:", sm)
     for k in ("(2, 6)", "(2, 8)", "(2, 10)", "(3, 6)", "(3, 8)"): print("  ", k, out["small"][k]["n_pos"], out["small"][k]["optimal"], round(out["small"][k]["median_gap"], 2))
     for k, d in out["medium"].items():
-        print("medium", k, d["n_pos"], {m: (round(d[m]["median_gap"], 1), d[m]["best"]) for m in ("Tournament", "Best of 7", "Best of 16", "Improved", "CP-SAT", "Iterated greedy")}, "vs CP-SAT", d["improved_vs_cpsat"], "vs IG", d["improved_vs_ig"], d["cpsat_gap_by_n"], "tmax", round(d["t_best_max"], 3))
+        print("medium", k, d["n_pos"], {m: (round(d[m]["median_gap"], 1), d[m]["best"]) for m in ("Tournament", "Best of 7", "Best of 15", "Improved", "CP-SAT", "Iterated greedy")}, "vs CP-SAT", d["improved_vs_cpsat"], "vs IG", d["improved_vs_ig"], d["cpsat_gap_by_n"], "tmax", round(d["t_best_max"], 3))
     v = res["vs SBR"]
     print("batches vs SBR: f1 lower/higher/equal", v["weighted_tardiness"]["lower"], v["weighted_tardiness"]["higher"], v["weighted_tardiness"]["ties"],
           "f1 %+.1f GMR %.2f f2 %+.1f f4 %+.1f" % (v["weighted_tardiness"]["total_change_pct"], v["weighted_tardiness"]["gm_ratio"], v["changeover_minutes"]["total_change_pct"], v["forced_services"]["total_change_pct"]),

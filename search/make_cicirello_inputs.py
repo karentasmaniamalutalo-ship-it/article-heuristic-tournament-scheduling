@@ -1,5 +1,6 @@
 """Inputs of the search for Cicirello's 120 instances: the instance data and the starting sequence, the best schedule on
-weighted tardiness among the 16 rules (the seven rules, adaptive ATCS, and the 3 x 3 ATCS grid).
+weighted tardiness among the 15 rules (the seven rules, adaptive ATCS, and the 3 x 3 ATCS grid, which repeats the
+seven's two ATCS settings, so 16 candidates hold 15 distinct rules).
 Usage: python make_cicirello_inputs.py   (writes inputs/cicirello/<k>.txt)"""
 import os
 from multiprocessing import Pool

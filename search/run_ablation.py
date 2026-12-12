@@ -1,5 +1,5 @@
 """Start-point ablation: the same search (ils2, same time limit and parameters) from three starts:
-  tour   = best weighted-tardiness schedule of the 16 rules (the method),
+  tour   = best weighted-tardiness schedule of the 15 rules (the method),
   atcs   = ATCS (k1=2, k2=1) alone,
   random = random eligible machine and random order (seeded).
 Usage: python ablation.py <medium|batches|ip|cicirello> <time_limit_s> <out.json>"""

@@ -21,7 +21,7 @@ for k in cic: G[grp(k)].append(k); G["all"].append(k)
 out["cicirello"] = {}
 for g, ks in G.items():
     pos = [k for k in ks if cic[k]["optimum"] > 0]
-    d = {m: st.median(gap(values(cic[k])[m], cic[k]["optimum"]) for k in pos) for m in ("Tournament", "Tournament (w1=8)", "Best of 7", "ATCS (Lee-Pinedo)", "Best of 16", "Improved")}
+    d = {m: st.median(gap(values(cic[k])[m], cic[k]["optimum"]) for k in pos) for m in ("Tournament", "Tournament (w1=8)", "Best of 7", "ATCS (Lee-Pinedo)", "Best of 15", "Improved")}
     d["search_run_median"] = st.median(gap(r["obj"], r["opt"]) for k in pos for r in runs[k])
     d["search_best10_median"] = st.median(gap(min(x["obj"] for x in runs[k]), cic[k]["optimum"]) for k in pos)
     d["search_best10_mean"] = st.mean(gap(min(x["obj"] for x in runs[k]), cic[k]["optimum"]) for k in pos)
@@ -38,7 +38,7 @@ out["ipsdsdd"] = {}
 for g, names in G.items():
     ref = {x: min(min(values(ipo[x]).values()), ipn[x]["ils"]) for x in names}
     pos = [x for x in names if ref[x] > 0]
-    d = {m: st.median(gap(values(ipo[x])[m], ref[x]) for x in pos) for m in ("Tournament", "Tournament (w1=8)", "Best of 7", "ATCS (Lee-Pinedo)", "Best of 16", "Improved")}
+    d = {m: st.median(gap(values(ipo[x])[m], ref[x]) for x in pos) for m in ("Tournament", "Tournament (w1=8)", "Best of 7", "ATCS (Lee-Pinedo)", "Best of 15", "Improved")}
     d["search"] = st.median(gap(ipn[x]["ils"], ref[x]) for x in pos)
     d["search_reached"] = sum(ipn[x]["ils"] == ref[x] for x in names)
     d["search_vs_lp"] = dict(lower=sum(ipn[x]["ils"] < ipn[x]["lp"] for x in names), equal=sum(ipn[x]["ils"] == ipn[x]["lp"] for x in names), higher=sum(ipn[x]["ils"] > ipn[x]["lp"] for x in names),
