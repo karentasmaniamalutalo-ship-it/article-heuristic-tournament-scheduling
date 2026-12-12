@@ -21,7 +21,8 @@ This folder reproduces every number in Sections VI–VII of the article, includi
 | `select_weight.py` | Selects the punctuality weight on the tuning batches only, checks the choice by resampling, and tests it on the test batches |
 | `make_tables.py`, `make_figure_wins.py` | Table rows and Figure 5 used in the article |
 | `moser.py`, `run_moser.py`, `time_moser.py`, `analyze_moser.py`, `compare_published.py` | Reader, runs, summary and comparison with the published best solutions for the real-life instances of Moser et al. (Table 12) |
-| `improve.py` | ATCS with k1, k2 set from instance statistics (Lee and Pinedo, 1997), the 3 x 3 ATCS grid, and the iterated-greedy improvement phase seeded by the tournament |
+| `improve.py` | ATCS with k1, k2 set from instance statistics (Lee and Pinedo, 1997), the 3 x 3 ATCS grid, and the earlier iterated-greedy improvement phase |
+| `search/` | The improvement phase of the article: the tournament-seeded iterated local search in C++ (`search/ils.cpp`), its run and analysis scripts, and its results (see `search/README.md`) |
 | `review_experiments.py` | Runs the additional experiments: stronger baselines and urgent-first switched off (static), the improvement phase (static and small instances), repair times on a grid, match-up rescheduling and eight urgent orders (disruptions), and adaptive ATCS on the real-life instances |
 | `cpsat.py`, `analyze_cpsat.py` | CP-SAT model of the small-instance problem (needs `ortools`): it re-proves the exhaustive optima of the 120 small instances and gives best solutions and lower bounds for 64 instances with 20 or 30 orders, compared with the heuristics in `analyze_cpsat.py` |
 | `cicirello.py`, `ipsdsdd.py`, `benchmarks.py`, `analyze_bench.py` | Readers, runs and summary for two public benchmarks of the problem's NP-hard core: Cicirello's 120 single-machine instances, against their optima, and the 4320 IP-SDS-DD instances without external jobs (identical parallel machines) |
@@ -90,6 +91,10 @@ python system_check/service_slot_check.py PATH/TO/SYSTEM_REPOSITORY  # results/s
 
 Not covered by the check: the overtime window (used only when a planner sets an end date) and overdue services, which the experiments do not use, and the repair policies in `dynamic.py`, which follow the system's code for urgent orders and offline lines but were not run against it. For public benchmark instances `engine.py` also accepts line-dependent processing times (a list per line in `Job.p`), order-level eligibility (`Job.lines`), line-dependent setup matrices (`Instance.setup_by_line`) and a starting state per line, which the system does not need. A line's choice is cached and recomputed only when that line was used or its chosen job was taken, which gives exactly the same schedules as recomputing every step.
 
+## Improvement phase
+
+The improvement phase of the article is the iterated local search in `search/` (C++, one thread). Build it with `g++ -O3 -march=native -std=c++17 -o search/ils search/ils.cpp`; `search/README.md` gives the commands that reproduce its results on every instance set, and `search/results/` holds them. The earlier iterated greedy (`improve.py`, results in `results/review_improve.json` and `results/bench_*.json`) is kept for comparison.
+
 ## Public benchmark instances
 
 Download `real-life.zip` from the instances of Moser et al. (2022), https://doi.org/10.5281/zenodo.4118241, unzip it, and run:
@@ -124,6 +129,7 @@ In both readers each job is its own product, product 0 is a machine's state befo
 
 ## Changes
 
+- **v1.1.0 (December 2026):** adds the improvement phase of the revised article, a tournament-seeded iterated local search in C++ with move evaluation in O(log n) time (`search/`), with its run scripts and results on the small and medium instances, the 1080 test batches, Moser's real-life instances, Cicirello's instances and the IP-SDS-DD instances, and a check of whether the start matters. No earlier result changed; the earlier iterated greedy is kept for comparison.
 - **v1.0.3 (December 2026):** adds the two public benchmarks of the problem's NP-hard core (`cicirello.py`, `ipsdsdd.py`, `benchmarks.py`, `analyze_bench.py`, `benchmarks/cicirello_optimal.txt`, and `results/bench_*.json`). No earlier result changed.
 - **v1.0.2 (December 2026):** adds the CP-SAT runs (`cpsat.py`, `analyze_cpsat.py`, the `medium` experiment in `review_experiments.py`, and `results/cpsat_small.json`, `cpsat_medium.json`, `cpsat_summary.json` and `review_medium.json`), and lets `review_experiments.py moser` take the folder of the real-life instances as an argument. No earlier result changed.
 - **v1.0.1 (December 2026):** the adaptive ATCS in `improve.py` now applies Lee and Pinedo's two corrections to k1 (subtract 0.5 if the due-date tightness estimate is below 0.5, and 0.5 more if the setup severity is below 0.5 with more than five orders per line), which v1.0.0 left out. Its results were recomputed: `results/review_static.json`, `review_exact.json`, `review_moser.json` and `review_summary.json`. No other result changed.

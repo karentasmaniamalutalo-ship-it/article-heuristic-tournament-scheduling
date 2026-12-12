@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code, please cite the article it accompanies, and this software as below."
 type: software
 title: "Heuristic tournament for multi-line production scheduling: research code and results"
-version: "1.0.3"
+version: "1.1.0"
 doi: 10.5281/zenodo.25025588
 license: MIT
 repository-code: "https://github.com/karentasmaniamalutalo-ship-it/article-heuristic-tournament-scheduling"
@@ -10,7 +10,8 @@ abstract: >-
   Research package for the article "A Heuristic Tournament of Dispatching Rules
   for Interactive, Dynamic Scheduling of Multi-Line Food Production": the
   scheduling engine as a standalone module, the synthetic instance generator,
-  the experiment and analysis scripts with their raw results, and the scripts
+  the experiment and analysis scripts with their raw results, the improvement
+  phase (a tournament-seeded iterated local search in C++), and the scripts
   that check the engine against the deployed system. It contains no company
   data; all instances are generated from fixed random seeds.
 keywords:
