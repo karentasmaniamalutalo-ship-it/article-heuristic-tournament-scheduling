@@ -1,0 +1,315 @@
+{
+ "urgent_first": {
+  "vs SBR": {
+   "weighted_tardiness": {
+    "lower": 948,
+    "higher": 0,
+    "ties": 132,
+    "total_change_pct": -8.43130795914134,
+    "mean_rel_change_pct": -22.692869826914347,
+    "gm_ratio": 0.8056243303725811,
+    "n_gm": 883,
+    "rank_biserial": -1.0,
+    "wilcoxon_p": 1.0050723596572922e-156
+   },
+   "changeover_minutes": {
+    "lower": 678,
+    "higher": 336,
+    "ties": 66,
+    "total_change_pct": -20.820180046740983,
+    "mean_rel_change_pct": -9.505370250800706,
+    "gm_ratio": 0.864923163946477,
+    "n_gm": 1080,
+    "rank_biserial": -0.6050213270372422,
+    "wilcoxon_p": 1.5784805522112685e-62
+   },
+   "forced_services": {
+    "lower": 80,
+    "higher": 4,
+    "ties": 996,
+    "total_change_pct": -20.44334975369458,
+    "mean_rel_change_pct": -19.520089285714285,
+    "gm_ratio": 0.8645726335974123,
+    "n_gm": 200,
+    "rank_biserial": -0.9518207282913165,
+    "wilcoxon_p": 1.2933189838943418e-14
+   },
+   "quantity_flow": {
+    "lower": 730,
+    "higher": 289,
+    "ties": 61,
+    "total_change_pct": -2.5427524402194157,
+    "mean_rel_change_pct": -2.0085471343506742,
+    "gm_ratio": 0.9794691848818086,
+    "n_gm": 1080,
+    "rank_biserial": -0.6709268987280879,
+    "wilcoxon_p": 7.79833285976356e-77
+   },
+   "late_orders": {
+    "lower": 538,
+    "higher": 252,
+    "ties": 290,
+    "total_change_pct": -3.2282249173098125,
+    "mean_rel_change_pct": -11.035153078258043,
+    "gm_ratio": 0.9498279450423313,
+    "n_gm": 883,
+    "rank_biserial": -0.4607786970506809,
+    "wilcoxon_p": 1.4093118270998038e-29
+   }
+  },
+  "vs tournament default": {
+   "weighted_tardiness": {
+    "lower": 1010,
+    "higher": 0,
+    "ties": 70,
+    "total_change_pct": -19.7126793626638,
+    "mean_rel_change_pct": -29.88734460717267,
+    "gm_ratio": 0.7531608581351389,
+    "n_gm": 883,
+    "rank_biserial": -1.0,
+    "wilcoxon_p": 7.782778581469043e-167
+   },
+   "changeover_minutes": {
+    "lower": 475,
+    "higher": 523,
+    "ties": 82,
+    "total_change_pct": 14.508166044226435,
+    "mean_rel_change_pct": 15.742668232134616,
+    "gm_ratio": 1.0537836263294877,
+    "n_gm": 1080,
+    "rank_biserial": 0.059237594307734585,
+    "wilcoxon_p": 0.1050020458281883
+   },
+   "forced_services": {
+    "lower": 16,
+    "higher": 94,
+    "ties": 970,
+    "total_change_pct": 67.35751295336787,
+    "mean_rel_change_pct": 32.61631089217296,
+    "gm_ratio": 1.2257812776983528,
+    "n_gm": 166,
+    "rank_biserial": 0.8255528255528255,
+    "wilcoxon_p": 3.4011125130513696e-14
+   },
+   "quantity_flow": {
+    "lower": 505,
+    "higher": 500,
+    "ties": 75,
+    "total_change_pct": 1.4810364228579753,
+    "mean_rel_change_pct": 0.5318116121512007,
+    "gm_ratio": 1.0044986472904818,
+    "n_gm": 1080,
+    "rank_biserial": 0.027043707901842674,
+    "wilcoxon_p": 0.4576889874114085
+   },
+   "late_orders": {
+    "lower": 595,
+    "higher": 255,
+    "ties": 230,
+    "total_change_pct": -5.209728281999222,
+    "mean_rel_change_pct": -16.79283048967611,
+    "gm_ratio": 0.9444815351948482,
+    "n_gm": 883,
+    "rank_biserial": -0.5181751572544412,
+    "wilcoxon_p": 1.7100069021767343e-39
+   }
+  },
+  "vs iterated greedy": {
+   "lower": 443,
+   "higher": 411,
+   "ties": 226,
+   "total_change_pct": 1.9341967851233455,
+   "mean_rel_change_pct": 0.5872770067851639,
+   "gm_ratio": 1.0036437271577658,
+   "n_gm": 879,
+   "rank_biserial": 0.15558020734897351,
+   "wilcoxon_p": 8.196108810861061e-05
+  },
+  "best_on_f1_pct": 100.0,
+  "t_best": {
+   "median": 0.16605,
+   "max": 1.0028
+  }
+ },
+ "unconstrained": {
+  "vs SBR": {
+   "weighted_tardiness": {
+    "lower": 954,
+    "higher": 0,
+    "ties": 126,
+    "total_change_pct": -12.972779447221308,
+    "mean_rel_change_pct": -28.42590380374167,
+    "gm_ratio": 0.74287421603418,
+    "n_gm": 875,
+    "rank_biserial": -1.0,
+    "wilcoxon_p": 1.0560119624978857e-157
+   },
+   "changeover_minutes": {
+    "lower": 747,
+    "higher": 274,
+    "ties": 59,
+    "total_change_pct": -25.084202256107698,
+    "mean_rel_change_pct": -13.950889506294043,
+    "gm_ratio": 0.8173857012120962,
+    "n_gm": 1080,
+    "rank_biserial": -0.7065710107315839,
+    "wilcoxon_p": 3.5840554695753203e-85
+   },
+   "forced_services": {
+    "lower": 93,
+    "higher": 2,
+    "ties": 985,
+    "total_change_pct": -26.970443349753694,
+    "mean_rel_change_pct": -24.390412414965983,
+    "gm_ratio": 0.8045851732256026,
+    "n_gm": 197,
+    "rank_biserial": -0.9802631578947368,
+    "wilcoxon_p": 4.12725161330231e-17
+   },
+   "quantity_flow": {
+    "lower": 797,
+    "higher": 225,
+    "ties": 58,
+    "total_change_pct": -3.272426432492124,
+    "mean_rel_change_pct": -2.5874505404411825,
+    "gm_ratio": 0.9735457273079607,
+    "n_gm": 1080,
+    "rank_biserial": -0.789108814296618,
+    "wilcoxon_p": 7.372332661531821e-106
+   },
+   "late_orders": {
+    "lower": 681,
+    "higher": 167,
+    "ties": 232,
+    "total_change_pct": -7.545755237045204,
+    "mean_rel_change_pct": -16.034630916389407,
+    "gm_ratio": 0.89889437754261,
+    "n_gm": 875,
+    "rank_biserial": -0.7588811476320644,
+    "wilcoxon_p": 2.660246240914045e-82
+   }
+  },
+  "vs tournament default": {
+   "weighted_tardiness": {
+    "lower": 1016,
+    "higher": 0,
+    "ties": 64,
+    "total_change_pct": -23.694636180023377,
+    "mean_rel_change_pct": -34.76788717642502,
+    "gm_ratio": 0.6994061364182996,
+    "n_gm": 875,
+    "rank_biserial": -1.0,
+    "wilcoxon_p": 8.1788664831905255e-168
+   },
+   "changeover_minutes": {
+    "lower": 539,
+    "higher": 466,
+    "ties": 75,
+    "total_change_pct": 8.341628112532947,
+    "mean_rel_change_pct": 10.128102173693065,
+    "gm_ratio": 0.9958661118555217,
+    "n_gm": 1080,
+    "rank_biserial": -0.06055408840489402,
+    "wilcoxon_p": 0.09633289569838054
+   },
+   "forced_services": {
+    "lower": 32,
+    "higher": 82,
+    "ties": 966,
+    "total_change_pct": 53.626943005181346,
+    "mean_rel_change_pct": 22.934455391351946,
+    "gm_ratio": 1.1253776257820285,
+    "n_gm": 164,
+    "rank_biserial": 0.6350877192982456,
+    "wilcoxon_p": 2.7736051461790422e-09
+   },
+   "quantity_flow": {
+    "lower": 576,
+    "higher": 433,
+    "ties": 71,
+    "total_change_pct": 0.7212358452640144,
+    "mean_rel_change_pct": -0.07077721455497073,
+    "gm_ratio": 0.9984238210355539,
+    "n_gm": 1080,
+    "rank_biserial": -0.13499298393664935,
+    "wilcoxon_p": 0.00020364057800884805
+   },
+   "late_orders": {
+    "lower": 746,
+    "higher": 168,
+    "ties": 166,
+    "total_change_pct": -9.438852650222472,
+    "mean_rel_change_pct": -21.33878473178839,
+    "gm_ratio": 0.8960357599948416,
+    "n_gm": 875,
+    "rank_biserial": -0.7888749387188961,
+    "wilcoxon_p": 2.3818398053040892e-95
+   }
+  },
+  "vs iterated greedy": {
+   "lower": 813,
+   "higher": 3,
+   "ties": 264,
+   "total_change_pct": -3.1213657444081124,
+   "mean_rel_change_pct": -9.633380366769877,
+   "gm_ratio": 0.9121019414223415,
+   "n_gm": 875,
+   "rank_biserial": -0.9967000263997888,
+   "wilcoxon_p": 2.569224628139363e-134
+  },
+  "best_on_f1_pct": 100.0,
+  "t_best": {
+   "median": 0.198,
+   "max": 1.0011
+  }
+ },
+ "oracle15 vs SBR": {
+  "lower": 823,
+  "higher": 0,
+  "ties": 257,
+  "total_change_pct": -3.2167013116289045,
+  "mean_rel_change_pct": -12.541106959132344,
+  "gm_ratio": 0.8750461379569185,
+  "n_gm": 916,
+  "rank_biserial": -1.0,
+  "wilcoxon_p": 2.456578922473088e-136
+ },
+ "oracle7 without precedence vs SBR": {
+  "lower": 724,
+  "higher": 114,
+  "ties": 242,
+  "total_change_pct": -4.373311046350908,
+  "mean_rel_change_pct": -6.854597414857859,
+  "gm_ratio": 0.8938095229964695,
+  "n_gm": 936,
+  "rank_biserial": -0.8274312242384245,
+  "wilcoxon_p": 1.2308702305435251e-95
+ },
+ "oracle7 vs SBR": {
+  "lower": 374,
+  "higher": 0,
+  "ties": 706,
+  "total_change_pct": -0.8699273942858009,
+  "mean_rel_change_pct": -4.044923677282417,
+  "gm_ratio": 0.9537349732048361,
+  "n_gm": 948,
+  "rank_biserial": -1.0,
+  "wilcoxon_p": 4.8412438604515103e-63
+ },
+ "urgent_first vs unconstrained": {
+  "lower": 27,
+  "higher": 720,
+  "ties": 333,
+  "total_change_pct": 5.218449422184797,
+  "mean_rel_change_pct": 13.031922439685282,
+  "gm_ratio": 1.1032956517904369,
+  "n_gm": 875,
+  "rank_biserial": 0.9842543077837196,
+  "wilcoxon_p": 3.972417454649627e-120
+ },
+ "n_urgent": {
+  "total": 4989,
+  "instances_with": 989
+ },
+ "urgent share of tardiness": 0.035682616717932276
+}
