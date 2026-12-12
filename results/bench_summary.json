@@ -29,7 +29,7 @@
     "reached": 3,
     "zero_reached": 3
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 257.1317500216694,
     "mean_gap": 387.9023617698366,
     "reached": 3,
@@ -81,7 +81,7 @@
     "reached": 0,
     "zero_reached": 0
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 35.96125777615946,
     "mean_gap": 51.75234457649698,
     "reached": 0,
@@ -133,7 +133,7 @@
     "reached": 0,
     "zero_reached": 0
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 3.9021887885988553,
     "mean_gap": 4.676565752007347,
     "reached": 0,
@@ -185,7 +185,7 @@
     "reached": 3,
     "zero_reached": 3
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 21.338034448678847,
     "mean_gap": 94.2795808673187,
     "reached": 3,
@@ -241,7 +241,7 @@
     "reached": 55,
     "zero_reached": 55
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 4.358552631578948,
     "mean_gap": 34.56984216789044,
     "reached": 113,
@@ -292,7 +292,7 @@
     "reached": 116,
     "zero_reached": 96
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 2.761057672135872,
     "mean_gap": 21.185799647131102,
     "reached": 203,
@@ -343,7 +343,7 @@
     "reached": 56,
     "zero_reached": 56
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 5.708389789175602,
     "mean_gap": 38.07245729800826,
     "reached": 114,
@@ -394,7 +394,7 @@
     "reached": 74,
     "zero_reached": 72
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 3.821493920434423,
     "mean_gap": 195.3671796409688,
     "reached": 136,
@@ -444,7 +444,7 @@
     "reached": 141,
     "zero_reached": 133
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 3.0035867634694053,
     "mean_gap": 7.033698285193514,
     "reached": 236,
@@ -493,7 +493,7 @@
     "reached": 160,
     "zero_reached": 139
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 1.0304592660056016,
     "mean_gap": 4.634996193253867,
     "reached": 305,
@@ -541,7 +541,7 @@
     "reached": 80,
     "zero_reached": 80
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 4.762724407015181,
     "mean_gap": 21.131012696752634,
     "reached": 122,
@@ -591,7 +591,7 @@
     "reached": 75,
     "zero_reached": 75
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 3.74549134811001,
     "mean_gap": 35.114017976157335,
     "reached": 133,
@@ -640,7 +640,7 @@
     "reached": 92,
     "zero_reached": 92
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 2.442221929618668,
     "mean_gap": 95.83638818838912,
     "reached": 180,
@@ -689,7 +689,7 @@
     "reached": 849,
     "zero_reached": 798
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 3.4809794425034863,
     "mean_gap": 50.72307028128539,
     "reached": 1542,
@@ -742,7 +742,7 @@
     "reached": 171,
     "zero_reached": 151
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 3.5659391331079004,
     "mean_gap": 28.755959443940686,
     "reached": 316,
@@ -793,7 +793,7 @@
     "reached": 271,
     "zero_reached": 261
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 4.204461998586305,
     "mean_gap": 82.20202325755116,
     "reached": 486,
@@ -844,7 +844,7 @@
     "reached": 407,
     "zero_reached": 386
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 3.048936715347169,
     "mean_gap": 39.03036514925603,
     "reached": 740,
@@ -894,7 +894,7 @@
     "reached": 849,
     "zero_reached": 798
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 3.4809794425034863,
     "mean_gap": 50.72307028128539,
     "reached": 1542,
@@ -947,7 +947,7 @@
     "reached": 201,
     "zero_reached": 182
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 6.426677996316517,
     "mean_gap": 88.76388048438119,
     "reached": 446,
@@ -997,7 +997,7 @@
     "reached": 326,
     "zero_reached": 313
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 2.965303981085544,
     "mean_gap": 37.18599435175618,
     "reached": 493,
@@ -1046,7 +1046,7 @@
     "reached": 322,
     "zero_reached": 303
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 2.24475018102824,
     "mean_gap": 25.759119921864947,
     "reached": 603,
@@ -1096,7 +1096,7 @@
     "reached": 849,
     "zero_reached": 798
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 3.4809794425034863,
     "mean_gap": 50.72307028128539,
     "reached": 1542,

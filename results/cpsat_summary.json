@@ -72,7 +72,7 @@
     "best": 1,
     "median_certified": 35.998257214694945
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 2.4563192822163034,
     "best": 3,
     "median_certified": 35.998257214694945
@@ -109,7 +109,7 @@
     "best": 0,
     "median_certified": 48.251659104153575
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 6.954646260355858,
     "best": 1,
     "median_certified": 47.75904036240944
@@ -146,7 +146,7 @@
     "best": 3,
     "median_certified": 48.760778577857785
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 1.2801601935010607,
     "best": 6,
     "median_certified": 45.8865141587912
@@ -183,7 +183,7 @@
     "best": 0,
     "median_certified": 36.49126388571425
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 2.5327857186426206,
     "best": 1,
     "median_certified": 34.27949490722089
@@ -220,7 +220,7 @@
     "best": 4,
     "median_certified": 44.72346988032605
    },
-   "Best of 16": {
+   "Best of 15": {
     "median_gap": 2.293207824547929,
     "best": 11,
     "median_certified": 42.105911446775046
