@@ -14,13 +14,13 @@ import statistics as st
 from collections import defaultdict
 
 RES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "results")
-METHODS = ["Tournament", "Tournament (w1=8)", "Best of 7", "ATCS (Lee-Pinedo)", "Best of 16", "Improved"]
+METHODS = ["Tournament", "Tournament (w1=8)", "Best of 7", "ATCS (Lee-Pinedo)", "Best of 15", "Improved"]
 
 
 def values(r):
-    r16 = {**r["rules"], **r["extra"]}
+    r16 = {**r["rules"], **r["extra"]}   # 16 candidates, 15 distinct rules: the ATCS grid repeats the seven's two ATCS settings
     return {"Tournament": r["winner_wt"], "Tournament (w1=8)": r["winner_w8_wt"], "Best of 7": min(r["rules"].values()),
-            "ATCS (Lee-Pinedo)": r["extra"]["ATCS (Lee-Pinedo)"], "Best of 16": min(r16.values()),
+            "ATCS (Lee-Pinedo)": r["extra"]["ATCS (Lee-Pinedo)"], "Best of 15": min(r16.values()),
             "Improved": r["ig_wt"]}
 
 

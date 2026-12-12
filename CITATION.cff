@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code, please cite the article it accompanies, and this software as below."
 type: software
 title: "Heuristic tournament for multi-line production scheduling: research code and results"
-version: "1.1.0"
+version: "1.1.1"
 doi: 10.5281/zenodo.25025588
 license: MIT
 repository-code: "https://github.com/karentasmaniamalutalo-ship-it/article-heuristic-tournament-scheduling"

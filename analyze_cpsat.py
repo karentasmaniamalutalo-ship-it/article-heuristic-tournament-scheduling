@@ -2,7 +2,7 @@
 
 Small instances: does CP-SAT prove the optimum found by exhaustive search?
 Medium instances (20 or 30 orders): CP-SAT's best solution and lower bound after its time limit, against
-the tournament, the best of the 7 and of the 16 rules in hindsight, and the improvement phase
+the tournament, the best of the 7 and of the 15 rules in hindsight, and the improvement phase
 (results/review_medium.json). The best known value of an instance is the lowest of all of these.
 Gaps are percent above the best known value, over instances where it is positive (as in Table 7);
 the certified gap of a method is (value - lower bound) / value, the most it can be above the optimum.
@@ -54,16 +54,16 @@ def main():
     for seed, h in hs.items():
         c = cp[seed]
         assert (c["m"], c["n"]) == (h["m"], h["n"])
-        rules16 = {**h["rules"], **h["extra"]}
+        rules16 = {**h["rules"], **h["extra"]}   # 16 candidates, 15 distinct rules: the ATCS grid repeats the seven's two ATCS settings
         v = {"Tournament": h["winner_wt"], "Best of 7": min(h["rules"].values()),
-             "Best of 16": min(rules16.values()), "Improved": h["ig_wt"], "CP-SAT": round(c["ub"])}
+             "Best of 15": min(rules16.values()), "Improved": h["ig_wt"], "CP-SAT": round(c["ub"])}
         lb = c["lb"]
         best = min(v.values())
         assert lb <= best + 1e-6, (seed, lb, best)
         rows.append(dict(seed=seed, m=h["m"], n=h["n"], v=v, lb=lb, best=best, status=c["status"],
                          seconds=c["seconds"], ig_seconds=h["ig_seconds"]))
 
-    methods = ["Tournament", "Best of 7", "Best of 16", "Improved", "CP-SAT"]
+    methods = ["Tournament", "Best of 7", "Best of 15", "Improved", "CP-SAT"]
     groups = defaultdict(list)
     for r in rows:
         groups[f"m={r['m']},n={r['n']}"].append(r)
